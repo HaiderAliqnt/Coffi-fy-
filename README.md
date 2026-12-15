@@ -8,11 +8,11 @@
 
 ## Overview
 
-**BrewCast** turns raw vending machine transaction logs (`index_1.csv`) into an automated, deployed intelligence system that estimates shift revenue, predicts customer beverage preferences, and segments buyer profiles instead of relying on static sales reports or manual restocking guesses. Combining linear and tree-based regression, multi-class classification, and K-Means clustering inside a **FastAPI**, **Prefect**, **DeepChecks**, **Docker**, and **GitHub Actions** pipeline, it keeps retail insights accurate through automated validation, retraining, and deployment.
+**Coffify** turns raw vending machine transaction logs (`index_1.csv`) into an automated, deployed intelligence system that estimates shift revenue, predicts customer beverage preferences, and segments buyer profiles instead of relying on static sales reports or manual restocking guesses. Combining linear and tree-based regression, multi-class classification, and K-Means clustering inside a **FastAPI**, **Prefect**, **DeepChecks**, **Docker**, and **GitHub Actions** pipeline, it keeps retail insights accurate through automated validation, retraining, and deployment.
 
 ## Machine Learning Architecture
 
-BrewCast solves three distinct micro-retail problems from the Coffee Sales dataset within a unified workflow:
+Coffify solves three distinct micro-retail problems from the Coffee Sales dataset within a unified workflow:
 
 1. **Multi-Class Classification (Beverage Demand & Stockout Prevention)**
 
