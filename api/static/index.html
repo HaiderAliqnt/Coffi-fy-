@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffify Dashboard</title>
+<style>
+  :root {
+    --bg: #1b1410;
+    --panel: #261c16;
+    --panel2: #2f231b;
+    --line: #3d2d22;
+    --text: #f3e9df;
+    --muted: #b9a692;
+    --accent: #c98a3c;
+    --accent2: #e0b06a;
+    --green: #6fbf73;
+    --blue: #6aa6d6;
+    --purple: #b28ad6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+  header {
+    padding: 28px 32px;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(180deg, #2a1f18, #1b1410);
+  }
+  header h1 { margin: 0; font-size: 22px; letter-spacing: 0.3px; }
+  header h1 span { color: var(--accent2); }
+  header p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+  .status {
+    font-size: 13px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--panel);
+  }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 32px 60px; }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin: 32px 0 14px; }
+  .grid { display: grid; gap: 18px; }
+  .m3 { grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 900px) { .m3 { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px;
+  }
+  .card h3 { margin: 0 0 4px; font-size: 16px; }
+  .card .sub { color: var(--muted); font-size: 12px; margin-bottom: 16px; }
+  .metric-row { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px dashed var(--line); font-size: 14px; }
+  .metric-row:last-child { border-bottom: none; }
+  .metric-row .k { color: var(--muted); }
+  .metric-row .v { font-variant-numeric: tabular-nums; font-weight: 600; }
+  .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 6px; background: var(--panel2); color: var(--accent2); border: 1px solid var(--line); margin-bottom: 10px; }
+  .best { color: var(--green); }
+  label { display: block; font-size: 12px; color: var(--muted); margin: 10px 0 4px; }
+  input, select {
+    width: 100%;
+    padding: 9px 11px;
+    background: var(--panel2);
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    color: var(--text);
+    font-size: 14px;
+  }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  button {
+    margin-top: 16px;
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 10px;
+    background: var(--accent);
+    color: #1b1410;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  button:hover { background: var(--accent2); }
+  .result {
+    margin-top: 16px;
+    padding: 16px;
+    border-radius: 10px;
+    background: var(--panel2);
+    border: 1px solid var(--line);
+    display: none;
+  }
+  .result.show { display: block; }
+  .result .big { font-size: 26px; font-weight: 700; color: var(--accent2); }
+  .result .lbl { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+  .result.err .big { color: #e07a7a; font-size: 16px; }
+  .seg-detail { margin-top: 12px; font-size: 13px; color: var(--muted); }
+  .seg-detail span { color: var(--text); font-weight: 600; }
+  footer { text-align: center; color: var(--muted); font-size: 12px; padding: 24px; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>☕ <span>Coffify</span> — Micro-Retail Intelligence</h1>
+    <p>Demand · Pricing · Customer Retention</p>
+  </div>
+  <div class="status" id="status"><span class="dot" style="background:#777"></span>checking…</div>
+</header>
+
+<div class="wrap">
+
+  <h2>Model Performance</h2>
+  <div class="grid m3">
+    <div class="card">
+      <span class="tag">Classification · drink demand</span>
+      <h3>Which drink?</h3>
+      <div class="sub">Logistic Regression vs Random Forest</div>
+      <div id="m-class"></div>
+    </div>
+    <div class="card">
+      <span class="tag">Regression · shift revenue</span>
+      <h3>How much revenue?</h3>
+      <div class="sub">Linear Regression vs Gradient Boosting</div>
+      <div id="m-reg"></div>
+    </div>
+    <div class="card">
+      <span class="tag">Clustering · segments</span>
+      <h3>Who are the regulars?</h3>
+      <div class="sub">K-Means, best k by silhouette</div>
+      <div id="m-clu"></div>
+    </div>
+  </div>
+
+  <h2>Live Predictions</h2>
+  <div class="grid m3">
+
+    <div class="card">
+      <h3>Drink Predictor</h3>
+      <div class="sub">Predict the likely beverage for a visit</div>
+      <div class="two">
+        <div><label>Hour (0–23)</label><input id="c_hour" type="number" value="9" min="0" max="23"></div>
+        <div><label>Day of week (0=Mon)</label><input id="c_dow" type="number" value="1" min="0" max="6"></div>
+      </div>
+      <label>Shift period</label>
+      <select id="c_shift"><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Night</option></select>
+      <div class="two">
+        <div><label>Weekend?</label><select id="c_wknd"><option value="0">No</option><option value="1">Yes</option></select></div>
+        <div><label>Payment</label><select id="c_cash"><option value="card">Card</option><option value="cash">Cash</option></select></div>
+      </div>
+      <button onclick="predictCoffee()">Predict Drink</button>
+      <div class="result" id="r_coffee"><div class="lbl">Predicted drink</div><div class="big" id="r_coffee_v"></div></div>
+    </div>
+
+    <div class="card">
+      <h3>Revenue Predictor</h3>
+      <div class="sub">Forecast total revenue for a shift</div>
+      <div class="two">
+        <div><label>Transaction count</label><input id="r_count" type="number" value="18" min="0"></div>
+        <div><label>Card ratio (0–1)</label><input id="r_ratio" type="number" value="0.4" min="0" max="1" step="0.05"></div>
+      </div>
+      <div class="two">
+        <div><label>Day of week (0=Mon)</label><input id="r_dow" type="number" value="2" min="0" max="6"></div>
+        <div><label>Rush hour?</label><select id="r_rush"><option value="1">Yes</option><option value="0">No</option></select></div>
+      </div>
+      <button onclick="predictRevenue()">Predict Revenue</button>
+      <div class="result" id="r_rev"><div class="lbl">Estimated shift revenue</div><div class="big" id="r_rev_v"></div></div>
+    </div>
+
+    <div class="card">
+      <h3>Customer Segment</h3>
+      <div class="sub">Assign a repeat cardholder to a segment</div>
+      <div class="two">
+        <div><label>Total visits</label><input id="s_visits" type="number" value="12" min="1"></div>
+        <div><label>Avg spend (UAH)</label><input id="s_spend" type="number" value="34.5" min="0" step="0.5"></div>
+      </div>
+      <div class="two">
+        <div><label>Preferred hour</label><input id="s_hour" type="number" value="9" min="0" max="23"></div>
+        <div><label>Unique drinks</label><input id="s_drinks" type="number" value="3" min="1"></div>
+      </div>
+      <button onclick="predictSegment()">Find Segment</button>
+      <div class="result" id="r_seg"><div class="lbl">Assigned segment</div><div class="big" id="r_seg_v"></div><div class="seg-detail" id="r_seg_d"></div></div>
+    </div>
+
+  </div>
+</div>
+
+<footer>Coffify · FastAPI + scikit-learn · served at this origin</footer>
+
+<script>
+let metricsCache = {};
+
+async function loadStatus() {
+  try {
+    const h = await (await fetch("/health")).json();
+    const all = Object.values(h.models_loaded).every(Boolean);
+    const color = all ? "var(--green)" : "#d8a84a";
+    const txt = all ? "all models loaded" : "some models missing — train first";
+    document.getElementById("status").innerHTML =
+      '<span class="dot" style="background:' + color + '"></span>' + txt;
+  } catch (e) {
+    document.getElementById("status").innerHTML =
+      '<span class="dot" style="background:#e07a7a"></span>API offline';
+  }
+}
+
+function row(k, v, cls) {
+  return '<div class="metric-row"><span class="k">' + k + '</span><span class="v ' + (cls||"") + '">' + v + '</span></div>';
+}
+
+async function loadMetrics() {
+  let m;
+  try { m = await (await fetch("/metrics")).json(); } catch (e) { return; }
+  metricsCache = m;
+
+  if (m.classification) {
+    const b = m.classification.baseline_logistic_regression;
+    const i = m.classification.improved_random_forest;
+    document.getElementById("m-class").innerHTML =
+      row("LR accuracy", (b.accuracy*100).toFixed(1) + "%") +
+      row("RF accuracy", (i.accuracy*100).toFixed(1) + "%", "best") +
+      row("LR F1", b.f1_weighted.toFixed(3)) +
+      row("RF F1", i.f1_weighted.toFixed(3), "best") +
+      row("Classes", m.classification.n_classes);
+  } else {
+    document.getElementById("m-class").innerHTML = '<div class="sub">Not trained yet.</div>';
+  }
+
+  if (m.regression) {
+    const b = m.regression.baseline_linear_regression;
+    const i = m.regression.improved_gradient_boosting;
+    const bestR2 = i.r2 >= b.r2;
+    document.getElementById("m-reg").innerHTML =
+      row("LinReg R²", b.r2.toFixed(3), bestR2 ? "" : "best") +
+      row("GBR R²", i.r2.toFixed(3), bestR2 ? "best" : "") +
+      row("LinReg RMSE", b.rmse.toFixed(2)) +
+      row("GBR RMSE", i.rmse.toFixed(2)) +
+      row("GBR MAE", i.mae.toFixed(2));
+  } else {
+    document.getElementById("m-reg").innerHTML = '<div class="sub">Not trained yet.</div>';
+  }
+
+  if (m.clustering) {
+    const c = m.clustering;
+    let html = row("Best k", c.best_k, "best") + row("Silhouette", c.best_silhouette.toFixed(3));
+    for (const k in c.silhouette_by_k) { html += row("k = " + k, c.silhouette_by_k[k].toFixed(3)); }
+    document.getElementById("m-clu").innerHTML = html;
+  } else {
+    document.getElementById("m-clu").innerHTML = '<div class="sub">Not trained yet.</div>';
+  }
+}
+
+async function post(url, body) {
+  const res = await fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+  });
+  if (!res.ok) { const e = await res.json().catch(()=>({detail:"error"})); throw new Error(e.detail || res.status); }
+  return res.json();
+}
+
+function showErr(id, msg) {
+  const el = document.getElementById(id);
+  el.classList.add("show", "err");
+  el.querySelector(".big").textContent = msg;
+}
+
+async function predictCoffee() {
+  const body = {
+    hour: +c_hour.value, day_of_week: +c_dow.value, is_weekend: +c_wknd.value,
+    shift_period: c_shift.value, cash_type: c_cash.value,
+  };
+  try {
+    const d = await post("/predict/coffee", body);
+    const el = document.getElementById("r_coffee");
+    el.classList.remove("err"); el.classList.add("show");
+    document.getElementById("r_coffee_v").textContent = d.predicted_coffee;
+  } catch (e) { showErr("r_coffee", e.message); }
+}
+
+async function predictRevenue() {
+  const body = {
+    transaction_count: +r_count.value, card_ratio: +r_ratio.value,
+    day_of_week: +r_dow.value, is_rush_hour: +r_rush.value,
+  };
+  try {
+    const d = await post("/predict/revenue", body);
+    const el = document.getElementById("r_rev");
+    el.classList.remove("err"); el.classList.add("show");
+    document.getElementById("r_rev_v").textContent = d.predicted_revenue.toFixed(2) + " UAH";
+  } catch (e) { showErr("r_rev", e.message); }
+}
+
+async function predictSegment() {
+  const body = {
+    total_visits: +s_visits.value, avg_spend: +s_spend.value,
+    preferred_hour: +s_hour.value, unique_drinks: +s_drinks.value,
+  };
+  try {
+    const d = await post("/predict/segment", body);
+    const el = document.getElementById("r_seg");
+    el.classList.remove("err"); el.classList.add("show");
+    document.getElementById("r_seg_v").textContent = "Segment " + d.cluster;
+    let detail = "";
+    const cen = metricsCache.clustering && metricsCache.clustering.centroids;
+    if (cen && cen[d.cluster]) {
+      const c = cen[d.cluster];
+      detail = "Typical member: <span>" + c.total_visits + "</span> visits · avg spend <span>" +
+        c.avg_spend + " UAH</span> · peak hour <span>" + Math.round(c.preferred_hour) +
+        ":00</span> · <span>" + Math.round(c.unique_drinks) + "</span> unique drinks (" + c.members + " customers).";
+    }
+    document.getElementById("r_seg_d").innerHTML = detail;
+  } catch (e) { showErr("r_seg", e.message); }
+}
+
+loadStatus();
+loadMetrics();
+</script>
+</body>
+</html>

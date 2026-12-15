@@ -1,7 +1,9 @@
 import os
+import json
 import joblib
 import pandas as pd
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import HTMLResponse
 
 from api.schemas import (
     CoffeeRequest, CoffeeResponse,
@@ -10,6 +12,7 @@ from api.schemas import (
 )
 
 models_dir = os.environ.get("COFFIFY_MODELS", "models")
+static_dir = os.path.join(os.path.dirname(__file__), "static")
 
 app = FastAPI(
     title="Coffify API",
@@ -29,12 +32,34 @@ for key, fname in [
         models[key] = joblib.load(model_path)
 
 
+@app.get("/", response_class=HTMLResponse)
+def dashboard():
+    index_path = os.path.join(static_dir, "index.html")
+    with open(index_path, encoding="utf-8") as f:
+        return HTMLResponse(f.read())
+
+
 @app.get("/health")
 def health():
     return {
         "status": "ok",
         "models_loaded": {k: (k in models) for k in ["classifier", "regressor", "clusterer"]},
     }
+
+
+@app.get("/metrics")
+def metrics():
+    out = {}
+    for key, fname in [
+        ("classification", "classifier_metrics.json"),
+        ("regression", "regressor_metrics.json"),
+        ("clustering", "clusterer_metrics.json"),
+    ]:
+        path = os.path.join(models_dir, fname)
+        if os.path.exists(path):
+            with open(path) as f:
+                out[key] = json.load(f)
+    return out
 
 
 @app.post("/predict/coffee", response_model=CoffeeResponse)
