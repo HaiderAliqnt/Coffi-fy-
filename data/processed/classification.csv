@@ -1,0 +1,3637 @@
+hour,day_of_week,is_weekend,shift_period,cash_type,coffee_name
+10,4,0,Morning,card,Latte
+12,4,0,Afternoon,card,Hot Chocolate
+12,4,0,Afternoon,card,Hot Chocolate
+13,4,0,Afternoon,card,Americano
+13,4,0,Afternoon,card,Latte
+15,4,0,Afternoon,card,Americano with Milk
+16,4,0,Afternoon,card,Hot Chocolate
+18,4,0,Evening,card,Americano with Milk
+19,4,0,Evening,card,Cocoa
+19,4,0,Evening,card,Americano with Milk
+19,4,0,Evening,card,Americano with Milk
+10,5,1,Morning,card,Americano
+10,5,1,Morning,cash,Latte
+10,5,1,Morning,card,Americano with Milk
+11,5,1,Morning,card,Americano with Milk
+14,5,1,Afternoon,card,Americano
+16,5,1,Afternoon,card,Americano with Milk
+17,5,1,Evening,card,Americano
+10,6,1,Morning,cash,Latte
+10,6,1,Morning,card,Latte
+11,6,1,Morning,card,Cortado
+12,6,1,Afternoon,card,Americano
+13,6,1,Afternoon,card,Hot Chocolate
+17,6,1,Evening,card,Cocoa
+17,6,1,Evening,card,Cortado
+18,6,1,Evening,card,Americano with Milk
+18,6,1,Evening,card,Americano with Milk
+18,6,1,Evening,card,Hot Chocolate
+10,0,0,Morning,card,Latte
+10,0,0,Morning,card,Latte
+11,0,0,Morning,card,Americano with Milk
+14,0,0,Afternoon,card,Espresso
+9,1,0,Morning,card,Latte
+14,1,0,Afternoon,card,Latte
+17,1,0,Evening,card,Latte
+17,1,0,Evening,card,Hot Chocolate
+17,1,0,Evening,card,Cocoa
+17,1,0,Evening,card,Hot Chocolate
+17,1,0,Evening,card,Hot Chocolate
+17,1,0,Evening,card,Cortado
+18,1,0,Evening,card,Hot Chocolate
+12,2,0,Afternoon,cash,Americano with Milk
+13,2,0,Afternoon,card,Americano
+13,2,0,Afternoon,card,Cortado
+14,2,0,Afternoon,card,Cappuccino
+14,2,0,Afternoon,card,Cappuccino
+10,3,0,Morning,cash,Latte
+10,3,0,Morning,card,Hot Chocolate
+11,3,0,Morning,card,Latte
+11,3,0,Morning,cash,Latte
+15,3,0,Afternoon,card,Americano
+15,3,0,Afternoon,card,Americano with Milk
+10,4,0,Morning,card,Cortado
+12,4,0,Afternoon,card,Cappuccino
+13,4,0,Afternoon,card,Americano
+14,4,0,Afternoon,card,Americano
+14,4,0,Afternoon,card,Americano
+14,4,0,Afternoon,card,Americano with Milk
+18,4,0,Evening,card,Latte
+18,4,0,Evening,card,Latte
+11,5,1,Morning,cash,Hot Chocolate
+12,5,1,Afternoon,card,Espresso
+12,5,1,Afternoon,card,Americano
+12,5,1,Afternoon,card,Cappuccino
+12,5,1,Afternoon,card,Americano
+12,5,1,Afternoon,card,Americano
+13,5,1,Afternoon,card,Latte
+13,5,1,Afternoon,card,Americano with Milk
+13,5,1,Afternoon,card,Cortado
+13,5,1,Afternoon,card,Cappuccino
+14,5,1,Afternoon,card,Americano with Milk
+14,5,1,Afternoon,card,Hot Chocolate
+19,5,1,Evening,card,Cappuccino
+19,5,1,Evening,card,Hot Chocolate
+7,6,1,Morning,cash,Americano
+7,6,1,Morning,cash,Americano with Milk
+10,6,1,Morning,cash,Latte
+11,6,1,Morning,card,Espresso
+17,6,1,Evening,cash,Americano with Milk
+19,6,1,Evening,card,Latte
+19,6,1,Evening,card,Cortado
+10,0,0,Morning,cash,Latte
+11,0,0,Morning,cash,Cappuccino
+11,0,0,Morning,cash,Cortado
+11,0,0,Morning,cash,Americano
+11,0,0,Morning,card,Cappuccino
+16,0,0,Afternoon,card,Americano
+16,0,0,Afternoon,card,Latte
+16,0,0,Afternoon,card,Cortado
+10,1,0,Morning,cash,Latte
+10,1,0,Morning,card,Americano
+10,1,0,Morning,card,Cortado
+11,1,0,Morning,card,Hot Chocolate
+12,1,0,Afternoon,card,Americano with Milk
+12,1,0,Afternoon,card,Americano
+16,1,0,Afternoon,card,Americano
+11,2,0,Morning,card,Hot Chocolate
+11,2,0,Morning,card,Americano
+12,2,0,Afternoon,card,Americano
+12,2,0,Afternoon,card,Americano
+12,2,0,Afternoon,cash,Espresso
+14,2,0,Afternoon,card,Americano with Milk
+15,2,0,Afternoon,card,Espresso
+15,2,0,Afternoon,card,Espresso
+16,2,0,Afternoon,card,Espresso
+10,3,0,Morning,cash,Latte
+10,3,0,Morning,card,Latte
+10,3,0,Morning,card,Hot Chocolate
+13,3,0,Afternoon,card,Cortado
+13,3,0,Afternoon,card,Americano
+13,3,0,Afternoon,card,Americano with Milk
+13,3,0,Afternoon,card,Espresso
+15,3,0,Afternoon,card,Latte
+16,3,0,Afternoon,card,Americano with Milk
+16,3,0,Afternoon,card,Espresso
+18,3,0,Evening,card,Hot Chocolate
+19,3,0,Evening,card,Cortado
+10,4,0,Morning,cash,Latte
+10,4,0,Morning,card,Hot Chocolate
+18,4,0,Evening,card,Americano
+12,5,1,Afternoon,card,Americano with Milk
+12,5,1,Afternoon,card,Americano
+15,5,1,Afternoon,card,Cortado
+16,5,1,Afternoon,card,Cortado
+16,5,1,Afternoon,card,Cortado
+17,5,1,Evening,card,Americano with Milk
+10,6,1,Morning,cash,Latte
+12,6,1,Afternoon,card,Cortado
+11,0,0,Morning,card,Cortado
+15,0,0,Afternoon,card,Americano
+15,0,0,Afternoon,card,Americano
+15,0,0,Afternoon,card,Americano
+10,1,0,Morning,cash,Cortado
+14,1,0,Afternoon,card,Latte
+14,1,0,Afternoon,card,Latte
+15,1,0,Afternoon,card,Hot Chocolate
+16,1,0,Afternoon,card,Americano with Milk
+19,1,0,Evening,cash,Hot Chocolate
+11,2,0,Morning,card,Cortado
+12,2,0,Afternoon,cash,Latte
+12,2,0,Afternoon,card,Cortado
+13,2,0,Afternoon,card,Cappuccino
+16,2,0,Afternoon,card,Cocoa
+17,2,0,Evening,card,Latte
+10,3,0,Morning,cash,Cappuccino
+12,3,0,Afternoon,card,Cortado
+12,3,0,Afternoon,card,Cappuccino
+17,3,0,Evening,cash,Americano
+17,3,0,Evening,card,Cortado
+19,3,0,Evening,card,Latte
+10,4,0,Morning,card,Americano with Milk
+13,4,0,Afternoon,card,Americano with Milk
+16,4,0,Afternoon,cash,Cappuccino
+17,4,0,Evening,card,Americano
+17,4,0,Evening,card,Espresso
+17,4,0,Evening,card,Americano
+10,5,1,Morning,card,Latte
+10,5,1,Morning,card,Americano with Milk
+13,5,1,Afternoon,card,Cappuccino
+13,5,1,Afternoon,card,Cocoa
+14,5,1,Afternoon,card,Americano with Milk
+15,5,1,Afternoon,card,Latte
+15,5,1,Afternoon,card,Americano with Milk
+16,5,1,Afternoon,card,Cortado
+10,6,1,Morning,cash,Latte
+18,6,1,Evening,card,Latte
+10,0,0,Morning,card,Latte
+11,0,0,Morning,cash,Americano with Milk
+14,0,0,Afternoon,card,Latte
+14,0,0,Afternoon,card,Latte
+18,0,0,Evening,card,Americano with Milk
+19,0,0,Evening,card,Cappuccino
+10,1,0,Morning,card,Cocoa
+10,1,0,Morning,card,Latte
+10,1,0,Morning,card,Latte
+11,1,0,Morning,card,Cortado
+13,1,0,Afternoon,card,Americano
+13,1,0,Afternoon,card,Cortado
+13,1,0,Afternoon,card,Cortado
+13,1,0,Afternoon,card,Americano
+15,1,0,Afternoon,card,Latte
+18,1,0,Evening,card,Latte
+18,1,0,Evening,card,Hot Chocolate
+11,2,0,Morning,card,Cortado
+11,2,0,Morning,card,Americano with Milk
+12,2,0,Afternoon,card,Americano with Milk
+13,2,0,Afternoon,card,Hot Chocolate
+14,2,0,Afternoon,card,Cappuccino
+14,2,0,Afternoon,card,Americano
+18,2,0,Evening,card,Cortado
+19,2,0,Evening,cash,Latte
+14,3,0,Afternoon,card,Cortado
+17,3,0,Evening,card,Cortado
+17,3,0,Evening,card,Americano
+17,3,0,Evening,card,Latte
+10,4,0,Morning,card,Latte
+12,4,0,Afternoon,card,Cappuccino
+12,4,0,Afternoon,card,Cappuccino
+13,4,0,Afternoon,cash,Cappuccino
+11,5,1,Morning,card,Latte
+13,5,1,Afternoon,cash,Cappuccino
+16,5,1,Afternoon,card,Latte
+16,5,1,Afternoon,card,Latte
+16,5,1,Afternoon,card,Americano with Milk
+10,6,1,Morning,card,Cappuccino
+19,6,1,Evening,cash,Americano
+10,0,0,Morning,card,Americano
+10,0,0,Morning,card,Americano with Milk
+10,0,0,Morning,card,Americano with Milk
+11,0,0,Morning,card,Americano with Milk
+17,0,0,Evening,cash,Cappuccino
+18,0,0,Evening,card,Americano with Milk
+18,0,0,Evening,card,Hot Chocolate
+10,1,0,Morning,card,Latte
+16,1,0,Afternoon,card,Americano
+16,1,0,Afternoon,card,Cortado
+19,1,0,Evening,cash,Cappuccino
+10,2,0,Morning,card,Cortado
+10,2,0,Morning,card,Americano
+13,2,0,Afternoon,card,Cappuccino
+15,2,0,Afternoon,cash,Cortado
+10,3,0,Morning,card,Latte
+11,3,0,Morning,card,Latte
+11,3,0,Morning,card,Cappuccino
+12,3,0,Afternoon,card,Cortado
+19,3,0,Evening,cash,Latte
+10,4,0,Morning,card,Americano
+10,4,0,Morning,card,Americano
+11,4,0,Morning,card,Cortado
+12,4,0,Afternoon,card,Americano with Milk
+14,4,0,Afternoon,card,Latte
+14,4,0,Afternoon,card,Cortado
+15,4,0,Afternoon,cash,Latte
+15,4,0,Afternoon,cash,Cappuccino
+15,4,0,Afternoon,cash,Americano
+16,4,0,Afternoon,cash,Cocoa
+16,4,0,Afternoon,card,Espresso
+12,5,1,Afternoon,card,Americano with Milk
+14,5,1,Afternoon,card,Cappuccino
+14,5,1,Afternoon,card,Americano
+14,5,1,Afternoon,card,Latte
+10,6,1,Morning,card,Latte
+12,6,1,Afternoon,card,Cappuccino
+12,6,1,Afternoon,card,Cappuccino
+14,6,1,Afternoon,card,Cortado
+14,6,1,Afternoon,card,Espresso
+18,6,1,Evening,card,Hot Chocolate
+18,6,1,Evening,card,Americano with Milk
+10,0,0,Morning,card,Americano with Milk
+10,0,0,Morning,card,Cappuccino
+11,0,0,Morning,card,Americano
+11,0,0,Morning,card,Cappuccino
+12,0,0,Afternoon,cash,Espresso
+15,0,0,Afternoon,cash,Americano with Milk
+16,0,0,Afternoon,card,Latte
+18,0,0,Evening,card,Americano
+19,0,0,Evening,card,Americano with Milk
+19,0,0,Evening,card,Cappuccino
+10,1,0,Morning,cash,Cappuccino
+10,1,0,Morning,cash,Americano
+11,1,0,Morning,card,Latte
+15,1,0,Afternoon,card,Hot Chocolate
+17,1,0,Evening,card,Hot Chocolate
+10,2,0,Morning,cash,Espresso
+17,2,0,Evening,cash,Hot Chocolate
+17,2,0,Evening,card,Espresso
+18,2,0,Evening,card,Cappuccino
+20,2,0,Evening,card,Latte
+10,3,0,Morning,card,Americano
+10,3,0,Morning,card,Americano
+16,3,0,Afternoon,card,Latte
+19,3,0,Evening,card,Cappuccino
+19,3,0,Evening,card,Americano with Milk
+19,4,0,Evening,card,Hot Chocolate
+19,4,0,Evening,card,Cortado
+12,5,1,Afternoon,card,Latte
+12,5,1,Afternoon,card,Americano
+15,5,1,Afternoon,cash,Hot Chocolate
+15,5,1,Afternoon,cash,Hot Chocolate
+16,5,1,Afternoon,card,Cappuccino
+16,5,1,Afternoon,card,Latte
+17,5,1,Evening,card,Cappuccino
+17,5,1,Evening,card,Cappuccino
+10,6,1,Morning,cash,Latte
+12,6,1,Afternoon,card,Cappuccino
+12,6,1,Afternoon,cash,Cortado
+12,6,1,Afternoon,cash,Cortado
+12,6,1,Afternoon,cash,Americano with Milk
+13,6,1,Afternoon,card,Cortado
+14,6,1,Afternoon,card,Americano
+14,6,1,Afternoon,card,Americano
+14,6,1,Afternoon,card,Americano
+15,6,1,Afternoon,card,Cappuccino
+16,6,1,Afternoon,card,Cortado
+17,6,1,Evening,card,Latte
+18,6,1,Evening,card,Cappuccino
+11,0,0,Morning,card,Americano
+17,0,0,Evening,card,Americano
+17,0,0,Evening,card,Americano with Milk
+19,0,0,Evening,card,Americano with Milk
+19,0,0,Evening,cash,Espresso
+10,1,0,Morning,cash,Americano with Milk
+10,1,0,Morning,card,Americano with Milk
+12,1,0,Afternoon,card,Cocoa
+12,1,0,Afternoon,card,Cortado
+15,1,0,Afternoon,card,Americano
+17,1,0,Evening,card,Americano with Milk
+17,1,0,Evening,card,Cappuccino
+18,1,0,Evening,card,Cocoa
+13,2,0,Afternoon,card,Americano
+13,2,0,Afternoon,card,Espresso
+16,2,0,Afternoon,cash,Cappuccino
+17,2,0,Evening,card,Cappuccino
+17,2,0,Evening,card,Cappuccino
+18,2,0,Evening,card,Cortado
+11,3,0,Morning,card,Americano
+11,3,0,Morning,card,Americano
+13,3,0,Afternoon,card,Americano with Milk
+13,3,0,Afternoon,card,Cortado
+14,3,0,Afternoon,card,Cappuccino
+14,3,0,Afternoon,card,Latte
+17,3,0,Evening,card,Latte
+18,3,0,Evening,card,Cappuccino
+19,3,0,Evening,card,Hot Chocolate
+19,3,0,Evening,card,Hot Chocolate
+10,4,0,Morning,card,Latte
+13,4,0,Afternoon,card,Americano with Milk
+13,4,0,Afternoon,card,Cappuccino
+13,4,0,Afternoon,card,Hot Chocolate
+13,4,0,Afternoon,card,Cappuccino
+18,4,0,Evening,card,Cocoa
+18,4,0,Evening,card,Americano with Milk
+11,5,1,Morning,cash,Americano with Milk
+12,5,1,Afternoon,card,Americano with Milk
+12,5,1,Afternoon,card,Americano with Milk
+13,5,1,Afternoon,card,Americano
+13,5,1,Afternoon,card,Americano with Milk
+13,5,1,Afternoon,card,Hot Chocolate
+14,5,1,Afternoon,card,Cappuccino
+15,5,1,Afternoon,card,Americano with Milk
+15,5,1,Afternoon,card,Americano with Milk
+15,5,1,Afternoon,card,Americano with Milk
+17,5,1,Evening,cash,Cocoa
+18,5,1,Evening,card,Cappuccino
+18,5,1,Evening,card,Cappuccino
+19,5,1,Evening,card,Latte
+11,6,1,Morning,card,Latte
+14,6,1,Afternoon,card,Americano
+17,6,1,Evening,cash,Cappuccino
+11,0,0,Morning,card,Americano
+11,0,0,Morning,card,Americano with Milk
+18,0,0,Evening,cash,Latte
+19,0,0,Evening,card,Latte
+20,0,0,Evening,cash,Cappuccino
+14,1,0,Afternoon,card,Cappuccino
+14,1,0,Afternoon,card,Americano with Milk
+14,1,0,Afternoon,card,Cappuccino
+19,1,0,Evening,card,Americano with Milk
+19,1,0,Evening,card,Americano with Milk
+10,2,0,Morning,card,Latte
+10,2,0,Morning,card,Americano with Milk
+11,2,0,Morning,card,Americano with Milk
+11,2,0,Morning,card,Americano with Milk
+12,2,0,Afternoon,card,Americano with Milk
+16,2,0,Afternoon,card,Americano with Milk
+19,2,0,Evening,card,Americano with Milk
+19,2,0,Evening,card,Cappuccino
+10,3,0,Morning,card,Americano
+15,3,0,Afternoon,card,Latte
+17,3,0,Evening,card,Americano
+17,3,0,Evening,card,Americano
+10,4,0,Morning,card,Latte
+12,4,0,Afternoon,card,Latte
+13,4,0,Afternoon,card,Cappuccino
+15,4,0,Afternoon,card,Americano
+15,4,0,Afternoon,card,Americano
+16,4,0,Afternoon,card,Cortado
+16,4,0,Afternoon,card,Americano
+19,4,0,Evening,card,Hot Chocolate
+19,4,0,Evening,card,Cocoa
+15,5,1,Afternoon,card,Cappuccino
+10,6,1,Morning,card,Latte
+12,6,1,Afternoon,card,Cappuccino
+18,6,1,Evening,card,Americano
+18,6,1,Evening,card,Americano
+18,6,1,Evening,card,Latte
+11,0,0,Morning,card,Cortado
+13,0,0,Afternoon,card,Americano
+13,0,0,Afternoon,card,Cortado
+13,0,0,Afternoon,card,Cortado
+13,0,0,Afternoon,card,Americano with Milk
+18,0,0,Evening,card,Cappuccino
+19,0,0,Evening,card,Cappuccino
+19,0,0,Evening,card,Cappuccino
+10,1,0,Morning,card,Latte
+10,1,0,Morning,card,Americano with Milk
+10,1,0,Morning,card,Americano with Milk
+13,1,0,Afternoon,card,Americano
+13,1,0,Afternoon,card,Americano with Milk
+19,1,0,Evening,card,Cappuccino
+19,1,0,Evening,card,Americano with Milk
+19,1,0,Evening,card,Latte
+10,3,0,Morning,card,Americano
+11,3,0,Morning,cash,Latte
+13,3,0,Afternoon,card,Americano with Milk
+18,3,0,Evening,card,Cappuccino
+18,3,0,Evening,card,Americano with Milk
+19,3,0,Evening,card,Latte
+19,3,0,Evening,card,Cappuccino
+10,4,0,Morning,cash,Latte
+14,4,0,Afternoon,card,Latte
+17,4,0,Evening,card,Latte
+10,0,0,Morning,card,Americano
+10,0,0,Morning,card,Cappuccino
+10,0,0,Morning,card,Americano with Milk
+10,0,0,Morning,card,Americano
+10,0,0,Morning,card,Cortado
+11,0,0,Morning,cash,Americano
+13,0,0,Afternoon,card,Cortado
+13,0,0,Afternoon,card,Americano
+19,0,0,Evening,card,Cappuccino
+19,0,0,Evening,card,Cappuccino
+10,1,0,Morning,card,Cocoa
+11,1,0,Morning,card,Cortado
+13,1,0,Afternoon,card,Cortado
+16,1,0,Afternoon,card,Cocoa
+16,1,0,Afternoon,card,Americano
+17,1,0,Evening,card,Cappuccino
+17,1,0,Evening,card,Latte
+18,1,0,Evening,cash,Americano with Milk
+19,1,0,Evening,card,Cappuccino
+19,1,0,Evening,card,Cappuccino
+10,2,0,Morning,card,Latte
+12,3,0,Afternoon,card,Cappuccino
+13,3,0,Afternoon,card,Americano
+13,3,0,Afternoon,card,Latte
+13,3,0,Afternoon,card,Latte
+13,3,0,Afternoon,card,Latte
+16,3,0,Afternoon,card,Americano
+16,3,0,Afternoon,card,Americano
+18,3,0,Evening,card,Americano
+18,3,0,Evening,card,Americano with Milk
+10,4,0,Morning,cash,Latte
+15,4,0,Afternoon,card,Latte
+15,4,0,Afternoon,card,Latte
+16,4,0,Afternoon,cash,Americano with Milk
+11,5,1,Morning,card,Latte
+17,5,1,Evening,cash,Latte
+17,5,1,Evening,card,Americano with Milk
+17,5,1,Evening,card,Cocoa
+17,5,1,Evening,card,Cappuccino
+17,5,1,Evening,card,Americano with Milk
+18,5,1,Evening,card,Cappuccino
+19,5,1,Evening,card,Latte
+10,6,1,Morning,card,Latte
+13,6,1,Afternoon,card,Latte
+13,6,1,Afternoon,card,Americano
+15,6,1,Afternoon,card,Latte
+15,6,1,Afternoon,card,Americano with Milk
+15,6,1,Afternoon,card,Americano with Milk
+16,6,1,Afternoon,card,Americano with Milk
+19,6,1,Evening,card,Americano with Milk
+11,0,0,Morning,card,Americano with Milk
+15,0,0,Afternoon,cash,Americano
+15,0,0,Afternoon,cash,Americano
+8,1,0,Morning,card,Americano
+8,1,0,Morning,card,Americano
+8,1,0,Morning,card,Americano
+10,1,0,Morning,card,Cappuccino
+11,1,0,Morning,card,Latte
+11,1,0,Morning,card,Cappuccino
+14,1,0,Afternoon,card,Cappuccino
+14,1,0,Afternoon,card,Americano with Milk
+15,1,0,Afternoon,card,Americano
+16,1,0,Afternoon,card,Americano with Milk
+16,1,0,Afternoon,card,Cappuccino
+22,1,0,Night,card,Hot Chocolate
+8,2,0,Morning,card,Latte
+11,2,0,Morning,card,Espresso
+11,2,0,Morning,card,Americano
+13,2,0,Afternoon,card,Americano
+13,2,0,Afternoon,card,Americano
+13,2,0,Afternoon,card,Americano
+13,2,0,Afternoon,card,Americano with Milk
+14,2,0,Afternoon,cash,Americano
+14,2,0,Afternoon,card,Cortado
+14,2,0,Afternoon,card,Cortado
+17,2,0,Evening,card,Espresso
+20,2,0,Evening,card,Cappuccino
+10,3,0,Morning,card,Americano with Milk
+10,3,0,Morning,card,Americano with Milk
+11,3,0,Morning,cash,Latte
+11,3,0,Morning,cash,Cappuccino
+12,3,0,Afternoon,card,Americano with Milk
+15,3,0,Afternoon,card,Hot Chocolate
+17,3,0,Evening,card,Latte
+18,3,0,Evening,card,Hot Chocolate
+18,3,0,Evening,card,Latte
+9,4,0,Morning,card,Americano
+11,4,0,Morning,card,Americano with Milk
+14,4,0,Afternoon,cash,Americano with Milk
+19,4,0,Evening,card,Americano with Milk
+19,4,0,Evening,card,Cappuccino
+20,4,0,Evening,card,Cappuccino
+22,4,0,Night,card,Americano
+22,4,0,Night,card,Latte
+22,4,0,Night,card,Latte
+8,5,1,Morning,card,Cappuccino
+8,5,1,Morning,card,Cappuccino
+11,5,1,Morning,card,Americano with Milk
+16,5,1,Afternoon,card,Americano with Milk
+16,5,1,Afternoon,card,Americano with Milk
+19,5,1,Evening,card,Americano with Milk
+20,5,1,Evening,card,Latte
+22,5,1,Night,cash,Cappuccino
+7,6,1,Morning,card,Americano
+7,6,1,Morning,card,Americano
+8,6,1,Morning,card,Cappuccino
+9,6,1,Morning,cash,Espresso
+12,6,1,Afternoon,card,Americano with Milk
+14,6,1,Afternoon,card,Americano
+15,6,1,Afternoon,card,Americano with Milk
+18,6,1,Evening,card,Americano with Milk
+18,6,1,Evening,card,Espresso
+18,6,1,Evening,card,Hot Chocolate
+19,6,1,Evening,card,Cappuccino
+21,6,1,Evening,card,Cappuccino
+21,6,1,Evening,card,Cappuccino
+10,0,0,Morning,card,Americano with Milk
+10,0,0,Morning,card,Latte
+10,0,0,Morning,card,Latte
+11,0,0,Morning,card,Americano
+11,0,0,Morning,card,Americano
+13,0,0,Afternoon,card,Americano
+13,0,0,Afternoon,card,Americano
+14,0,0,Afternoon,card,Americano with Milk
+14,0,0,Afternoon,card,Cappuccino
+14,0,0,Afternoon,cash,Americano
+17,0,0,Evening,card,Latte
+17,0,0,Evening,card,Latte
+20,0,0,Evening,card,Americano with Milk
+20,0,0,Evening,card,Cocoa
+20,0,0,Evening,card,Cortado
+21,0,0,Evening,card,Americano with Milk
+21,0,0,Evening,card,Americano with Milk
+8,1,0,Morning,card,Latte
+9,1,0,Morning,cash,Americano
+9,1,0,Morning,cash,Americano with Milk
+9,1,0,Morning,cash,Cocoa
+10,1,0,Morning,cash,Latte
+16,1,0,Afternoon,card,Latte
+18,1,0,Evening,card,Espresso
+19,1,0,Evening,card,Cappuccino
+20,1,0,Evening,card,Cappuccino
+9,2,0,Morning,card,Cappuccino
+10,2,0,Morning,card,Americano with Milk
+11,2,0,Morning,card,Cortado
+11,2,0,Morning,card,Americano with Milk
+12,2,0,Afternoon,card,Americano
+12,2,0,Afternoon,card,Americano
+14,2,0,Afternoon,card,Americano with Milk
+19,2,0,Evening,card,Cappuccino
+19,2,0,Evening,card,Cappuccino
+21,2,0,Evening,card,Hot Chocolate
+21,2,0,Evening,card,Cappuccino
+10,3,0,Morning,card,Cappuccino
+12,3,0,Afternoon,card,Espresso
+15,3,0,Afternoon,card,Cappuccino
+15,3,0,Afternoon,card,Cappuccino
+16,3,0,Afternoon,card,Cappuccino
+16,3,0,Afternoon,card,Latte
+17,3,0,Evening,card,Cappuccino
+17,3,0,Evening,card,Latte
+19,3,0,Evening,card,Cortado
+19,3,0,Evening,card,Cappuccino
+19,3,0,Evening,card,Cappuccino
+19,3,0,Evening,card,Cappuccino
+20,3,0,Evening,card,Cappuccino
+20,3,0,Evening,card,Latte
+22,3,0,Night,card,Americano with Milk
+22,3,0,Night,cash,Hot Chocolate
+11,4,0,Morning,card,Cortado
+11,4,0,Morning,card,Americano
+11,4,0,Morning,card,Americano
+16,4,0,Afternoon,card,Hot Chocolate
+18,4,0,Evening,card,Cortado
+18,4,0,Evening,card,Cortado
+22,4,0,Night,card,Americano with Milk
+7,5,1,Morning,cash,Americano
+12,5,1,Afternoon,card,Latte
+12,5,1,Afternoon,cash,Americano
+12,5,1,Afternoon,card,Americano with Milk
+12,5,1,Afternoon,card,Americano with Milk
+12,5,1,Afternoon,card,Americano with Milk
+16,5,1,Afternoon,card,Americano with Milk
+16,5,1,Afternoon,card,Americano
+10,6,1,Morning,card,Latte
+14,6,1,Afternoon,card,Americano with Milk
+14,6,1,Afternoon,card,Cortado
+14,6,1,Afternoon,card,Americano with Milk
+17,6,1,Evening,card,Cappuccino
+18,6,1,Evening,card,Hot Chocolate
+18,6,1,Evening,card,Hot Chocolate
+18,6,1,Evening,card,Americano
+18,6,1,Evening,card,Latte
+20,6,1,Evening,card,Hot Chocolate
+21,6,1,Evening,card,Cappuccino
+21,6,1,Evening,card,Cortado
+21,6,1,Evening,card,Cappuccino
+21,6,1,Evening,card,Latte
+21,6,1,Evening,card,Cappuccino
+11,0,0,Morning,card,Americano
+14,0,0,Afternoon,card,Americano with Milk
+14,0,0,Afternoon,card,Cocoa
+15,0,0,Afternoon,card,Americano
+15,0,0,Afternoon,card,Americano
+17,0,0,Evening,card,Latte
+18,0,0,Evening,card,Americano
+19,0,0,Evening,card,Latte
+19,0,0,Evening,card,Latte
+21,0,0,Evening,card,Americano with Milk
+21,0,0,Evening,card,Cappuccino
+8,1,0,Morning,card,Americano with Milk
+9,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Cappuccino
+13,1,0,Afternoon,card,Cappuccino
+14,1,0,Afternoon,card,Cocoa
+16,1,0,Afternoon,card,Cortado
+17,1,0,Evening,cash,Cappuccino
+19,1,0,Evening,card,Americano
+19,1,0,Evening,card,Latte
+20,1,0,Evening,card,Americano with Milk
+20,1,0,Evening,card,Americano
+9,2,0,Morning,card,Latte
+10,2,0,Morning,cash,Latte
+11,2,0,Morning,card,Hot Chocolate
+15,2,0,Afternoon,card,Americano
+15,2,0,Afternoon,card,Latte
+15,2,0,Afternoon,card,Cappuccino
+16,2,0,Afternoon,card,Latte
+18,2,0,Evening,card,Cortado
+18,2,0,Evening,card,Latte
+20,2,0,Evening,card,Hot Chocolate
+20,2,0,Evening,card,Cocoa
+8,3,0,Morning,card,Cappuccino
+8,3,0,Morning,card,Latte
+8,3,0,Morning,card,Americano with Milk
+9,3,0,Morning,card,Latte
+14,3,0,Afternoon,card,Americano with Milk
+15,3,0,Afternoon,card,Espresso
+15,3,0,Afternoon,card,Espresso
+19,3,0,Evening,card,Cappuccino
+20,3,0,Evening,card,Latte
+20,3,0,Evening,card,Hot Chocolate
+20,3,0,Evening,card,Americano with Milk
+7,4,0,Morning,card,Americano with Milk
+9,4,0,Morning,card,Latte
+9,4,0,Morning,cash,Latte
+10,4,0,Morning,card,Hot Chocolate
+10,4,0,Morning,card,Cocoa
+14,4,0,Afternoon,card,Americano with Milk
+18,4,0,Evening,card,Latte
+18,4,0,Evening,card,Latte
+20,4,0,Evening,card,Cappuccino
+20,4,0,Evening,card,Americano with Milk
+20,4,0,Evening,card,Latte
+22,4,0,Night,card,Cappuccino
+22,4,0,Night,card,Americano with Milk
+22,4,0,Night,card,Cortado
+8,5,1,Morning,card,Cortado
+9,5,1,Morning,card,Latte
+11,5,1,Morning,card,Latte
+14,5,1,Afternoon,card,Americano with Milk
+18,5,1,Evening,card,Americano with Milk
+18,5,1,Evening,card,Americano with Milk
+20,5,1,Evening,card,Cappuccino
+20,5,1,Evening,card,Cappuccino
+20,5,1,Evening,cash,Cocoa
+20,5,1,Evening,card,Cocoa
+21,5,1,Evening,card,Americano with Milk
+20,6,1,Evening,card,Latte
+20,6,1,Evening,card,Americano with Milk
+20,6,1,Evening,card,Cappuccino
+21,6,1,Evening,card,Americano with Milk
+21,6,1,Evening,card,Latte
+22,6,1,Night,cash,Americano with Milk
+10,0,0,Morning,card,Latte
+10,0,0,Morning,card,Latte
+14,0,0,Afternoon,card,Cappuccino
+14,0,0,Afternoon,card,Americano with Milk
+14,0,0,Afternoon,card,Latte
+21,0,0,Evening,cash,Americano with Milk
+21,0,0,Evening,cash,Americano with Milk
+9,1,0,Morning,card,Cortado
+10,1,0,Morning,card,Americano with Milk
+12,1,0,Afternoon,card,Latte
+12,1,0,Afternoon,card,Hot Chocolate
+15,1,0,Afternoon,card,Latte
+17,1,0,Evening,card,Cortado
+17,1,0,Evening,card,Cappuccino
+20,1,0,Evening,card,Hot Chocolate
+20,1,0,Evening,card,Cappuccino
+21,1,0,Evening,card,Cortado
+21,1,0,Evening,card,Americano with Milk
+21,1,0,Evening,card,Americano with Milk
+21,1,0,Evening,card,Americano with Milk
+21,1,0,Evening,card,Americano with Milk
+8,2,0,Morning,card,Cappuccino
+8,2,0,Morning,card,Cappuccino
+9,2,0,Morning,card,Americano
+10,2,0,Morning,card,Latte
+10,2,0,Morning,card,Americano with Milk
+19,2,0,Evening,card,Americano with Milk
+19,2,0,Evening,card,Latte
+20,2,0,Evening,card,Cocoa
+20,2,0,Evening,card,Cortado
+8,3,0,Morning,card,Americano with Milk
+8,3,0,Morning,card,Americano with Milk
+10,3,0,Morning,card,Latte
+12,3,0,Afternoon,card,Americano
+15,3,0,Afternoon,card,Americano with Milk
+15,3,0,Afternoon,card,Cappuccino
+21,3,0,Evening,card,Latte
+21,3,0,Evening,card,Latte
+21,3,0,Evening,card,Cappuccino
+21,3,0,Evening,card,Americano with Milk
+21,3,0,Evening,card,Latte
+8,4,0,Morning,card,Cappuccino
+10,4,0,Morning,card,Espresso
+13,4,0,Afternoon,card,Americano with Milk
+16,4,0,Afternoon,card,Cortado
+16,4,0,Afternoon,card,Cortado
+9,5,1,Morning,card,Cortado
+9,5,1,Morning,card,Americano with Milk
+20,5,1,Evening,card,Cappuccino
+20,5,1,Evening,card,Cappuccino
+8,6,1,Morning,card,Latte
+10,6,1,Morning,card,Latte
+10,6,1,Morning,card,Cappuccino
+11,6,1,Morning,card,Cortado
+11,6,1,Morning,card,Espresso
+11,6,1,Morning,card,Cappuccino
+12,6,1,Afternoon,card,Americano with Milk
+12,6,1,Afternoon,card,Latte
+12,6,1,Afternoon,card,Latte
+15,6,1,Afternoon,card,Cortado
+16,6,1,Afternoon,card,Cappuccino
+19,6,1,Evening,card,Americano with Milk
+21,6,1,Evening,card,Americano
+12,0,0,Afternoon,card,Cappuccino
+12,0,0,Afternoon,card,Latte
+19,0,0,Evening,card,Hot Chocolate
+19,0,0,Evening,card,Hot Chocolate
+19,0,0,Evening,card,Latte
+19,0,0,Evening,card,Latte
+10,1,0,Morning,card,Americano with Milk
+18,1,0,Evening,card,Latte
+18,1,0,Evening,card,Latte
+21,1,0,Evening,card,Hot Chocolate
+21,1,0,Evening,card,Americano with Milk
+21,1,0,Evening,card,Americano with Milk
+10,2,0,Morning,card,Hot Chocolate
+11,2,0,Morning,card,Cappuccino
+17,2,0,Evening,card,Latte
+17,2,0,Evening,card,Latte
+20,2,0,Evening,card,Hot Chocolate
+20,2,0,Evening,card,Americano with Milk
+8,3,0,Morning,card,Americano
+8,3,0,Morning,card,Latte
+9,3,0,Morning,card,Americano with Milk
+9,3,0,Morning,card,Cortado
+17,3,0,Evening,card,Americano with Milk
+17,3,0,Evening,card,Hot Chocolate
+19,3,0,Evening,card,Latte
+20,3,0,Evening,card,Americano with Milk
+20,3,0,Evening,card,Espresso
+20,3,0,Evening,card,Espresso
+20,3,0,Evening,card,Americano with Milk
+21,3,0,Evening,card,Americano with Milk
+7,4,0,Morning,card,Cortado
+10,4,0,Morning,card,Americano
+12,4,0,Afternoon,card,Latte
+18,4,0,Evening,card,Americano with Milk
+11,5,1,Morning,card,Cappuccino
+12,5,1,Afternoon,card,Latte
+12,5,1,Afternoon,card,Americano with Milk
+12,5,1,Afternoon,card,Espresso
+12,5,1,Afternoon,card,Cocoa
+12,5,1,Afternoon,card,Americano with Milk
+16,5,1,Afternoon,card,Americano with Milk
+18,5,1,Evening,card,Americano
+10,6,1,Morning,card,Americano with Milk
+10,6,1,Morning,card,Latte
+11,6,1,Morning,card,Hot Chocolate
+11,6,1,Morning,card,Hot Chocolate
+12,6,1,Afternoon,card,Americano with Milk
+14,6,1,Afternoon,card,Espresso
+15,6,1,Afternoon,card,Americano with Milk
+15,6,1,Afternoon,card,Americano with Milk
+15,6,1,Afternoon,card,Hot Chocolate
+16,6,1,Afternoon,card,Hot Chocolate
+17,6,1,Evening,card,Americano with Milk
+17,6,1,Evening,card,Americano with Milk
+8,0,0,Morning,card,Americano
+10,0,0,Morning,card,Cortado
+10,0,0,Morning,card,Cortado
+10,0,0,Morning,card,Cappuccino
+14,0,0,Afternoon,card,Cappuccino
+16,0,0,Afternoon,card,Cappuccino
+16,0,0,Afternoon,card,Cappuccino
+16,0,0,Afternoon,card,Americano
+18,0,0,Evening,card,Americano
+21,0,0,Evening,card,Americano with Milk
+14,1,0,Afternoon,card,Americano
+14,1,0,Afternoon,card,Cappuccino
+19,1,0,Evening,card,Cappuccino
+19,1,0,Evening,card,Cappuccino
+20,1,0,Evening,card,Cortado
+21,1,0,Evening,card,Americano with Milk
+21,1,0,Evening,card,Americano with Milk
+7,2,0,Morning,card,Latte
+8,2,0,Morning,card,Cortado
+10,2,0,Morning,card,Americano
+11,2,0,Morning,card,Latte
+11,2,0,Morning,card,Cocoa
+14,2,0,Afternoon,card,Americano with Milk
+18,2,0,Evening,card,Cappuccino
+18,2,0,Evening,card,Latte
+19,2,0,Evening,card,Americano with Milk
+21,2,0,Evening,card,Cappuccino
+21,2,0,Evening,card,Americano with Milk
+10,3,0,Morning,card,Latte
+18,3,0,Evening,card,Latte
+19,3,0,Evening,card,Latte
+21,3,0,Evening,card,Latte
+21,3,0,Evening,card,Latte
+21,3,0,Evening,card,Americano with Milk
+9,4,0,Morning,card,Latte
+10,4,0,Morning,card,Americano
+13,4,0,Afternoon,card,Americano with Milk
+13,4,0,Afternoon,card,Americano with Milk
+18,4,0,Evening,card,Espresso
+19,4,0,Evening,card,Latte
+19,4,0,Evening,card,Cappuccino
+19,4,0,Evening,card,Cappuccino
+19,4,0,Evening,card,Cappuccino
+19,4,0,Evening,card,Cappuccino
+19,4,0,Evening,card,Americano
+19,4,0,Evening,card,Americano with Milk
+8,5,1,Morning,card,Cortado
+9,5,1,Morning,card,Americano with Milk
+12,5,1,Afternoon,card,Americano with Milk
+15,5,1,Afternoon,card,Latte
+22,5,1,Night,card,Cappuccino
+18,6,1,Evening,card,Americano with Milk
+18,6,1,Evening,card,Americano with Milk
+21,6,1,Evening,card,Cappuccino
+21,6,1,Evening,card,Latte
+21,6,1,Evening,card,Cappuccino
+11,0,0,Morning,card,Americano with Milk
+11,0,0,Morning,card,Cappuccino
+11,0,0,Morning,card,Cappuccino
+15,0,0,Afternoon,card,Latte
+16,0,0,Afternoon,card,Cappuccino
+16,0,0,Afternoon,card,Cappuccino
+8,1,0,Morning,card,Latte
+10,1,0,Morning,card,Americano with Milk
+10,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Cappuccino
+9,2,0,Morning,card,Latte
+16,2,0,Afternoon,card,Espresso
+16,2,0,Afternoon,card,Americano
+21,2,0,Evening,card,Latte
+21,2,0,Evening,card,Cappuccino
+21,2,0,Evening,card,Americano with Milk
+9,3,0,Morning,card,Americano with Milk
+16,3,0,Afternoon,card,Cortado
+21,3,0,Evening,card,Americano with Milk
+21,3,0,Evening,card,Cappuccino
+8,4,0,Morning,card,Cortado
+17,4,0,Evening,card,Espresso
+21,4,0,Evening,card,Americano with Milk
+21,4,0,Evening,card,Latte
+22,4,0,Night,card,Cappuccino
+9,5,1,Morning,card,Americano with Milk
+11,5,1,Morning,card,Americano with Milk
+11,5,1,Morning,card,Americano with Milk
+12,5,1,Afternoon,card,Cappuccino
+12,5,1,Afternoon,card,Cappuccino
+17,5,1,Evening,card,Cappuccino
+17,5,1,Evening,card,Hot Chocolate
+21,5,1,Evening,card,Latte
+10,6,1,Morning,card,Latte
+13,6,1,Afternoon,card,Espresso
+16,6,1,Afternoon,card,Hot Chocolate
+21,6,1,Evening,card,Americano with Milk
+18,0,0,Evening,card,Espresso
+18,0,0,Evening,card,Cappuccino
+18,0,0,Evening,card,Cappuccino
+10,1,0,Morning,card,Americano with Milk
+10,1,0,Morning,card,Americano
+12,1,0,Afternoon,card,Latte
+14,1,0,Afternoon,card,Americano
+16,1,0,Afternoon,card,Americano with Milk
+22,1,0,Night,card,Americano with Milk
+13,2,0,Afternoon,card,Americano with Milk
+16,2,0,Afternoon,card,Cappuccino
+16,2,0,Afternoon,card,Cappuccino
+16,2,0,Afternoon,card,Americano with Milk
+16,2,0,Afternoon,card,Americano with Milk
+16,2,0,Afternoon,card,Latte
+16,2,0,Afternoon,card,Espresso
+17,2,0,Evening,card,Cappuccino
+19,2,0,Evening,card,Latte
+10,3,0,Morning,card,Americano with Milk
+10,3,0,Morning,card,Americano
+12,4,0,Afternoon,card,Cocoa
+13,4,0,Afternoon,card,Americano with Milk
+13,4,0,Afternoon,card,Americano with Milk
+18,4,0,Evening,card,Espresso
+19,4,0,Evening,card,Americano
+22,4,0,Night,card,Espresso
+22,4,0,Night,card,Americano
+22,4,0,Night,card,Americano
+22,4,0,Night,card,Cappuccino
+22,4,0,Night,card,Americano with Milk
+10,5,1,Morning,card,Latte
+17,5,1,Evening,card,Latte
+17,5,1,Evening,card,Latte
+19,5,1,Evening,card,Latte
+19,5,1,Evening,card,Americano with Milk
+9,6,1,Morning,card,Cappuccino
+9,6,1,Morning,card,Americano with Milk
+9,6,1,Morning,card,Americano with Milk
+9,6,1,Morning,card,Cappuccino
+9,6,1,Morning,card,Cappuccino
+14,6,1,Afternoon,card,Hot Chocolate
+14,6,1,Afternoon,card,Cocoa
+17,6,1,Evening,card,Latte
+19,6,1,Evening,card,Cappuccino
+20,6,1,Evening,card,Hot Chocolate
+22,6,1,Night,card,Americano with Milk
+7,0,0,Morning,card,Latte
+12,0,0,Afternoon,card,Americano
+14,0,0,Afternoon,card,Americano
+19,0,0,Evening,card,Americano with Milk
+22,0,0,Night,card,Latte
+10,1,0,Morning,card,Americano with Milk
+10,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Cappuccino
+16,1,0,Afternoon,card,Americano with Milk
+11,2,0,Morning,card,Americano
+12,2,0,Afternoon,card,Americano with Milk
+22,2,0,Night,card,Latte
+11,3,0,Morning,card,Hot Chocolate
+16,3,0,Afternoon,card,Americano with Milk
+22,3,0,Night,card,Latte
+22,3,0,Night,card,Americano
+8,4,0,Morning,card,Cortado
+11,4,0,Morning,card,Hot Chocolate
+22,4,0,Night,card,Hot Chocolate
+22,4,0,Night,card,Hot Chocolate
+22,4,0,Night,card,Hot Chocolate
+10,5,1,Morning,card,Latte
+11,5,1,Morning,card,Latte
+10,6,1,Morning,card,Americano
+10,6,1,Morning,card,Americano with Milk
+10,6,1,Morning,card,Cappuccino
+10,6,1,Morning,card,Latte
+11,6,1,Morning,card,Americano
+22,6,1,Night,card,Latte
+7,0,0,Morning,card,Cappuccino
+12,1,0,Afternoon,card,Americano with Milk
+19,1,0,Evening,card,Hot Chocolate
+13,2,0,Afternoon,card,Americano with Milk
+11,3,0,Morning,card,Americano with Milk
+11,3,0,Morning,card,Espresso
+11,3,0,Morning,card,Americano
+11,3,0,Morning,card,Americano
+11,3,0,Morning,card,Cortado
+13,3,0,Afternoon,card,Latte
+18,3,0,Evening,card,Cappuccino
+19,3,0,Evening,card,Latte
+21,3,0,Evening,card,Hot Chocolate
+21,3,0,Evening,card,Latte
+21,3,0,Evening,card,Latte
+11,4,0,Morning,card,Americano
+11,4,0,Morning,card,Americano with Milk
+12,4,0,Afternoon,card,Latte
+12,4,0,Afternoon,card,Americano with Milk
+14,4,0,Afternoon,card,Latte
+14,4,0,Afternoon,card,Cocoa
+16,4,0,Afternoon,card,Latte
+16,4,0,Afternoon,card,Latte
+8,5,1,Morning,card,Americano
+8,5,1,Morning,card,Latte
+8,5,1,Morning,card,Americano
+9,5,1,Morning,card,Latte
+9,5,1,Morning,card,Latte
+10,5,1,Morning,card,Americano
+15,5,1,Afternoon,card,Latte
+10,6,1,Morning,card,Cocoa
+11,6,1,Morning,card,Cappuccino
+13,6,1,Afternoon,card,Cortado
+13,6,1,Afternoon,card,Latte
+8,0,0,Morning,card,Americano
+8,0,0,Morning,card,Americano
+10,0,0,Morning,card,Americano with Milk
+16,0,0,Afternoon,card,Latte
+8,1,0,Morning,card,Latte
+8,1,0,Morning,card,Americano
+8,1,0,Morning,card,Americano with Milk
+8,1,0,Morning,card,Cocoa
+8,1,0,Morning,card,Latte
+9,1,0,Morning,card,Americano
+10,1,0,Morning,card,Americano with Milk
+15,1,0,Afternoon,card,Americano with Milk
+15,1,0,Afternoon,card,Latte
+21,1,0,Evening,card,Latte
+21,1,0,Evening,card,Americano
+21,1,0,Evening,card,Americano
+9,2,0,Morning,card,Americano with Milk
+9,2,0,Morning,card,Americano with Milk
+9,2,0,Morning,card,Espresso
+11,2,0,Morning,card,Cappuccino
+13,2,0,Afternoon,card,Latte
+14,2,0,Afternoon,card,Espresso
+15,2,0,Afternoon,card,Latte
+19,2,0,Evening,card,Cappuccino
+19,2,0,Evening,card,Cappuccino
+21,2,0,Evening,card,Americano with Milk
+21,2,0,Evening,card,Americano
+21,2,0,Evening,card,Americano
+7,3,0,Morning,card,Americano
+8,3,0,Morning,card,Latte
+10,3,0,Morning,card,Americano with Milk
+11,3,0,Morning,card,Americano
+15,3,0,Afternoon,card,Cappuccino
+19,3,0,Evening,card,Cappuccino
+21,3,0,Evening,card,Cortado
+21,3,0,Evening,card,Espresso
+22,3,0,Night,card,Cortado
+22,3,0,Night,card,Cocoa
+8,4,0,Morning,card,Latte
+9,4,0,Morning,card,Americano with Milk
+9,4,0,Morning,card,Espresso
+9,4,0,Morning,card,Cortado
+9,4,0,Morning,card,Cortado
+9,4,0,Morning,card,Latte
+10,4,0,Morning,card,Latte
+11,4,0,Morning,card,Americano with Milk
+12,4,0,Afternoon,card,Americano with Milk
+12,4,0,Afternoon,card,Cappuccino
+12,4,0,Afternoon,card,Cappuccino
+13,4,0,Afternoon,card,Latte
+17,4,0,Evening,card,Americano
+17,4,0,Evening,card,Cappuccino
+21,4,0,Evening,card,Latte
+22,4,0,Night,card,Americano with Milk
+9,5,1,Morning,card,Cappuccino
+11,5,1,Morning,card,Americano with Milk
+12,5,1,Afternoon,card,Americano with Milk
+12,5,1,Afternoon,card,Espresso
+12,5,1,Afternoon,card,Americano with Milk
+14,5,1,Afternoon,card,Espresso
+14,5,1,Afternoon,card,Latte
+17,5,1,Evening,card,Cappuccino
+17,5,1,Evening,card,Cappuccino
+17,5,1,Evening,card,Americano with Milk
+17,5,1,Evening,card,Americano with Milk
+20,5,1,Evening,card,Latte
+22,5,1,Night,card,Cappuccino
+11,6,1,Morning,card,Espresso
+14,6,1,Afternoon,card,Americano with Milk
+14,6,1,Afternoon,card,Latte
+8,0,0,Morning,card,Latte
+9,0,0,Morning,card,Americano
+9,0,0,Morning,card,Americano with Milk
+9,0,0,Morning,card,Americano
+9,0,0,Morning,card,Americano with Milk
+9,0,0,Morning,card,Cappuccino
+10,0,0,Morning,card,Hot Chocolate
+10,0,0,Morning,card,Hot Chocolate
+19,0,0,Evening,card,Cappuccino
+19,0,0,Evening,card,Americano
+21,0,0,Evening,card,Cocoa
+7,1,0,Morning,card,Americano with Milk
+8,1,0,Morning,card,Cortado
+8,1,0,Morning,card,Cappuccino
+9,1,0,Morning,card,Americano with Milk
+10,1,0,Morning,card,Cortado
+10,1,0,Morning,card,Americano with Milk
+10,1,0,Morning,card,Latte
+11,1,0,Morning,card,Americano
+11,1,0,Morning,card,Espresso
+11,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Americano with Milk
+12,1,0,Afternoon,card,Latte
+15,1,0,Afternoon,card,Americano with Milk
+16,1,0,Afternoon,card,Cortado
+16,1,0,Afternoon,card,Americano with Milk
+20,1,0,Evening,card,Espresso
+20,1,0,Evening,card,Americano with Milk
+20,1,0,Evening,card,Americano with Milk
+20,1,0,Evening,card,Americano with Milk
+21,1,0,Evening,card,Latte
+22,1,0,Night,card,Americano
+22,1,0,Night,card,Cappuccino
+7,2,0,Morning,card,Americano with Milk
+8,2,0,Morning,card,Americano with Milk
+8,2,0,Morning,card,Americano with Milk
+9,2,0,Morning,card,Americano
+9,2,0,Morning,card,Americano
+9,2,0,Morning,card,Americano with Milk
+13,2,0,Afternoon,card,Cocoa
+13,2,0,Afternoon,card,Latte
+13,2,0,Afternoon,card,Americano with Milk
+17,2,0,Evening,card,Cortado
+18,2,0,Evening,card,Latte
+19,2,0,Evening,card,Cortado
+19,2,0,Evening,card,Latte
+20,2,0,Evening,card,Cocoa
+20,2,0,Evening,card,Cortado
+20,2,0,Evening,card,Latte
+20,2,0,Evening,card,Cappuccino
+20,2,0,Evening,card,Cortado
+20,2,0,Evening,card,Americano with Milk
+21,2,0,Evening,card,Latte
+21,2,0,Evening,card,Latte
+21,2,0,Evening,card,Latte
+7,3,0,Morning,card,Americano with Milk
+9,3,0,Morning,card,Americano with Milk
+11,3,0,Morning,card,Americano with Milk
+11,3,0,Morning,card,Americano with Milk
+13,3,0,Afternoon,card,Cortado
+13,3,0,Afternoon,card,Cappuccino
+13,3,0,Afternoon,card,Cappuccino
+15,3,0,Afternoon,card,Americano with Milk
+16,3,0,Afternoon,card,Americano with Milk
+16,3,0,Afternoon,card,Americano
+17,3,0,Evening,card,Americano
+20,3,0,Evening,card,Cappuccino
+9,4,0,Morning,card,Americano with Milk
+9,4,0,Morning,card,Americano with Milk
+11,4,0,Morning,card,Cortado
+18,4,0,Evening,card,Americano with Milk
+21,4,0,Evening,card,Latte
+8,5,1,Morning,card,Americano with Milk
+9,5,1,Morning,card,Americano with Milk
+9,5,1,Morning,card,Americano with Milk
+10,5,1,Morning,card,Americano with Milk
+11,5,1,Morning,card,Cortado
+11,5,1,Morning,card,Cortado
+11,5,1,Morning,card,Espresso
+11,5,1,Morning,card,Americano with Milk
+12,5,1,Afternoon,card,Americano with Milk
+16,5,1,Afternoon,card,Americano with Milk
+18,5,1,Evening,card,Cappuccino
+21,5,1,Evening,card,Latte
+21,5,1,Evening,card,Latte
+8,6,1,Morning,card,Cappuccino
+10,6,1,Morning,card,Americano with Milk
+11,6,1,Morning,card,Cappuccino
+11,6,1,Morning,card,Americano with Milk
+15,6,1,Afternoon,card,Cappuccino
+15,6,1,Afternoon,card,Cappuccino
+8,0,0,Morning,card,Cortado
+9,0,0,Morning,card,Americano with Milk
+11,0,0,Morning,card,Cortado
+13,0,0,Afternoon,card,Cappuccino
+16,0,0,Afternoon,card,Latte
+16,0,0,Afternoon,card,Latte
+17,0,0,Evening,card,Latte
+17,0,0,Evening,card,Americano with Milk
+19,0,0,Evening,card,Latte
+19,0,0,Evening,card,Latte
+20,0,0,Evening,card,Cocoa
+20,0,0,Evening,card,Cocoa
+22,0,0,Night,card,Americano with Milk
+10,1,0,Morning,card,Cortado
+10,1,0,Morning,card,Hot Chocolate
+17,1,0,Evening,card,Cappuccino
+17,1,0,Evening,card,Latte
+17,1,0,Evening,card,Cocoa
+19,1,0,Evening,card,Latte
+19,1,0,Evening,card,Americano with Milk
+20,1,0,Evening,card,Latte
+8,2,0,Morning,card,Americano with Milk
+12,2,0,Afternoon,card,Americano
+12,2,0,Afternoon,card,Americano
+13,2,0,Afternoon,card,Espresso
+16,2,0,Afternoon,card,Americano
+19,2,0,Evening,card,Latte
+20,2,0,Evening,card,Cocoa
+21,2,0,Evening,card,Cappuccino
+22,2,0,Night,card,Latte
+22,2,0,Night,card,Latte
+8,3,0,Morning,card,Espresso
+8,3,0,Morning,card,Cortado
+12,3,0,Afternoon,card,Americano with Milk
+12,3,0,Afternoon,card,Cortado
+12,3,0,Afternoon,card,Cortado
+16,3,0,Afternoon,card,Cappuccino
+17,3,0,Evening,card,Cappuccino
+21,3,0,Evening,card,Americano with Milk
+7,4,0,Morning,card,Latte
+9,4,0,Morning,card,Americano
+10,4,0,Morning,card,Cortado
+10,4,0,Morning,card,Americano with Milk
+11,4,0,Morning,card,Latte
+11,4,0,Morning,card,Americano
+18,4,0,Evening,card,Americano
+19,4,0,Evening,card,Hot Chocolate
+8,5,1,Morning,card,Cappuccino
+8,5,1,Morning,card,Americano with Milk
+8,5,1,Morning,card,Cortado
+11,5,1,Morning,card,Cortado
+11,5,1,Morning,card,Americano
+12,5,1,Afternoon,card,Latte
+12,5,1,Afternoon,card,Americano with Milk
+16,5,1,Afternoon,card,Latte
+21,5,1,Evening,card,Cocoa
+21,5,1,Evening,card,Cocoa
+21,5,1,Evening,card,Cocoa
+9,6,1,Morning,card,Latte
+9,6,1,Morning,card,Latte
+10,6,1,Morning,card,Americano with Milk
+11,6,1,Morning,card,Cappuccino
+11,6,1,Morning,card,Americano with Milk
+12,6,1,Afternoon,card,Cortado
+15,6,1,Afternoon,card,Latte
+15,6,1,Afternoon,card,Americano with Milk
+15,6,1,Afternoon,card,Cocoa
+16,6,1,Afternoon,card,Cappuccino
+16,6,1,Afternoon,card,Espresso
+21,6,1,Evening,card,Cortado
+21,6,1,Evening,card,Latte
+21,6,1,Evening,card,Latte
+22,6,1,Night,card,Cappuccino
+8,0,0,Morning,card,Hot Chocolate
+11,0,0,Morning,card,Americano with Milk
+11,0,0,Morning,card,Americano
+11,0,0,Morning,card,Latte
+11,0,0,Morning,card,Latte
+14,0,0,Afternoon,card,Espresso
+14,0,0,Afternoon,card,Americano with Milk
+15,0,0,Afternoon,card,Americano with Milk
+18,0,0,Evening,card,Americano with Milk
+21,0,0,Evening,card,Americano with Milk
+21,0,0,Evening,card,Latte
+22,0,0,Night,card,Cappuccino
+22,0,0,Night,card,Cappuccino
+8,1,0,Morning,card,Americano with Milk
+9,1,0,Morning,card,Americano with Milk
+9,1,0,Morning,card,Americano with Milk
+10,1,0,Morning,card,Cortado
+11,1,0,Morning,card,Latte
+13,1,0,Afternoon,card,Americano with Milk
+14,1,0,Afternoon,card,Latte
+15,1,0,Afternoon,card,Cappuccino
+15,1,0,Afternoon,card,Americano with Milk
+20,1,0,Evening,card,Latte
+20,1,0,Evening,card,Cocoa
+20,1,0,Evening,card,Cappuccino
+21,1,0,Evening,card,Cortado
+7,2,0,Morning,card,Latte
+7,2,0,Morning,card,Cappuccino
+10,2,0,Morning,card,Cortado
+11,2,0,Morning,card,Espresso
+12,2,0,Afternoon,card,Americano
+12,2,0,Afternoon,card,Americano
+15,2,0,Afternoon,card,Latte
+17,2,0,Evening,card,Americano
+18,2,0,Evening,card,Cortado
+18,2,0,Evening,card,Americano with Milk
+19,2,0,Evening,card,Latte
+19,2,0,Evening,card,Cortado
+21,2,0,Evening,card,Latte
+9,3,0,Morning,card,Cortado
+9,3,0,Morning,card,Cappuccino
+9,3,0,Morning,card,Hot Chocolate
+9,3,0,Morning,card,Latte
+12,3,0,Afternoon,card,Latte
+13,3,0,Afternoon,card,Latte
+14,3,0,Afternoon,card,Americano
+14,3,0,Afternoon,card,Espresso
+17,3,0,Evening,card,Americano with Milk
+19,3,0,Evening,card,Hot Chocolate
+19,3,0,Evening,card,Americano with Milk
+19,3,0,Evening,card,Americano with Milk
+19,3,0,Evening,card,Americano
+20,3,0,Evening,card,Cappuccino
+21,3,0,Evening,card,Espresso
+21,3,0,Evening,card,Americano with Milk
+12,4,0,Afternoon,card,Latte
+12,4,0,Afternoon,card,Americano
+13,4,0,Afternoon,card,Americano with Milk
+15,4,0,Afternoon,card,Espresso
+15,4,0,Afternoon,card,Espresso
+9,5,1,Morning,card,Americano with Milk
+9,5,1,Morning,card,Cappuccino
+10,5,1,Morning,card,Americano with Milk
+11,5,1,Morning,card,Cortado
+11,5,1,Morning,card,Cortado
+13,5,1,Afternoon,card,Americano with Milk
+16,5,1,Afternoon,card,Cortado
+16,5,1,Afternoon,card,Latte
+18,5,1,Evening,card,Cappuccino
+21,5,1,Evening,card,Americano with Milk
+22,5,1,Night,card,Latte
+8,6,1,Morning,card,Cappuccino
+8,6,1,Morning,card,Cappuccino
+8,6,1,Morning,card,Cortado
+8,6,1,Morning,card,Americano with Milk
+12,6,1,Afternoon,card,Cappuccino
+14,6,1,Afternoon,card,Americano with Milk
+18,6,1,Evening,card,Americano with Milk
+18,6,1,Evening,card,Americano with Milk
+18,6,1,Evening,card,Americano
+18,6,1,Evening,card,Americano
+15,0,0,Afternoon,card,Americano with Milk
+15,0,0,Afternoon,card,Americano with Milk
+21,0,0,Evening,card,Latte
+21,0,0,Evening,card,Cocoa
+8,1,0,Morning,card,Cortado
+8,1,0,Morning,card,Latte
+8,1,0,Morning,card,Espresso
+8,1,0,Morning,card,Cortado
+9,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Americano
+11,1,0,Morning,card,Americano
+11,1,0,Morning,card,Americano
+11,1,0,Morning,card,Latte
+20,1,0,Evening,card,Latte
+20,1,0,Evening,card,Latte
+20,1,0,Evening,card,Latte
+20,1,0,Evening,card,Latte
+7,2,0,Morning,card,Americano with Milk
+8,2,0,Morning,card,Cortado
+10,2,0,Morning,card,Americano
+10,2,0,Morning,card,Americano with Milk
+11,2,0,Morning,card,Cortado
+13,2,0,Afternoon,card,Latte
+19,2,0,Evening,card,Latte
+9,3,0,Morning,card,Cortado
+10,3,0,Morning,card,Americano with Milk
+10,3,0,Morning,card,Americano with Milk
+14,3,0,Afternoon,card,Latte
+14,3,0,Afternoon,card,Latte
+15,3,0,Afternoon,card,Cappuccino
+15,3,0,Afternoon,card,Americano
+7,4,0,Morning,card,Latte
+8,4,0,Morning,card,Cortado
+8,4,0,Morning,card,Latte
+8,4,0,Morning,card,Americano
+8,4,0,Morning,card,Americano
+9,4,0,Morning,card,Americano with Milk
+10,4,0,Morning,card,Cocoa
+10,4,0,Morning,card,Americano
+10,4,0,Morning,card,Cortado
+11,4,0,Morning,card,Hot Chocolate
+13,4,0,Afternoon,card,Americano
+15,4,0,Afternoon,card,Americano
+19,4,0,Evening,card,Latte
+8,5,1,Morning,card,Cortado
+8,5,1,Morning,card,Cortado
+8,5,1,Morning,card,Cortado
+10,5,1,Morning,card,Espresso
+10,5,1,Morning,card,Espresso
+10,5,1,Morning,card,Americano
+8,6,1,Morning,card,Cortado
+8,6,1,Morning,card,Americano
+8,6,1,Morning,card,Americano
+9,6,1,Morning,card,Cappuccino
+12,6,1,Afternoon,card,Cappuccino
+14,6,1,Afternoon,card,Latte
+8,0,0,Morning,card,Cortado
+8,0,0,Morning,card,Americano
+8,0,0,Morning,card,Americano
+9,0,0,Morning,card,Americano with Milk
+10,0,0,Morning,card,Latte
+10,0,0,Morning,card,Cappuccino
+12,0,0,Afternoon,card,Americano
+12,0,0,Afternoon,card,Americano
+18,0,0,Evening,card,Americano with Milk
+18,0,0,Evening,card,Latte
+22,0,0,Night,card,Americano with Milk
+10,1,0,Morning,card,Latte
+12,2,0,Afternoon,card,Americano with Milk
+12,2,0,Afternoon,card,Cappuccino
+12,2,0,Afternoon,card,Americano
+13,2,0,Afternoon,card,Americano with Milk
+7,3,0,Morning,card,Americano
+17,4,0,Evening,card,Latte
+17,4,0,Evening,card,Americano with Milk
+17,4,0,Evening,card,Americano with Milk
+9,5,1,Morning,card,Cortado
+10,5,1,Morning,card,Americano with Milk
+10,5,1,Morning,card,Espresso
+11,5,1,Morning,card,Americano with Milk
+11,5,1,Morning,card,Cortado
+11,5,1,Morning,card,Cortado
+9,6,1,Morning,card,Cortado
+12,6,1,Afternoon,card,Cappuccino
+12,6,1,Afternoon,card,Americano with Milk
+12,6,1,Afternoon,card,Americano
+12,6,1,Afternoon,card,Americano with Milk
+13,6,1,Afternoon,card,Latte
+14,6,1,Afternoon,card,Americano with Milk
+17,6,1,Evening,card,Latte
+17,6,1,Evening,card,Latte
+17,6,1,Evening,card,Latte
+8,0,0,Morning,card,Latte
+8,0,0,Morning,card,Americano with Milk
+8,0,0,Morning,card,Latte
+14,0,0,Afternoon,card,Americano with Milk
+20,0,0,Evening,card,Cappuccino
+20,0,0,Evening,card,Cocoa
+20,0,0,Evening,card,Americano
+20,0,0,Evening,card,Americano
+8,1,0,Morning,card,Cocoa
+8,1,0,Morning,card,Cappuccino
+8,1,0,Morning,card,Latte
+9,1,0,Morning,card,Americano with Milk
+9,1,0,Morning,card,Cappuccino
+9,1,0,Morning,card,Cocoa
+9,1,0,Morning,card,Cocoa
+9,1,0,Morning,card,Americano with Milk
+9,1,0,Morning,card,Americano with Milk
+9,1,0,Morning,card,Latte
+9,1,0,Morning,card,Cocoa
+12,1,0,Afternoon,card,Cortado
+14,1,0,Afternoon,card,Americano with Milk
+14,1,0,Afternoon,card,Americano with Milk
+18,1,0,Evening,card,Americano with Milk
+19,1,0,Evening,card,Latte
+19,1,0,Evening,card,Americano with Milk
+11,2,0,Morning,card,Americano with Milk
+11,2,0,Morning,card,Latte
+11,2,0,Morning,card,Americano
+11,2,0,Morning,card,Americano with Milk
+12,2,0,Afternoon,card,Latte
+13,2,0,Afternoon,card,Latte
+13,2,0,Afternoon,card,Americano with Milk
+18,2,0,Evening,card,Cappuccino
+19,2,0,Evening,card,Americano with Milk
+21,2,0,Evening,card,Latte
+9,3,0,Morning,card,Americano with Milk
+10,3,0,Morning,card,Americano with Milk
+11,3,0,Morning,card,Americano
+14,3,0,Afternoon,card,Latte
+15,3,0,Afternoon,card,Latte
+16,3,0,Afternoon,card,Americano
+16,3,0,Afternoon,card,Americano with Milk
+17,3,0,Evening,card,Cappuccino
+17,3,0,Evening,card,Cappuccino
+20,3,0,Evening,card,Cappuccino
+20,3,0,Evening,card,Americano
+20,3,0,Evening,card,Cappuccino
+21,3,0,Evening,card,Americano with Milk
+21,3,0,Evening,card,Americano with Milk
+8,4,0,Morning,card,Cappuccino
+8,4,0,Morning,card,Latte
+8,4,0,Morning,card,Americano
+9,4,0,Morning,card,Espresso
+9,4,0,Morning,card,Latte
+10,4,0,Morning,card,Hot Chocolate
+11,4,0,Morning,card,Espresso
+11,4,0,Morning,card,Espresso
+20,4,0,Evening,card,Latte
+21,4,0,Evening,card,Latte
+8,5,1,Morning,card,Latte
+9,5,1,Morning,card,Cortado
+9,5,1,Morning,card,Cortado
+9,5,1,Morning,card,Cortado
+9,5,1,Morning,card,Americano with Milk
+9,5,1,Morning,card,Americano with Milk
+10,5,1,Morning,card,Cortado
+10,5,1,Morning,card,Americano
+10,5,1,Morning,card,Espresso
+10,5,1,Morning,card,Espresso
+10,5,1,Morning,card,Latte
+11,5,1,Morning,card,Americano with Milk
+11,5,1,Morning,card,Americano
+11,5,1,Morning,card,Espresso
+15,5,1,Afternoon,card,Latte
+16,5,1,Afternoon,card,Americano
+16,5,1,Afternoon,card,Espresso
+19,5,1,Evening,card,Cocoa
+19,5,1,Evening,card,Latte
+19,5,1,Evening,card,Latte
+20,5,1,Evening,card,Latte
+20,5,1,Evening,card,Latte
+8,6,1,Morning,card,Cortado
+9,6,1,Morning,card,Cortado
+9,6,1,Morning,card,Cortado
+10,6,1,Morning,card,Cortado
+12,6,1,Afternoon,card,Cortado
+20,6,1,Evening,card,Americano
+7,0,0,Morning,card,Latte
+7,0,0,Morning,card,Cappuccino
+7,0,0,Morning,card,Americano with Milk
+7,0,0,Morning,card,Latte
+9,0,0,Morning,card,Latte
+9,0,0,Morning,card,Hot Chocolate
+9,0,0,Morning,card,Latte
+11,0,0,Morning,card,Americano with Milk
+11,0,0,Morning,card,Americano with Milk
+11,0,0,Morning,card,Latte
+12,0,0,Afternoon,card,Espresso
+15,0,0,Afternoon,card,Latte
+15,0,0,Afternoon,card,Americano
+17,0,0,Evening,card,Latte
+18,0,0,Evening,card,Latte
+20,0,0,Evening,card,Cappuccino
+20,0,0,Evening,card,Latte
+8,1,0,Morning,card,Hot Chocolate
+9,1,0,Morning,card,Cappuccino
+15,1,0,Afternoon,card,Cortado
+15,1,0,Afternoon,card,Cortado
+18,1,0,Evening,card,Cappuccino
+18,1,0,Evening,card,Americano with Milk
+19,1,0,Evening,card,Latte
+19,1,0,Evening,card,Latte
+21,1,0,Evening,card,Americano with Milk
+21,1,0,Evening,card,Americano
+8,2,0,Morning,card,Latte
+9,2,0,Morning,card,Americano with Milk
+10,2,0,Morning,card,Latte
+19,2,0,Evening,card,Cappuccino
+20,2,0,Evening,card,Americano with Milk
+20,2,0,Evening,card,Latte
+20,2,0,Evening,card,Latte
+21,2,0,Evening,card,Cortado
+10,3,0,Morning,card,Espresso
+10,3,0,Morning,card,Americano with Milk
+11,3,0,Morning,card,Americano with Milk
+12,3,0,Afternoon,card,Cappuccino
+12,3,0,Afternoon,card,Cortado
+12,3,0,Afternoon,card,Cortado
+12,3,0,Afternoon,card,Cortado
+12,3,0,Afternoon,card,Cortado
+17,3,0,Evening,card,Latte
+21,3,0,Evening,card,Americano
+21,3,0,Evening,card,Cappuccino
+21,3,0,Evening,card,Cortado
+7,4,0,Morning,card,Latte
+8,4,0,Morning,card,Latte
+8,4,0,Morning,card,Latte
+9,4,0,Morning,card,Latte
+15,4,0,Afternoon,card,Americano with Milk
+15,4,0,Afternoon,card,Americano with Milk
+16,5,1,Afternoon,card,Cappuccino
+16,5,1,Afternoon,card,Cappuccino
+8,6,1,Morning,card,Espresso
+9,6,1,Morning,card,Americano with Milk
+13,6,1,Afternoon,card,Americano
+14,6,1,Afternoon,card,Cortado
+14,6,1,Afternoon,card,Cortado
+14,6,1,Afternoon,card,Cappuccino
+13,0,0,Afternoon,card,Latte
+13,0,0,Afternoon,card,Americano with Milk
+15,0,0,Afternoon,card,Latte
+17,0,0,Evening,card,Americano with Milk
+17,0,0,Evening,card,Latte
+18,0,0,Evening,card,Latte
+18,0,0,Evening,card,Latte
+21,0,0,Evening,card,Americano with Milk
+21,0,0,Evening,card,Latte
+21,0,0,Evening,card,Americano with Milk
+21,0,0,Evening,card,Americano with Milk
+7,1,0,Morning,card,Cortado
+8,1,0,Morning,card,Latte
+8,1,0,Morning,card,Americano with Milk
+8,1,0,Morning,card,Cortado
+9,1,0,Morning,card,Cappuccino
+9,1,0,Morning,card,Americano with Milk
+9,1,0,Morning,card,Americano with Milk
+12,1,0,Afternoon,card,Espresso
+12,1,0,Afternoon,card,Americano with Milk
+12,1,0,Afternoon,card,Latte
+13,1,0,Afternoon,card,Americano with Milk
+13,1,0,Afternoon,card,Cortado
+16,1,0,Afternoon,card,Cappuccino
+16,1,0,Afternoon,card,Latte
+18,1,0,Evening,card,Hot Chocolate
+19,1,0,Evening,card,Americano with Milk
+19,1,0,Evening,card,Americano with Milk
+19,1,0,Evening,card,Latte
+19,1,0,Evening,card,Americano with Milk
+19,1,0,Evening,card,Americano with Milk
+19,1,0,Evening,card,Americano with Milk
+22,1,0,Night,card,Hot Chocolate
+22,1,0,Night,card,Hot Chocolate
+14,2,0,Afternoon,card,Latte
+17,2,0,Evening,card,Latte
+21,2,0,Evening,card,Americano with Milk
+21,2,0,Evening,card,Americano with Milk
+8,3,0,Morning,card,Americano with Milk
+8,3,0,Morning,card,Cortado
+10,3,0,Morning,card,Latte
+12,3,0,Afternoon,card,Americano
+13,3,0,Afternoon,card,Americano with Milk
+13,3,0,Afternoon,card,Cortado
+8,4,0,Morning,card,Americano with Milk
+9,4,0,Morning,card,Americano with Milk
+13,4,0,Afternoon,card,Americano with Milk
+16,4,0,Afternoon,card,Latte
+20,4,0,Evening,card,Americano
+21,4,0,Evening,card,Americano with Milk
+21,4,0,Evening,card,Americano with Milk
+11,5,1,Morning,card,Latte
+11,5,1,Morning,card,Cocoa
+11,5,1,Morning,card,Cortado
+11,5,1,Morning,card,Cortado
+15,5,1,Afternoon,card,Cappuccino
+15,5,1,Afternoon,card,Latte
+18,5,1,Evening,card,Latte
+18,5,1,Evening,card,Latte
+20,5,1,Evening,card,Americano
+20,5,1,Evening,card,Americano
+20,5,1,Evening,card,Latte
+20,5,1,Evening,card,Latte
+22,5,1,Night,card,Americano with Milk
+22,5,1,Night,card,Americano
+22,5,1,Night,card,Americano
+8,6,1,Morning,card,Americano
+10,6,1,Morning,card,Americano with Milk
+10,6,1,Morning,card,Latte
+11,6,1,Morning,card,Cortado
+11,6,1,Morning,card,Cortado
+11,6,1,Morning,card,Americano with Milk
+11,6,1,Morning,card,Americano
+12,6,1,Afternoon,card,Americano with Milk
+13,6,1,Afternoon,card,Americano with Milk
+13,6,1,Afternoon,card,Americano with Milk
+13,6,1,Afternoon,card,Americano with Milk
+15,6,1,Afternoon,card,Latte
+15,6,1,Afternoon,card,Americano with Milk
+16,6,1,Afternoon,card,Cocoa
+20,6,1,Evening,card,Latte
+20,6,1,Evening,card,Cappuccino
+20,6,1,Evening,card,Americano with Milk
+20,6,1,Evening,card,Americano with Milk
+21,6,1,Evening,card,Americano with Milk
+21,6,1,Evening,card,Americano with Milk
+21,6,1,Evening,card,Hot Chocolate
+21,6,1,Evening,card,Hot Chocolate
+22,6,1,Night,card,Americano
+22,6,1,Night,card,Americano with Milk
+9,0,0,Morning,card,Americano with Milk
+10,0,0,Morning,card,Cortado
+12,0,0,Afternoon,card,Americano
+14,0,0,Afternoon,card,Americano with Milk
+17,0,0,Evening,card,Cappuccino
+18,0,0,Evening,card,Americano
+19,0,0,Evening,card,Latte
+20,0,0,Evening,card,Cappuccino
+22,0,0,Night,card,Americano with Milk
+22,0,0,Night,card,Americano with Milk
+8,1,0,Morning,card,Americano with Milk
+12,1,0,Afternoon,card,Latte
+12,1,0,Afternoon,card,Latte
+12,1,0,Afternoon,card,Latte
+12,1,0,Afternoon,card,Latte
+14,1,0,Afternoon,card,Latte
+14,1,0,Afternoon,card,Cortado
+15,1,0,Afternoon,card,Cappuccino
+16,1,0,Afternoon,card,Latte
+18,1,0,Evening,card,Americano
+18,1,0,Evening,card,Americano
+20,1,0,Evening,card,Hot Chocolate
+21,1,0,Evening,card,Latte
+21,1,0,Evening,card,Americano with Milk
+21,1,0,Evening,card,Americano with Milk
+7,2,0,Morning,card,Cappuccino
+11,2,0,Morning,card,Cortado
+11,2,0,Morning,card,Americano with Milk
+11,2,0,Morning,card,Latte
+13,2,0,Afternoon,card,Americano with Milk
+13,2,0,Afternoon,card,Americano with Milk
+17,2,0,Evening,card,Americano with Milk
+17,2,0,Evening,card,Americano with Milk
+21,2,0,Evening,card,Americano
+22,2,0,Night,card,Americano with Milk
+8,3,0,Morning,card,Latte
+10,3,0,Morning,card,Americano with Milk
+10,3,0,Morning,card,Espresso
+11,3,0,Morning,card,Cappuccino
+12,3,0,Afternoon,card,Latte
+18,3,0,Evening,card,Latte
+22,3,0,Night,card,Latte
+22,3,0,Night,card,Cortado
+22,3,0,Night,card,Americano with Milk
+9,4,0,Morning,card,Americano with Milk
+9,4,0,Morning,card,Cortado
+9,4,0,Morning,card,Cappuccino
+10,4,0,Morning,card,Americano with Milk
+11,4,0,Morning,card,Americano with Milk
+13,4,0,Afternoon,card,Cappuccino
+13,4,0,Afternoon,card,Cappuccino
+13,4,0,Afternoon,card,Americano
+13,4,0,Afternoon,card,Americano with Milk
+18,4,0,Evening,card,Latte
+18,4,0,Evening,card,Latte
+18,4,0,Evening,card,Cappuccino
+18,4,0,Evening,card,Cappuccino
+20,4,0,Evening,card,Cappuccino
+20,4,0,Evening,card,Cappuccino
+20,4,0,Evening,card,Americano with Milk
+8,5,1,Morning,card,Americano with Milk
+9,5,1,Morning,card,Americano with Milk
+14,5,1,Afternoon,card,Latte
+16,5,1,Afternoon,card,Latte
+17,5,1,Evening,card,Americano with Milk
+20,5,1,Evening,card,Latte
+20,5,1,Evening,card,Latte
+22,5,1,Night,card,Cappuccino
+22,5,1,Night,card,Cocoa
+22,5,1,Night,card,Cortado
+22,5,1,Night,card,Hot Chocolate
+10,6,1,Morning,card,Americano
+10,6,1,Morning,card,Cappuccino
+10,6,1,Morning,card,Cappuccino
+10,6,1,Morning,card,Cappuccino
+10,6,1,Morning,card,Americano with Milk
+12,6,1,Afternoon,card,Latte
+12,6,1,Afternoon,card,Cortado
+12,6,1,Afternoon,card,Latte
+12,6,1,Afternoon,card,Latte
+18,6,1,Evening,card,Cappuccino
+22,6,1,Night,card,Latte
+8,0,0,Morning,card,Cortado
+8,0,0,Morning,card,Cortado
+9,0,0,Morning,card,Hot Chocolate
+10,0,0,Morning,card,Americano with Milk
+10,0,0,Morning,card,Cortado
+11,0,0,Morning,card,Americano with Milk
+16,0,0,Afternoon,card,Americano with Milk
+19,0,0,Evening,card,Latte
+19,0,0,Evening,card,Americano with Milk
+19,0,0,Evening,card,Cortado
+19,0,0,Evening,card,Latte
+20,0,0,Evening,card,Americano with Milk
+20,0,0,Evening,card,Americano with Milk
+21,0,0,Evening,card,Americano with Milk
+7,1,0,Morning,card,Latte
+9,1,0,Morning,card,Americano with Milk
+10,1,0,Morning,card,Americano with Milk
+10,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Americano with Milk
+12,1,0,Afternoon,card,Americano with Milk
+12,1,0,Afternoon,card,Americano with Milk
+14,1,0,Afternoon,card,Americano
+14,1,0,Afternoon,card,Americano with Milk
+16,1,0,Afternoon,card,Hot Chocolate
+16,1,0,Afternoon,card,Americano
+18,1,0,Evening,card,Latte
+18,1,0,Evening,card,Latte
+18,1,0,Evening,card,Hot Chocolate
+20,1,0,Evening,card,Hot Chocolate
+7,2,0,Morning,card,Latte
+8,2,0,Morning,card,Cortado
+9,2,0,Morning,card,Americano with Milk
+10,2,0,Morning,card,Latte
+10,2,0,Morning,card,Americano with Milk
+11,2,0,Morning,card,Cappuccino
+15,2,0,Afternoon,card,Cappuccino
+18,2,0,Evening,card,Hot Chocolate
+22,2,0,Night,card,Hot Chocolate
+22,2,0,Night,card,Hot Chocolate
+22,2,0,Night,card,Hot Chocolate
+13,3,0,Afternoon,card,Cocoa
+15,3,0,Afternoon,card,Americano with Milk
+20,3,0,Evening,card,Cortado
+20,3,0,Evening,card,Hot Chocolate
+21,3,0,Evening,card,Hot Chocolate
+21,3,0,Evening,card,Hot Chocolate
+21,3,0,Evening,card,Cappuccino
+21,3,0,Evening,card,Hot Chocolate
+8,4,0,Morning,card,Americano
+8,4,0,Morning,card,Americano
+9,4,0,Morning,card,Americano with Milk
+9,4,0,Morning,card,Americano
+9,4,0,Morning,card,Cortado
+9,4,0,Morning,card,Cortado
+17,4,0,Evening,card,Latte
+17,4,0,Evening,card,Hot Chocolate
+17,4,0,Evening,card,Cocoa
+9,5,1,Morning,card,Cortado
+9,5,1,Morning,card,Cortado
+9,5,1,Morning,card,Cocoa
+13,5,1,Afternoon,card,Cappuccino
+20,5,1,Evening,card,Americano
+20,5,1,Evening,card,Americano
+8,6,1,Morning,card,Cortado
+10,6,1,Morning,card,Cappuccino
+10,6,1,Morning,card,Cortado
+11,6,1,Morning,card,Latte
+12,6,1,Afternoon,card,Latte
+12,6,1,Afternoon,card,Cappuccino
+12,6,1,Afternoon,card,Americano with Milk
+13,6,1,Afternoon,card,Americano
+13,6,1,Afternoon,card,Cappuccino
+13,6,1,Afternoon,card,Americano with Milk
+13,6,1,Afternoon,card,Latte
+13,6,1,Afternoon,card,Cappuccino
+16,6,1,Afternoon,card,Cappuccino
+16,6,1,Afternoon,card,Espresso
+18,6,1,Evening,card,Americano with Milk
+18,6,1,Evening,card,Hot Chocolate
+21,6,1,Evening,card,Hot Chocolate
+21,6,1,Evening,card,Hot Chocolate
+21,6,1,Evening,card,Hot Chocolate
+21,6,1,Evening,card,Latte
+8,0,0,Morning,card,Latte
+8,0,0,Morning,card,Latte
+8,0,0,Morning,card,Americano with Milk
+9,0,0,Morning,card,Cocoa
+9,0,0,Morning,card,Latte
+12,0,0,Afternoon,card,Americano with Milk
+14,0,0,Afternoon,card,Americano
+14,0,0,Afternoon,card,Americano
+17,0,0,Evening,card,Latte
+21,0,0,Evening,card,Hot Chocolate
+21,0,0,Evening,card,Hot Chocolate
+21,0,0,Evening,card,Latte
+8,1,0,Morning,card,Latte
+9,1,0,Morning,card,Americano with Milk
+10,1,0,Morning,card,Americano
+10,1,0,Morning,card,Latte
+11,1,0,Morning,card,Latte
+12,1,0,Afternoon,card,Americano
+12,1,0,Afternoon,card,Americano
+13,1,0,Afternoon,card,Latte
+13,1,0,Afternoon,card,Latte
+14,1,0,Afternoon,card,Latte
+15,1,0,Afternoon,card,Latte
+15,1,0,Afternoon,card,Americano
+15,1,0,Afternoon,card,Americano with Milk
+20,1,0,Evening,card,Hot Chocolate
+20,1,0,Evening,card,Cappuccino
+20,1,0,Evening,card,Latte
+21,1,0,Evening,card,Americano with Milk
+21,1,0,Evening,card,Americano with Milk
+7,2,0,Morning,card,Latte
+8,2,0,Morning,card,Americano with Milk
+9,2,0,Morning,card,Americano with Milk
+9,2,0,Morning,card,Latte
+10,2,0,Morning,card,Espresso
+11,2,0,Morning,card,Americano
+13,2,0,Afternoon,card,Latte
+13,2,0,Afternoon,card,Americano with Milk
+17,2,0,Evening,card,Cappuccino
+17,2,0,Evening,card,Americano
+17,2,0,Evening,card,Espresso
+20,2,0,Evening,card,Cappuccino
+8,3,0,Morning,card,Americano
+9,3,0,Morning,card,Americano with Milk
+9,3,0,Morning,card,Hot Chocolate
+10,3,0,Morning,card,Latte
+10,3,0,Morning,card,Cortado
+10,3,0,Morning,card,Cortado
+10,3,0,Morning,card,Latte
+11,3,0,Morning,card,Latte
+15,3,0,Afternoon,card,Cappuccino
+17,3,0,Evening,card,Latte
+18,3,0,Evening,card,Americano
+18,3,0,Evening,card,Americano with Milk
+18,3,0,Evening,card,Latte
+22,3,0,Night,card,Hot Chocolate
+22,3,0,Night,card,Hot Chocolate
+7,4,0,Morning,card,Americano with Milk
+8,4,0,Morning,card,Latte
+8,4,0,Morning,card,Cortado
+8,4,0,Morning,card,Latte
+8,4,0,Morning,card,Cocoa
+8,4,0,Morning,card,Cocoa
+8,4,0,Morning,card,Americano with Milk
+8,4,0,Morning,card,Hot Chocolate
+9,4,0,Morning,card,Americano with Milk
+9,4,0,Morning,card,Cortado
+10,4,0,Morning,card,Americano
+10,4,0,Morning,card,Americano
+10,4,0,Morning,card,Americano with Milk
+13,4,0,Afternoon,card,Latte
+13,4,0,Afternoon,card,Americano
+13,4,0,Afternoon,card,Americano
+14,4,0,Afternoon,card,Cocoa
+14,4,0,Afternoon,card,Americano
+14,4,0,Afternoon,card,Cappuccino
+17,4,0,Evening,card,Latte
+17,4,0,Evening,card,Hot Chocolate
+17,4,0,Evening,card,Hot Chocolate
+21,4,0,Evening,card,Latte
+21,4,0,Evening,card,Americano with Milk
+22,4,0,Night,card,Hot Chocolate
+22,4,0,Night,card,Hot Chocolate
+8,5,1,Morning,card,Cortado
+10,5,1,Morning,card,Cortado
+10,5,1,Morning,card,Cortado
+11,5,1,Morning,card,Latte
+11,5,1,Morning,card,Americano with Milk
+13,5,1,Afternoon,card,Cappuccino
+20,5,1,Evening,card,Latte
+9,6,1,Morning,card,Cortado
+12,6,1,Afternoon,card,Americano with Milk
+13,6,1,Afternoon,card,Cortado
+13,6,1,Afternoon,card,Espresso
+13,6,1,Afternoon,card,Cortado
+17,6,1,Evening,card,Latte
+17,6,1,Evening,card,Latte
+18,6,1,Evening,card,Cappuccino
+20,6,1,Evening,card,Cappuccino
+8,0,0,Morning,card,Americano with Milk
+9,0,0,Morning,card,Cocoa
+10,0,0,Morning,card,Cortado
+10,0,0,Morning,card,Latte
+10,0,0,Morning,card,Latte
+11,0,0,Morning,card,Cappuccino
+11,0,0,Morning,card,Americano
+11,0,0,Morning,card,Americano
+14,0,0,Afternoon,card,Latte
+14,0,0,Afternoon,card,Latte
+16,0,0,Afternoon,card,Americano
+18,0,0,Evening,card,Latte
+18,0,0,Evening,card,Cappuccino
+22,0,0,Night,card,Latte
+22,0,0,Night,card,Latte
+22,0,0,Night,card,Latte
+8,1,0,Morning,card,Cortado
+8,1,0,Morning,card,Espresso
+11,1,0,Morning,card,Hot Chocolate
+11,1,0,Morning,card,Latte
+11,1,0,Morning,card,Hot Chocolate
+13,1,0,Afternoon,card,Latte
+13,1,0,Afternoon,card,Americano with Milk
+15,1,0,Afternoon,card,Latte
+15,1,0,Afternoon,card,Americano
+15,1,0,Afternoon,card,Espresso
+17,1,0,Evening,card,Hot Chocolate
+19,1,0,Evening,card,Americano
+19,1,0,Evening,card,Cocoa
+20,1,0,Evening,card,Latte
+20,1,0,Evening,card,Latte
+21,1,0,Evening,card,Hot Chocolate
+21,1,0,Evening,card,Hot Chocolate
+22,1,0,Night,card,Latte
+8,2,0,Morning,card,Americano with Milk
+8,2,0,Morning,card,Hot Chocolate
+9,2,0,Morning,card,Latte
+10,2,0,Morning,card,Americano with Milk
+10,2,0,Morning,card,Americano with Milk
+10,2,0,Morning,card,Americano with Milk
+11,2,0,Morning,card,Americano
+12,2,0,Afternoon,card,Americano with Milk
+13,2,0,Afternoon,card,Americano
+16,2,0,Afternoon,card,Latte
+17,2,0,Evening,card,Americano with Milk
+19,2,0,Evening,card,Americano with Milk
+19,2,0,Evening,card,Americano with Milk
+21,2,0,Evening,card,Hot Chocolate
+7,3,0,Morning,card,Latte
+7,3,0,Morning,card,Latte
+9,3,0,Morning,card,Americano with Milk
+10,3,0,Morning,card,Latte
+10,3,0,Morning,card,Hot Chocolate
+11,3,0,Morning,card,Americano with Milk
+13,3,0,Afternoon,card,Latte
+14,3,0,Afternoon,card,Americano
+16,3,0,Afternoon,card,Hot Chocolate
+16,3,0,Afternoon,card,Hot Chocolate
+16,3,0,Afternoon,card,Latte
+16,3,0,Afternoon,card,Hot Chocolate
+16,3,0,Afternoon,card,Hot Chocolate
+17,3,0,Evening,card,Cappuccino
+17,3,0,Evening,card,Hot Chocolate
+19,3,0,Evening,card,Latte
+20,3,0,Evening,card,Americano with Milk
+21,3,0,Evening,card,Latte
+21,3,0,Evening,card,Latte
+21,3,0,Evening,card,Latte
+21,3,0,Evening,card,Hot Chocolate
+8,4,0,Morning,card,Cocoa
+8,4,0,Morning,card,Cocoa
+9,4,0,Morning,card,Cocoa
+9,4,0,Morning,card,Cocoa
+9,4,0,Morning,card,Cappuccino
+11,4,0,Morning,card,Cappuccino
+14,4,0,Afternoon,card,Latte
+14,4,0,Afternoon,card,Cappuccino
+15,4,0,Afternoon,card,Americano
+16,4,0,Afternoon,card,Latte
+17,4,0,Evening,card,Hot Chocolate
+21,4,0,Evening,card,Cocoa
+21,4,0,Evening,card,Cocoa
+21,4,0,Evening,card,Americano with Milk
+22,4,0,Night,card,Latte
+8,5,1,Morning,card,Americano with Milk
+13,5,1,Afternoon,card,Latte
+14,5,1,Afternoon,card,Cappuccino
+15,5,1,Afternoon,card,Hot Chocolate
+15,5,1,Afternoon,card,Latte
+16,5,1,Afternoon,card,Latte
+16,5,1,Afternoon,card,Latte
+21,5,1,Evening,card,Cocoa
+22,5,1,Night,card,Cappuccino
+8,6,1,Morning,card,Latte
+8,6,1,Morning,card,Cocoa
+11,6,1,Morning,card,Latte
+14,6,1,Afternoon,card,Hot Chocolate
+14,6,1,Afternoon,card,Cortado
+15,6,1,Afternoon,card,Americano with Milk
+16,6,1,Afternoon,card,Latte
+16,6,1,Afternoon,card,Latte
+17,6,1,Evening,card,Latte
+18,6,1,Evening,card,Cocoa
+18,6,1,Evening,card,Cocoa
+21,6,1,Evening,card,Hot Chocolate
+21,6,1,Evening,card,Cortado
+21,6,1,Evening,card,Cocoa
+21,6,1,Evening,card,Latte
+22,6,1,Night,card,Cappuccino
+7,0,0,Morning,card,Latte
+8,0,0,Morning,card,Latte
+9,0,0,Morning,card,Americano with Milk
+9,0,0,Morning,card,Latte
+10,0,0,Morning,card,Americano
+10,0,0,Morning,card,Cortado
+10,0,0,Morning,card,Cortado
+11,0,0,Morning,card,Espresso
+12,0,0,Afternoon,card,Cappuccino
+14,0,0,Afternoon,card,Latte
+14,0,0,Afternoon,card,Latte
+15,0,0,Afternoon,card,Americano with Milk
+15,0,0,Afternoon,card,Cortado
+16,0,0,Afternoon,card,Cocoa
+16,0,0,Afternoon,card,Latte
+19,0,0,Evening,card,Hot Chocolate
+21,0,0,Evening,card,Latte
+22,0,0,Night,card,Cocoa
+22,0,0,Night,card,Hot Chocolate
+7,1,0,Morning,card,Latte
+7,1,0,Morning,card,Cappuccino
+8,1,0,Morning,card,Americano with Milk
+9,1,0,Morning,card,Cortado
+10,1,0,Morning,card,Espresso
+10,1,0,Morning,card,Cortado
+18,1,0,Evening,card,Americano
+19,1,0,Evening,card,Hot Chocolate
+19,1,0,Evening,card,Latte
+7,2,0,Morning,card,Latte
+8,2,0,Morning,card,Americano with Milk
+10,2,0,Morning,card,Cortado
+12,2,0,Afternoon,card,Americano with Milk
+16,2,0,Afternoon,card,Americano with Milk
+16,2,0,Afternoon,card,Americano with Milk
+16,2,0,Afternoon,card,Cappuccino
+17,2,0,Evening,card,Espresso
+18,2,0,Evening,card,Cocoa
+19,2,0,Evening,card,Cappuccino
+21,2,0,Evening,card,Americano with Milk
+21,2,0,Evening,card,Hot Chocolate
+22,2,0,Night,card,Latte
+12,3,0,Afternoon,card,Americano
+13,3,0,Afternoon,card,Cappuccino
+14,3,0,Afternoon,card,Cappuccino
+14,3,0,Afternoon,card,Hot Chocolate
+14,3,0,Afternoon,card,Latte
+15,3,0,Afternoon,card,Latte
+15,3,0,Afternoon,card,Latte
+18,3,0,Evening,card,Americano
+18,3,0,Evening,card,Americano
+19,3,0,Evening,card,Latte
+20,3,0,Evening,card,Americano
+21,3,0,Evening,card,Hot Chocolate
+21,3,0,Evening,card,Hot Chocolate
+21,3,0,Evening,card,Hot Chocolate
+21,3,0,Evening,card,Cappuccino
+7,4,0,Morning,card,Cappuccino
+7,4,0,Morning,card,Espresso
+8,4,0,Morning,card,Cocoa
+8,4,0,Morning,card,Latte
+8,4,0,Morning,card,Cocoa
+10,4,0,Morning,card,Americano
+10,4,0,Morning,card,Americano
+10,4,0,Morning,card,Americano with Milk
+11,4,0,Morning,card,Cocoa
+11,4,0,Morning,card,Cocoa
+12,4,0,Afternoon,card,Cortado
+12,4,0,Afternoon,card,Latte
+14,4,0,Afternoon,card,Cappuccino
+22,4,0,Night,card,Hot Chocolate
+22,4,0,Night,card,Espresso
+7,5,1,Morning,card,Cappuccino
+8,5,1,Morning,card,Cortado
+8,5,1,Morning,card,Cappuccino
+10,5,1,Morning,card,Americano
+12,5,1,Afternoon,card,Cocoa
+13,5,1,Afternoon,card,Latte
+14,5,1,Afternoon,card,Latte
+14,5,1,Afternoon,card,Americano with Milk
+15,5,1,Afternoon,card,Cortado
+15,5,1,Afternoon,card,Cortado
+15,5,1,Afternoon,card,Latte
+15,5,1,Afternoon,card,Latte
+15,5,1,Afternoon,card,Americano with Milk
+15,5,1,Afternoon,card,Americano with Milk
+19,5,1,Evening,card,Cappuccino
+20,5,1,Evening,card,Americano with Milk
+11,6,1,Morning,card,Americano with Milk
+12,6,1,Afternoon,card,Latte
+12,6,1,Afternoon,card,Americano with Milk
+13,6,1,Afternoon,card,Cappuccino
+16,6,1,Afternoon,card,Latte
+7,0,0,Morning,card,Cappuccino
+8,0,0,Morning,card,Americano
+8,0,0,Morning,card,Latte
+9,0,0,Morning,card,Americano with Milk
+11,0,0,Morning,card,Latte
+11,0,0,Morning,card,Latte
+12,0,0,Afternoon,card,Hot Chocolate
+12,0,0,Afternoon,card,Americano with Milk
+12,0,0,Afternoon,card,Cappuccino
+14,0,0,Afternoon,card,Americano with Milk
+14,0,0,Afternoon,card,Americano with Milk
+14,0,0,Afternoon,card,Americano with Milk
+16,0,0,Afternoon,card,Latte
+17,0,0,Evening,card,Cocoa
+17,0,0,Evening,card,Cocoa
+19,0,0,Evening,card,Cappuccino
+21,0,0,Evening,card,Americano with Milk
+22,0,0,Night,card,Americano with Milk
+8,1,0,Morning,card,Latte
+8,1,0,Morning,card,Latte
+9,1,0,Morning,card,Latte
+11,1,0,Morning,card,Americano with Milk
+12,1,0,Afternoon,card,Espresso
+14,1,0,Afternoon,card,Cortado
+14,1,0,Afternoon,card,Cortado
+14,1,0,Afternoon,card,Cappuccino
+16,1,0,Afternoon,card,Hot Chocolate
+16,1,0,Afternoon,card,Cocoa
+16,1,0,Afternoon,card,Cocoa
+18,1,0,Evening,card,Americano with Milk
+18,1,0,Evening,card,Americano with Milk
+19,1,0,Evening,card,Americano with Milk
+19,1,0,Evening,card,Cappuccino
+19,1,0,Evening,card,Hot Chocolate
+19,1,0,Evening,card,Latte
+20,1,0,Evening,card,Latte
+7,2,0,Morning,card,Latte
+8,2,0,Morning,card,Americano with Milk
+8,2,0,Morning,card,Americano with Milk
+9,2,0,Morning,card,Latte
+10,2,0,Morning,card,Latte
+10,2,0,Morning,card,Latte
+12,2,0,Afternoon,card,Latte
+12,2,0,Afternoon,card,Americano
+12,2,0,Afternoon,card,Americano with Milk
+12,2,0,Afternoon,card,Americano
+15,2,0,Afternoon,card,Latte
+15,2,0,Afternoon,card,Latte
+16,2,0,Afternoon,card,Americano with Milk
+18,2,0,Evening,card,Hot Chocolate
+19,2,0,Evening,card,Americano with Milk
+19,2,0,Evening,card,Americano with Milk
+7,3,0,Morning,card,Latte
+8,3,0,Morning,card,Latte
+9,3,0,Morning,card,Americano with Milk
+15,3,0,Afternoon,card,Latte
+16,3,0,Afternoon,card,Americano with Milk
+8,4,0,Morning,card,Cocoa
+8,4,0,Morning,card,Americano
+10,4,0,Morning,card,Latte
+12,4,0,Afternoon,card,Cocoa
+12,4,0,Afternoon,card,Cocoa
+15,4,0,Afternoon,card,Cortado
+22,4,0,Night,card,Americano with Milk
+8,5,1,Morning,card,Cortado
+10,5,1,Morning,card,Cocoa
+10,5,1,Morning,card,Americano with Milk
+14,5,1,Afternoon,card,Americano with Milk
+16,5,1,Afternoon,card,Hot Chocolate
+16,5,1,Afternoon,card,Latte
+16,5,1,Afternoon,card,Latte
+18,5,1,Evening,card,Americano with Milk
+18,5,1,Evening,card,Americano
+8,6,1,Morning,card,Cortado
+9,6,1,Morning,card,Americano with Milk
+9,6,1,Morning,card,Americano with Milk
+13,6,1,Afternoon,card,Latte
+13,6,1,Afternoon,card,Americano with Milk
+13,6,1,Afternoon,card,Cocoa
+13,6,1,Afternoon,card,Americano
+13,6,1,Afternoon,card,Americano with Milk
+16,6,1,Afternoon,card,Hot Chocolate
+16,6,1,Afternoon,card,Hot Chocolate
+16,6,1,Afternoon,card,Americano
+16,6,1,Afternoon,card,Americano
+20,6,1,Evening,card,Cocoa
+7,0,0,Morning,card,Latte
+8,0,0,Morning,card,Latte
+8,0,0,Morning,card,Americano with Milk
+12,0,0,Afternoon,card,Americano
+12,0,0,Afternoon,card,Americano with Milk
+14,0,0,Afternoon,card,Cocoa
+14,0,0,Afternoon,card,Cocoa
+7,1,0,Morning,card,Cocoa
+9,1,0,Morning,card,Americano with Milk
+9,1,0,Morning,card,Cappuccino
+9,1,0,Morning,card,Americano with Milk
+10,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Cocoa
+11,1,0,Morning,card,Latte
+14,1,0,Afternoon,card,Latte
+14,1,0,Afternoon,card,Latte
+18,1,0,Evening,card,Cappuccino
+18,1,0,Evening,card,Cappuccino
+18,1,0,Evening,card,Cappuccino
+21,1,0,Evening,card,Cocoa
+21,1,0,Evening,card,Cocoa
+21,1,0,Evening,card,Hot Chocolate
+22,1,0,Night,card,Hot Chocolate
+22,1,0,Night,card,Americano with Milk
+8,2,0,Morning,card,Latte
+11,2,0,Morning,card,Espresso
+13,2,0,Afternoon,card,Americano
+15,2,0,Afternoon,card,Cappuccino
+16,2,0,Afternoon,card,Latte
+16,2,0,Afternoon,card,Cappuccino
+18,2,0,Evening,card,Hot Chocolate
+18,2,0,Evening,card,Hot Chocolate
+12,3,0,Afternoon,card,Latte
+15,3,0,Afternoon,card,Americano
+16,3,0,Afternoon,card,Americano
+18,3,0,Evening,card,Cocoa
+19,3,0,Evening,card,Hot Chocolate
+19,3,0,Evening,card,Latte
+20,3,0,Evening,card,Latte
+9,4,0,Morning,card,Americano with Milk
+9,4,0,Morning,card,Americano
+9,4,0,Morning,card,Americano
+11,4,0,Morning,card,Cappuccino
+13,4,0,Afternoon,card,Latte
+13,4,0,Afternoon,card,Latte
+16,4,0,Afternoon,card,Americano with Milk
+16,4,0,Afternoon,card,Americano with Milk
+20,4,0,Evening,card,Hot Chocolate
+20,4,0,Evening,card,Hot Chocolate
+20,4,0,Evening,card,Hot Chocolate
+22,4,0,Night,card,Latte
+10,5,1,Morning,card,Americano with Milk
+11,5,1,Morning,card,Cortado
+11,5,1,Morning,card,Cortado
+11,5,1,Morning,card,Latte
+13,5,1,Afternoon,card,Hot Chocolate
+13,5,1,Afternoon,card,Hot Chocolate
+14,5,1,Afternoon,card,Hot Chocolate
+14,5,1,Afternoon,card,Hot Chocolate
+14,5,1,Afternoon,card,Americano
+15,5,1,Afternoon,card,Americano with Milk
+16,5,1,Afternoon,card,Latte
+16,5,1,Afternoon,card,Cocoa
+20,5,1,Evening,card,Americano
+20,5,1,Evening,card,Latte
+22,5,1,Night,card,Cocoa
+22,5,1,Night,card,Americano
+22,5,1,Night,card,Americano
+9,6,1,Morning,card,Americano
+17,6,1,Evening,card,Cocoa
+18,6,1,Evening,card,Hot Chocolate
+18,6,1,Evening,card,Hot Chocolate
+20,6,1,Evening,card,Cappuccino
+20,6,1,Evening,card,Cappuccino
+7,0,0,Morning,card,Cappuccino
+9,0,0,Morning,card,Americano with Milk
+10,0,0,Morning,card,Cortado
+16,0,0,Afternoon,card,Cappuccino
+16,0,0,Afternoon,card,Hot Chocolate
+17,0,0,Evening,card,Cappuccino
+19,0,0,Evening,card,Latte
+19,0,0,Evening,card,Hot Chocolate
+21,0,0,Evening,card,Latte
+21,0,0,Evening,card,Latte
+10,1,0,Morning,card,Latte
+13,1,0,Afternoon,card,Latte
+14,1,0,Afternoon,card,Latte
+16,1,0,Afternoon,card,Hot Chocolate
+16,1,0,Afternoon,card,Hot Chocolate
+16,1,0,Afternoon,card,Cocoa
+18,1,0,Evening,card,Cappuccino
+20,1,0,Evening,card,Latte
+20,1,0,Evening,card,Cocoa
+8,2,0,Morning,card,Americano with Milk
+10,2,0,Morning,card,Latte
+13,2,0,Afternoon,card,Americano with Milk
+13,2,0,Afternoon,card,Americano with Milk
+14,2,0,Afternoon,card,Americano with Milk
+14,2,0,Afternoon,card,Latte
+9,3,0,Morning,card,Latte
+10,3,0,Morning,card,Americano
+12,3,0,Afternoon,card,Espresso
+15,3,0,Afternoon,card,Cappuccino
+15,3,0,Afternoon,card,Latte
+15,3,0,Afternoon,card,Cappuccino
+16,3,0,Afternoon,card,Americano with Milk
+16,3,0,Afternoon,card,Cappuccino
+19,3,0,Evening,card,Hot Chocolate
+19,3,0,Evening,card,Hot Chocolate
+20,3,0,Evening,card,Cocoa
+20,3,0,Evening,card,Hot Chocolate
+21,3,0,Evening,card,Latte
+22,3,0,Night,card,Latte
+8,4,0,Morning,card,Americano with Milk
+11,4,0,Morning,card,Americano with Milk
+12,4,0,Afternoon,card,Cocoa
+12,4,0,Afternoon,card,Cocoa
+13,4,0,Afternoon,card,Latte
+15,4,0,Afternoon,card,Americano
+17,4,0,Evening,card,Americano with Milk
+17,4,0,Evening,card,Latte
+18,4,0,Evening,card,Hot Chocolate
+18,4,0,Evening,card,Americano with Milk
+18,4,0,Evening,card,Americano with Milk
+10,5,1,Morning,card,Cortado
+10,5,1,Morning,card,Cortado
+11,5,1,Morning,card,Hot Chocolate
+11,5,1,Morning,card,Latte
+11,5,1,Morning,card,Americano
+12,5,1,Afternoon,card,Cappuccino
+12,5,1,Afternoon,card,Americano with Milk
+12,5,1,Afternoon,card,Latte
+12,5,1,Afternoon,card,Latte
+13,5,1,Afternoon,card,Americano with Milk
+13,5,1,Afternoon,card,Latte
+13,5,1,Afternoon,card,Latte
+14,5,1,Afternoon,card,Americano with Milk
+10,6,1,Morning,card,Americano with Milk
+13,6,1,Afternoon,card,Americano with Milk
+14,6,1,Afternoon,card,Americano
+14,6,1,Afternoon,card,Americano with Milk
+16,6,1,Afternoon,card,Latte
+16,6,1,Afternoon,card,Latte
+18,6,1,Evening,card,Hot Chocolate
+19,6,1,Evening,card,Hot Chocolate
+19,6,1,Evening,card,Hot Chocolate
+7,0,0,Morning,card,Americano with Milk
+7,0,0,Morning,card,Americano with Milk
+7,0,0,Morning,card,Latte
+16,0,0,Afternoon,card,Latte
+16,0,0,Afternoon,card,Latte
+18,0,0,Evening,card,Latte
+7,1,0,Morning,card,Cocoa
+7,1,0,Morning,card,Americano with Milk
+7,1,0,Morning,card,Latte
+7,1,0,Morning,card,Espresso
+7,1,0,Morning,card,Latte
+10,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Latte
+16,1,0,Afternoon,card,Cocoa
+16,1,0,Afternoon,card,Cocoa
+16,1,0,Afternoon,card,Cappuccino
+16,1,0,Afternoon,card,Cappuccino
+13,2,0,Afternoon,card,Americano with Milk
+16,2,0,Afternoon,card,Latte
+17,2,0,Evening,card,Cappuccino
+17,2,0,Evening,card,Hot Chocolate
+11,3,0,Morning,card,Cortado
+12,3,0,Afternoon,card,Latte
+12,3,0,Afternoon,card,Cocoa
+13,3,0,Afternoon,card,Cocoa
+16,3,0,Afternoon,card,Latte
+17,3,0,Evening,card,Americano with Milk
+17,3,0,Evening,card,Cortado
+19,3,0,Evening,card,Hot Chocolate
+7,4,0,Morning,card,Latte
+10,4,0,Morning,card,Cappuccino
+11,4,0,Morning,card,Latte
+11,4,0,Morning,card,Cocoa
+16,4,0,Afternoon,card,Hot Chocolate
+16,4,0,Afternoon,card,Latte
+9,5,1,Morning,card,Cortado
+9,5,1,Morning,card,Cortado
+10,5,1,Morning,card,Latte
+11,5,1,Morning,card,Cappuccino
+11,5,1,Morning,card,Americano
+11,5,1,Morning,card,Americano
+11,5,1,Morning,card,Hot Chocolate
+22,5,1,Night,card,Latte
+8,6,1,Morning,card,Latte
+7,0,0,Morning,card,Cappuccino
+7,0,0,Morning,card,Latte
+9,0,0,Morning,card,Americano with Milk
+10,0,0,Morning,card,Cortado
+12,0,0,Afternoon,card,Latte
+12,0,0,Afternoon,card,Latte
+16,0,0,Afternoon,card,Hot Chocolate
+19,0,0,Evening,card,Americano with Milk
+19,0,0,Evening,card,Hot Chocolate
+21,0,0,Evening,card,Hot Chocolate
+21,0,0,Evening,card,Cappuccino
+7,1,0,Morning,card,Latte
+11,1,0,Morning,card,Cocoa
+11,1,0,Morning,card,Americano
+11,1,0,Morning,card,Cocoa
+11,1,0,Morning,card,Cocoa
+16,1,0,Afternoon,card,Latte
+16,1,0,Afternoon,card,Latte
+17,1,0,Evening,card,Americano
+17,1,0,Evening,card,Americano with Milk
+19,1,0,Evening,card,Cocoa
+8,3,0,Morning,card,Cappuccino
+9,3,0,Morning,card,Americano with Milk
+20,3,0,Evening,card,Americano with Milk
+20,3,0,Evening,card,Latte
+20,3,0,Evening,card,Latte
+22,3,0,Night,card,Cappuccino
+7,4,0,Morning,card,Cocoa
+7,4,0,Morning,card,Latte
+9,4,0,Morning,card,Americano with Milk
+9,4,0,Morning,card,Americano with Milk
+15,4,0,Afternoon,card,Americano with Milk
+15,4,0,Afternoon,card,Latte
+20,4,0,Evening,card,Cocoa
+12,5,1,Afternoon,card,Cocoa
+14,5,1,Afternoon,card,Americano
+14,5,1,Afternoon,card,Hot Chocolate
+14,5,1,Afternoon,card,Cocoa
+15,5,1,Afternoon,card,Americano with Milk
+22,5,1,Night,card,Americano with Milk
+10,6,1,Morning,card,Americano with Milk
+10,6,1,Morning,card,Americano with Milk
+10,6,1,Morning,card,Americano with Milk
+14,6,1,Afternoon,card,Americano with Milk
+15,6,1,Afternoon,card,Cocoa
+15,6,1,Afternoon,card,Cocoa
+15,6,1,Afternoon,card,Cappuccino
+15,6,1,Afternoon,card,Latte
+15,6,1,Afternoon,card,Latte
+16,6,1,Afternoon,card,Latte
+16,6,1,Afternoon,card,Latte
+17,6,1,Evening,card,Americano with Milk
+17,6,1,Evening,card,Americano with Milk
+18,6,1,Evening,card,Americano with Milk
+7,0,0,Morning,card,Latte
+7,0,0,Morning,card,Americano
+8,0,0,Morning,card,Americano with Milk
+8,0,0,Morning,card,Cocoa
+11,0,0,Morning,card,Cortado
+15,0,0,Afternoon,card,Espresso
+16,0,0,Afternoon,card,Cappuccino
+17,0,0,Evening,card,Americano
+18,0,0,Evening,card,Cappuccino
+8,1,0,Morning,card,Latte
+9,1,0,Morning,card,Americano with Milk
+9,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Americano
+11,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Americano with Milk
+20,1,0,Evening,card,Cocoa
+21,1,0,Evening,card,Latte
+21,1,0,Evening,card,Cappuccino
+21,1,0,Evening,card,Hot Chocolate
+22,1,0,Night,card,Americano with Milk
+22,1,0,Night,card,Cappuccino
+8,2,0,Morning,card,Cortado
+8,2,0,Morning,card,Latte
+8,2,0,Morning,card,Latte
+9,2,0,Morning,card,Americano
+10,2,0,Morning,card,Americano with Milk
+10,2,0,Morning,card,Americano with Milk
+10,2,0,Morning,card,Americano with Milk
+10,2,0,Morning,card,Hot Chocolate
+11,2,0,Morning,card,Americano with Milk
+14,2,0,Afternoon,card,Hot Chocolate
+8,3,0,Morning,card,Americano
+9,3,0,Morning,card,Cortado
+10,3,0,Morning,card,Americano with Milk
+10,3,0,Morning,card,Americano with Milk
+11,3,0,Morning,card,Latte
+11,3,0,Morning,card,Americano
+14,3,0,Afternoon,card,Cappuccino
+15,3,0,Afternoon,card,Latte
+16,3,0,Afternoon,card,Latte
+11,4,0,Morning,card,Latte
+16,4,0,Afternoon,card,Hot Chocolate
+22,4,0,Night,card,Latte
+22,4,0,Night,card,Hot Chocolate
+11,5,1,Morning,card,Americano with Milk
+14,5,1,Afternoon,card,Americano
+15,5,1,Afternoon,card,Latte
+19,5,1,Evening,card,Cappuccino
+22,5,1,Night,card,Americano with Milk
+22,5,1,Night,card,Americano
+8,6,1,Morning,card,Cortado
+10,6,1,Morning,card,Latte
+10,6,1,Morning,card,Cappuccino
+12,6,1,Afternoon,card,Cortado
+13,6,1,Afternoon,card,Americano with Milk
+13,6,1,Afternoon,card,Americano with Milk
+17,6,1,Evening,card,Cappuccino
+18,6,1,Evening,card,Espresso
+20,6,1,Evening,card,Cappuccino
+21,6,1,Evening,card,Americano with Milk
+21,6,1,Evening,card,Americano with Milk
+8,0,0,Morning,card,Cappuccino
+9,0,0,Morning,card,Americano
+9,0,0,Morning,card,Americano with Milk
+13,0,0,Afternoon,card,Cortado
+21,0,0,Evening,card,Cocoa
+12,1,0,Afternoon,card,Cortado
+18,1,0,Evening,card,Hot Chocolate
+7,2,0,Morning,card,Latte
+10,2,0,Morning,card,Cortado
+12,2,0,Afternoon,card,Hot Chocolate
+12,2,0,Afternoon,card,Espresso
+17,2,0,Evening,card,Cocoa
+21,2,0,Evening,card,Latte
+21,2,0,Evening,card,Latte
+7,3,0,Morning,card,Americano with Milk
+12,3,0,Afternoon,card,Americano
+16,3,0,Afternoon,card,Espresso
+16,3,0,Afternoon,card,Espresso
+16,3,0,Afternoon,card,Americano
+19,3,0,Evening,card,Cocoa
+19,3,0,Evening,card,Cocoa
+12,4,0,Afternoon,card,Americano
+12,4,0,Afternoon,card,Americano
+12,4,0,Afternoon,card,Hot Chocolate
+14,4,0,Afternoon,card,Hot Chocolate
+16,4,0,Afternoon,card,Cocoa
+19,4,0,Evening,card,Cappuccino
+19,4,0,Evening,card,Cappuccino
+21,4,0,Evening,card,Latte
+8,5,1,Morning,card,Americano with Milk
+9,5,1,Morning,card,Cocoa
+11,5,1,Morning,card,Cappuccino
+13,5,1,Afternoon,card,Americano
+13,5,1,Afternoon,card,Latte
+16,5,1,Afternoon,card,Cocoa
+16,5,1,Afternoon,card,Americano
+16,5,1,Afternoon,card,Americano
+17,5,1,Evening,card,Americano
+17,5,1,Evening,card,Americano
+18,5,1,Evening,card,Americano with Milk
+11,6,1,Morning,card,Latte
+11,6,1,Morning,card,Cocoa
+17,6,1,Evening,card,Hot Chocolate
+7,0,0,Morning,card,Latte
+8,0,0,Morning,card,Hot Chocolate
+8,0,0,Morning,card,Cocoa
+12,0,0,Afternoon,card,Americano with Milk
+13,0,0,Afternoon,card,Latte
+14,0,0,Afternoon,card,Hot Chocolate
+18,0,0,Evening,card,Latte
+18,0,0,Evening,card,Americano with Milk
+8,1,0,Morning,card,Cortado
+8,1,0,Morning,card,Cappuccino
+10,1,0,Morning,card,Americano with Milk
+16,1,0,Afternoon,card,Americano
+16,1,0,Afternoon,card,Cocoa
+17,1,0,Evening,card,Cappuccino
+18,1,0,Evening,card,Cocoa
+9,2,0,Morning,card,Latte
+10,2,0,Morning,card,Americano with Milk
+10,2,0,Morning,card,Latte
+10,2,0,Morning,card,Cappuccino
+10,3,0,Morning,card,Hot Chocolate
+11,3,0,Morning,card,Americano with Milk
+12,3,0,Afternoon,card,Espresso
+13,3,0,Afternoon,card,Hot Chocolate
+19,3,0,Evening,card,Cappuccino
+19,3,0,Evening,card,Cappuccino
+19,3,0,Evening,card,Americano with Milk
+19,3,0,Evening,card,Hot Chocolate
+21,3,0,Evening,card,Latte
+21,3,0,Evening,card,Cappuccino
+8,4,0,Morning,card,Cortado
+9,4,0,Morning,card,Americano with Milk
+10,4,0,Morning,card,Cappuccino
+10,4,0,Morning,card,Cortado
+12,4,0,Afternoon,card,Espresso
+12,4,0,Afternoon,card,Americano with Milk
+14,4,0,Afternoon,card,Cortado
+18,4,0,Evening,card,Cappuccino
+18,4,0,Evening,card,Cappuccino
+10,5,1,Morning,card,Cappuccino
+10,5,1,Morning,card,Latte
+10,5,1,Morning,card,Americano
+15,5,1,Afternoon,card,Hot Chocolate
+15,5,1,Afternoon,card,Latte
+15,5,1,Afternoon,card,Americano with Milk
+15,5,1,Afternoon,card,Latte
+17,5,1,Evening,card,Cocoa
+18,5,1,Evening,card,Hot Chocolate
+18,5,1,Evening,card,Cortado
+19,5,1,Evening,card,Americano with Milk
+19,5,1,Evening,card,Cortado
+21,5,1,Evening,card,Cortado
+21,5,1,Evening,card,Latte
+22,5,1,Night,card,Cortado
+10,6,1,Morning,card,Cappuccino
+18,6,1,Evening,card,Cappuccino
+19,6,1,Evening,card,Hot Chocolate
+19,6,1,Evening,card,Hot Chocolate
+20,6,1,Evening,card,Hot Chocolate
+21,6,1,Evening,card,Cocoa
+21,6,1,Evening,card,Cortado
+9,0,0,Morning,card,Cortado
+9,0,0,Morning,card,Americano with Milk
+10,0,0,Morning,card,Americano with Milk
+11,0,0,Morning,card,Cappuccino
+14,0,0,Afternoon,card,Latte
+15,0,0,Afternoon,card,Americano with Milk
+16,0,0,Afternoon,card,Latte
+17,0,0,Evening,card,Cortado
+17,0,0,Evening,card,Latte
+20,0,0,Evening,card,Cortado
+15,1,0,Afternoon,card,Americano with Milk
+16,1,0,Afternoon,card,Hot Chocolate
+17,1,0,Evening,card,Cortado
+19,1,0,Evening,card,Hot Chocolate
+19,1,0,Evening,card,Latte
+19,1,0,Evening,card,Espresso
+19,1,0,Evening,card,Cappuccino
+10,2,0,Morning,card,Latte
+10,2,0,Morning,card,Latte
+12,2,0,Afternoon,card,Americano with Milk
+12,2,0,Afternoon,card,Americano
+13,2,0,Afternoon,card,Americano with Milk
+13,2,0,Afternoon,card,Americano
+20,2,0,Evening,card,Cappuccino
+21,2,0,Evening,card,Cocoa
+21,2,0,Evening,card,Cocoa
+21,2,0,Evening,card,Latte
+22,2,0,Night,card,Cappuccino
+22,2,0,Night,card,Americano with Milk
+13,3,0,Afternoon,card,Cappuccino
+15,3,0,Afternoon,card,Espresso
+7,4,0,Morning,card,Americano
+8,4,0,Morning,card,Cortado
+9,4,0,Morning,card,Cortado
+10,4,0,Morning,card,Americano with Milk
+17,4,0,Evening,card,Latte
+19,4,0,Evening,card,Americano
+19,4,0,Evening,card,Americano with Milk
+22,4,0,Night,card,Cocoa
+9,5,1,Morning,card,Cortado
+9,5,1,Morning,card,Cortado
+10,5,1,Morning,card,Americano with Milk
+10,5,1,Morning,card,Latte
+14,5,1,Afternoon,card,Cappuccino
+14,5,1,Afternoon,card,Hot Chocolate
+17,5,1,Evening,card,Latte
+22,5,1,Night,card,Cappuccino
+13,6,1,Afternoon,card,Cortado
+15,6,1,Afternoon,card,Espresso
+15,6,1,Afternoon,card,Americano
+17,6,1,Evening,card,Cortado
+17,6,1,Evening,card,Espresso
+19,6,1,Evening,card,Cortado
+20,6,1,Evening,card,Hot Chocolate
+21,6,1,Evening,card,Latte
+9,0,0,Morning,card,Cortado
+9,0,0,Morning,card,Americano with Milk
+13,0,0,Afternoon,card,Latte
+13,0,0,Afternoon,card,Hot Chocolate
+15,0,0,Afternoon,card,Latte
+15,0,0,Afternoon,card,Americano with Milk
+16,0,0,Afternoon,card,Americano with Milk
+16,0,0,Afternoon,card,Americano
+16,0,0,Afternoon,card,Cappuccino
+8,1,0,Morning,card,Cortado
+9,1,0,Morning,card,Cappuccino
+9,1,0,Morning,card,Cortado
+9,1,0,Morning,card,Cocoa
+10,1,0,Morning,card,Americano with Milk
+10,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Cappuccino
+11,1,0,Morning,card,Americano with Milk
+15,1,0,Afternoon,card,Espresso
+15,1,0,Afternoon,card,Americano
+16,1,0,Afternoon,card,Cappuccino
+17,1,0,Evening,card,Latte
+17,1,0,Evening,card,Americano with Milk
+17,1,0,Evening,card,Cappuccino
+19,1,0,Evening,card,Latte
+19,1,0,Evening,card,Hot Chocolate
+9,3,0,Morning,card,Americano with Milk
+13,3,0,Afternoon,card,Cocoa
+13,3,0,Afternoon,card,Cocoa
+14,3,0,Afternoon,card,Cortado
+14,3,0,Afternoon,card,Cortado
+16,3,0,Afternoon,card,Americano
+16,3,0,Afternoon,card,Hot Chocolate
+16,3,0,Afternoon,card,Americano with Milk
+17,3,0,Evening,card,Cappuccino
+9,4,0,Morning,card,Cortado
+10,4,0,Morning,card,Americano with Milk
+16,4,0,Afternoon,card,Americano with Milk
+22,4,0,Night,card,Cappuccino
+22,4,0,Night,card,Americano
+22,4,0,Night,card,Americano
+22,4,0,Night,card,Latte
+8,5,1,Morning,card,Cortado
+9,5,1,Morning,card,Americano
+13,5,1,Afternoon,card,Cappuccino
+15,5,1,Afternoon,card,Cocoa
+16,5,1,Afternoon,card,Americano with Milk
+16,5,1,Afternoon,card,Cappuccino
+16,5,1,Afternoon,card,Cappuccino
+16,5,1,Afternoon,card,Cortado
+18,5,1,Evening,card,Americano
+22,5,1,Night,card,Latte
+9,6,1,Morning,card,Americano with Milk
+10,6,1,Morning,card,Latte
+22,6,1,Night,card,Americano with Milk
+19,0,0,Evening,card,Americano
+13,1,0,Afternoon,card,Cappuccino
+22,1,0,Night,card,Cocoa
+22,1,0,Night,card,Cocoa
+7,2,0,Morning,card,Americano with Milk
+9,2,0,Morning,card,Latte
+10,2,0,Morning,card,Cortado
+17,2,0,Evening,card,Cappuccino
+8,3,0,Morning,card,Americano
+8,3,0,Morning,card,Latte
+9,3,0,Morning,card,Americano with Milk
+14,3,0,Afternoon,card,Espresso
+15,3,0,Afternoon,card,Latte
+15,3,0,Afternoon,card,Americano with Milk
+15,3,0,Afternoon,card,Cortado
+20,3,0,Evening,card,Americano with Milk
+22,3,0,Night,card,Latte
+8,4,0,Morning,card,Americano with Milk
+9,4,0,Morning,card,Americano with Milk
+17,4,0,Evening,card,Cappuccino
+17,4,0,Evening,card,Hot Chocolate
+17,4,0,Evening,card,Americano with Milk
+7,5,1,Morning,card,Americano with Milk
+10,5,1,Morning,card,Hot Chocolate
+11,5,1,Morning,card,Americano
+11,5,1,Morning,card,Latte
+11,5,1,Morning,card,Latte
+12,5,1,Afternoon,card,Latte
+12,5,1,Afternoon,card,Latte
+14,5,1,Afternoon,card,Americano with Milk
+14,5,1,Afternoon,card,Americano with Milk
+14,5,1,Afternoon,card,Cappuccino
+14,5,1,Afternoon,card,Latte
+17,5,1,Evening,card,Cortado
+17,5,1,Evening,card,Latte
+17,5,1,Evening,card,Cortado
+18,5,1,Evening,card,Americano with Milk
+11,6,1,Morning,card,Americano with Milk
+11,6,1,Morning,card,Americano
+11,6,1,Morning,card,Americano with Milk
+16,6,1,Afternoon,card,Hot Chocolate
+20,6,1,Evening,card,Americano with Milk
+8,0,0,Morning,card,Americano with Milk
+9,0,0,Morning,card,Americano with Milk
+13,0,0,Afternoon,card,Cortado
+13,0,0,Afternoon,card,Latte
+14,0,0,Afternoon,card,Latte
+14,0,0,Afternoon,card,Cappuccino
+16,0,0,Afternoon,card,Latte
+20,0,0,Evening,card,Espresso
+7,1,0,Morning,card,Latte
+9,1,0,Morning,card,Cortado
+10,1,0,Morning,card,Americano with Milk
+12,1,0,Afternoon,card,Latte
+16,1,0,Afternoon,card,Americano with Milk
+16,1,0,Afternoon,card,Americano with Milk
+19,1,0,Evening,card,Cappuccino
+21,1,0,Evening,card,Latte
+9,2,0,Morning,card,Americano with Milk
+11,2,0,Morning,card,Americano
+13,2,0,Afternoon,card,Cappuccino
+15,2,0,Afternoon,card,Latte
+15,2,0,Afternoon,card,Cappuccino
+15,2,0,Afternoon,card,Latte
+16,2,0,Afternoon,card,Latte
+18,2,0,Evening,card,Latte
+19,2,0,Evening,card,Latte
+21,2,0,Evening,card,Cappuccino
+9,3,0,Morning,card,Latte
+9,3,0,Morning,card,Americano with Milk
+10,3,0,Morning,card,Americano with Milk
+12,3,0,Afternoon,card,Cortado
+15,3,0,Afternoon,card,Latte
+16,3,0,Afternoon,card,Latte
+18,3,0,Evening,card,Cappuccino
+21,3,0,Evening,card,Hot Chocolate
+21,3,0,Evening,card,Hot Chocolate
+21,3,0,Evening,card,Cortado
+7,4,0,Morning,card,Cocoa
+8,4,0,Morning,card,Latte
+8,4,0,Morning,card,Cappuccino
+8,4,0,Morning,card,Americano with Milk
+9,4,0,Morning,card,Americano with Milk
+14,4,0,Afternoon,card,Cocoa
+14,4,0,Afternoon,card,Cocoa
+17,4,0,Evening,card,Hot Chocolate
+21,4,0,Evening,card,Hot Chocolate
+10,5,1,Morning,card,Americano with Milk
+16,5,1,Afternoon,card,Hot Chocolate
+16,5,1,Afternoon,card,Latte
+16,5,1,Afternoon,card,Hot Chocolate
+8,0,0,Morning,card,Americano with Milk
+10,0,0,Morning,card,Americano with Milk
+11,0,0,Morning,card,Cortado
+12,0,0,Afternoon,card,Americano
+12,0,0,Afternoon,card,Cortado
+13,0,0,Afternoon,card,Americano with Milk
+20,0,0,Evening,card,Hot Chocolate
+20,0,0,Evening,card,Cappuccino
+20,0,0,Evening,card,Cappuccino
+21,0,0,Evening,card,Latte
+8,1,0,Morning,card,Cocoa
+8,1,0,Morning,card,Cortado
+8,1,0,Morning,card,Americano with Milk
+15,1,0,Afternoon,card,Americano
+18,1,0,Evening,card,Hot Chocolate
+18,1,0,Evening,card,Latte
+18,1,0,Evening,card,Latte
+19,1,0,Evening,card,Americano
+11,2,0,Morning,card,Espresso
+17,2,0,Evening,card,Americano with Milk
+18,2,0,Evening,card,Cocoa
+19,2,0,Evening,card,Americano with Milk
+19,2,0,Evening,card,Cappuccino
+19,2,0,Evening,card,Latte
+20,2,0,Evening,card,Americano with Milk
+13,4,0,Afternoon,card,Cappuccino
+13,4,0,Afternoon,card,Cortado
+15,4,0,Afternoon,card,Cocoa
+17,4,0,Evening,card,Americano
+21,4,0,Evening,card,Cocoa
+22,4,0,Night,card,Hot Chocolate
+22,4,0,Night,card,Latte
+13,5,1,Afternoon,card,Cappuccino
+14,5,1,Afternoon,card,Cappuccino
+14,5,1,Afternoon,card,Americano
+12,6,1,Afternoon,card,Americano
+12,6,1,Afternoon,card,Espresso
+8,0,0,Morning,card,Cortado
+8,0,0,Morning,card,Americano
+12,0,0,Afternoon,card,Cappuccino
+13,0,0,Afternoon,card,Americano with Milk
+15,0,0,Afternoon,card,Americano with Milk
+15,0,0,Afternoon,card,Cortado
+15,0,0,Afternoon,card,Americano with Milk
+18,0,0,Evening,card,Latte
+19,0,0,Evening,card,Latte
+19,0,0,Evening,card,Latte
+8,1,0,Morning,card,Latte
+9,1,0,Morning,card,Americano
+11,1,0,Morning,card,Americano with Milk
+12,1,0,Afternoon,card,Americano
+16,1,0,Afternoon,card,Cocoa
+16,1,0,Afternoon,card,Cortado
+17,1,0,Evening,card,Americano
+20,1,0,Evening,card,Latte
+20,1,0,Evening,card,Cappuccino
+9,2,0,Morning,card,Americano
+16,2,0,Afternoon,card,Americano
+19,2,0,Evening,card,Americano with Milk
+19,2,0,Evening,card,Espresso
+9,3,0,Morning,card,Americano with Milk
+10,3,0,Morning,card,Americano with Milk
+11,3,0,Morning,card,Cortado
+12,3,0,Afternoon,card,Hot Chocolate
+13,3,0,Afternoon,card,Americano
+14,3,0,Afternoon,card,Americano with Milk
+17,3,0,Evening,card,Hot Chocolate
+18,3,0,Evening,card,Americano with Milk
+18,3,0,Evening,card,Cortado
+8,4,0,Morning,card,Americano
+8,4,0,Morning,card,Americano with Milk
+9,4,0,Morning,card,Americano with Milk
+9,4,0,Morning,card,Cocoa
+9,4,0,Morning,card,Cappuccino
+9,4,0,Morning,card,Cappuccino
+12,4,0,Afternoon,card,Latte
+12,4,0,Afternoon,card,Latte
+14,4,0,Afternoon,card,Cappuccino
+16,4,0,Afternoon,card,Americano with Milk
+22,4,0,Night,card,Americano with Milk
+22,4,0,Night,card,Americano
+8,5,1,Morning,card,Americano with Milk
+10,5,1,Morning,card,Americano with Milk
+13,5,1,Afternoon,card,Cortado
+13,5,1,Afternoon,card,Cortado
+14,5,1,Afternoon,card,Cappuccino
+14,5,1,Afternoon,card,Cappuccino
+15,5,1,Afternoon,card,Latte
+18,5,1,Evening,card,Cappuccino
+19,5,1,Evening,card,Americano with Milk
+19,5,1,Evening,card,Americano with Milk
+21,5,1,Evening,card,Americano with Milk
+10,6,1,Morning,card,Cappuccino
+10,6,1,Morning,card,Cappuccino
+12,6,1,Afternoon,card,Latte
+12,6,1,Afternoon,card,Latte
+14,6,1,Afternoon,card,Americano with Milk
+16,6,1,Afternoon,card,Latte
+16,6,1,Afternoon,card,Latte
+7,0,0,Morning,card,Cappuccino
+7,0,0,Morning,card,Americano with Milk
+8,0,0,Morning,card,Espresso
+8,0,0,Morning,card,Americano with Milk
+10,0,0,Morning,card,Americano
+10,0,0,Morning,card,Cappuccino
+10,0,0,Morning,card,Americano with Milk
+13,0,0,Afternoon,card,Cappuccino
+13,0,0,Afternoon,card,Cappuccino
+13,0,0,Afternoon,card,Americano
+14,0,0,Afternoon,card,Americano
+14,0,0,Afternoon,card,Latte
+14,0,0,Afternoon,card,Latte
+15,0,0,Afternoon,card,Latte
+15,0,0,Afternoon,card,Americano
+17,0,0,Evening,card,Cocoa
+17,0,0,Evening,card,Americano with Milk
+17,0,0,Evening,card,Americano with Milk
+17,0,0,Evening,card,Americano with Milk
+17,0,0,Evening,card,Hot Chocolate
+17,0,0,Evening,card,Latte
+17,0,0,Evening,card,Hot Chocolate
+17,0,0,Evening,card,Americano with Milk
+18,0,0,Evening,card,Americano
+20,0,0,Evening,card,Cocoa
+10,1,0,Morning,card,Americano with Milk
+10,1,0,Morning,card,Americano
+12,1,0,Afternoon,card,Americano with Milk
+13,1,0,Afternoon,card,Cortado
+14,1,0,Afternoon,card,Americano
+14,1,0,Afternoon,card,Americano with Milk
+14,1,0,Afternoon,card,Americano
+18,1,0,Evening,card,Americano with Milk
+19,1,0,Evening,card,Cocoa
+19,1,0,Evening,card,Cocoa
+19,1,0,Evening,card,Cocoa
+19,1,0,Evening,card,Cortado
+8,2,0,Morning,card,Americano with Milk
+9,2,0,Morning,card,Americano with Milk
+11,2,0,Morning,card,Americano
+11,2,0,Morning,card,Americano
+11,2,0,Morning,card,Americano
+11,2,0,Morning,card,Americano with Milk
+12,2,0,Afternoon,card,Americano
+13,2,0,Afternoon,card,Americano
+13,2,0,Afternoon,card,Espresso
+13,2,0,Afternoon,card,Espresso
+14,2,0,Afternoon,card,Cappuccino
+15,2,0,Afternoon,card,Cappuccino
+16,2,0,Afternoon,card,Hot Chocolate
+16,2,0,Afternoon,card,Latte
+16,2,0,Afternoon,card,Latte
+16,2,0,Afternoon,card,Cocoa
+16,2,0,Afternoon,card,Hot Chocolate
+18,2,0,Evening,card,Cappuccino
+18,2,0,Evening,card,Cappuccino
+18,2,0,Evening,card,Cocoa
+18,2,0,Evening,card,Americano with Milk
+18,2,0,Evening,card,Cappuccino
+19,2,0,Evening,card,Hot Chocolate
+20,2,0,Evening,card,Cocoa
+7,3,0,Morning,card,Americano with Milk
+13,3,0,Afternoon,card,Americano
+14,3,0,Afternoon,card,Americano with Milk
+14,3,0,Afternoon,card,Cappuccino
+16,3,0,Afternoon,card,Cocoa
+17,3,0,Evening,card,Cocoa
+17,3,0,Evening,card,Cocoa
+19,3,0,Evening,card,Cappuccino
+19,3,0,Evening,card,Espresso
+20,3,0,Evening,card,Cocoa
+20,3,0,Evening,card,Cocoa
+20,3,0,Evening,card,Latte
+8,4,0,Morning,card,Americano with Milk
+9,4,0,Morning,card,Americano with Milk
+10,4,0,Morning,card,Americano
+12,4,0,Afternoon,card,Cocoa
+12,4,0,Afternoon,card,Americano with Milk
+12,4,0,Afternoon,card,Americano
+16,4,0,Afternoon,card,Cortado
+16,4,0,Afternoon,card,Latte
+16,4,0,Afternoon,card,Hot Chocolate
+16,4,0,Afternoon,card,Latte
+18,4,0,Evening,card,Cocoa
+18,4,0,Evening,card,Cocoa
+18,4,0,Evening,card,Cortado
+18,4,0,Evening,card,Cocoa
+20,4,0,Evening,card,Cocoa
+20,4,0,Evening,card,Cortado
+9,5,1,Morning,card,Americano
+10,5,1,Morning,card,Americano with Milk
+11,5,1,Morning,card,Cortado
+11,5,1,Morning,card,Americano
+12,5,1,Afternoon,card,Americano
+13,5,1,Afternoon,card,Americano
+15,5,1,Afternoon,card,Americano
+15,5,1,Afternoon,card,Americano
+8,6,1,Morning,card,Cocoa
+10,6,1,Morning,card,Americano with Milk
+10,6,1,Morning,card,Americano
+12,6,1,Afternoon,card,Latte
+15,6,1,Afternoon,card,Cocoa
+15,6,1,Afternoon,card,Latte
+15,6,1,Afternoon,card,Hot Chocolate
+15,6,1,Afternoon,card,Cocoa
+16,6,1,Afternoon,card,Cortado
+7,0,0,Morning,card,Americano
+8,0,0,Morning,card,Americano
+8,0,0,Morning,card,Americano
+11,0,0,Morning,card,Americano with Milk
+13,0,0,Afternoon,card,Americano
+13,0,0,Afternoon,card,Cocoa
+13,0,0,Afternoon,card,Americano with Milk
+13,0,0,Afternoon,card,Americano
+14,0,0,Afternoon,card,Latte
+14,0,0,Afternoon,card,Americano
+14,0,0,Afternoon,card,Cocoa
+14,0,0,Afternoon,card,Cocoa
+15,0,0,Afternoon,card,Cappuccino
+15,0,0,Afternoon,card,Americano with Milk
+15,0,0,Afternoon,card,Latte
+15,0,0,Afternoon,card,Hot Chocolate
+16,0,0,Afternoon,card,Cocoa
+17,0,0,Evening,card,Americano
+18,0,0,Evening,card,Americano with Milk
+19,0,0,Evening,card,Latte
+19,0,0,Evening,card,Latte
+10,1,0,Morning,card,Americano
+11,1,0,Morning,card,Americano
+11,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Cocoa
+15,1,0,Afternoon,card,Hot Chocolate
+16,1,0,Afternoon,card,Americano with Milk
+16,1,0,Afternoon,card,Espresso
+17,1,0,Evening,card,Latte
+17,1,0,Evening,card,Americano with Milk
+17,1,0,Evening,card,Americano with Milk
+17,1,0,Evening,card,Americano
+17,1,0,Evening,card,Americano with Milk
+19,1,0,Evening,card,Latte
+19,1,0,Evening,card,Cocoa
+7,2,0,Morning,card,Cappuccino
+7,2,0,Morning,card,Americano
+8,2,0,Morning,card,Cocoa
+9,2,0,Morning,card,Americano with Milk
+10,2,0,Morning,card,Americano
+12,2,0,Afternoon,card,Americano
+13,2,0,Afternoon,card,Americano
+13,2,0,Afternoon,card,Hot Chocolate
+15,2,0,Afternoon,card,Hot Chocolate
+15,2,0,Afternoon,card,Latte
+15,2,0,Afternoon,card,Hot Chocolate
+16,2,0,Afternoon,card,Americano
+16,2,0,Afternoon,card,Americano
+17,2,0,Evening,card,Cappuccino
+17,2,0,Evening,card,Americano
+20,2,0,Evening,card,Latte
+20,2,0,Evening,card,Cocoa
+21,2,0,Evening,card,Cappuccino
+7,3,0,Morning,card,Americano with Milk
+8,3,0,Morning,card,Americano
+9,3,0,Morning,card,Espresso
+9,3,0,Morning,card,Cocoa
+10,3,0,Morning,card,Americano with Milk
+10,3,0,Morning,card,Americano with Milk
+16,3,0,Afternoon,card,Americano
+16,3,0,Afternoon,card,Americano
+17,3,0,Evening,card,Americano with Milk
+17,3,0,Evening,card,Americano with Milk
+18,3,0,Evening,card,Latte
+18,3,0,Evening,card,Cappuccino
+19,3,0,Evening,card,Latte
+11,4,0,Morning,card,Americano
+14,4,0,Afternoon,card,Hot Chocolate
+14,4,0,Afternoon,card,Americano
+14,4,0,Afternoon,card,Espresso
+14,4,0,Afternoon,card,Americano with Milk
+15,4,0,Afternoon,card,Cappuccino
+15,4,0,Afternoon,card,Cappuccino
+15,4,0,Afternoon,card,Latte
+15,4,0,Afternoon,card,Hot Chocolate
+15,4,0,Afternoon,card,Cappuccino
+17,4,0,Evening,card,Americano
+17,4,0,Evening,card,Cocoa
+17,4,0,Evening,card,Espresso
+17,4,0,Evening,card,Americano with Milk
+21,4,0,Evening,card,Americano
+9,5,1,Morning,card,Cappuccino
+12,5,1,Afternoon,card,Cappuccino
+12,5,1,Afternoon,card,Americano
+13,5,1,Afternoon,card,Americano with Milk
+13,5,1,Afternoon,card,Americano with Milk
+14,5,1,Afternoon,card,Cappuccino
+14,5,1,Afternoon,card,Americano
+15,5,1,Afternoon,card,Hot Chocolate
+15,5,1,Afternoon,card,Hot Chocolate
+10,6,1,Morning,card,Americano
+10,6,1,Morning,card,Americano
+10,6,1,Morning,card,Americano with Milk
+11,6,1,Morning,card,Hot Chocolate
+11,6,1,Morning,card,Americano
+14,6,1,Afternoon,card,Hot Chocolate
+14,6,1,Afternoon,card,Latte
+17,6,1,Evening,card,Hot Chocolate
+17,6,1,Evening,card,Americano with Milk
+17,6,1,Evening,card,Americano with Milk
+6,0,0,Morning,card,Cappuccino
+8,0,0,Morning,card,Americano
+9,0,0,Morning,card,Americano
+9,0,0,Morning,card,Americano with Milk
+9,0,0,Morning,card,Hot Chocolate
+10,0,0,Morning,card,Americano with Milk
+10,0,0,Morning,card,Americano
+11,0,0,Morning,card,Americano with Milk
+11,0,0,Morning,card,Espresso
+12,0,0,Afternoon,card,Cappuccino
+14,0,0,Afternoon,card,Latte
+15,0,0,Afternoon,card,Americano with Milk
+15,0,0,Afternoon,card,Latte
+16,0,0,Afternoon,card,Espresso
+16,0,0,Afternoon,card,Americano
+17,0,0,Evening,card,Americano with Milk
+18,0,0,Evening,card,Americano
+19,0,0,Evening,card,Americano
+19,0,0,Evening,card,Americano
+20,0,0,Evening,card,Latte
+8,1,0,Morning,card,Americano
+8,1,0,Morning,card,Americano
+11,1,0,Morning,card,Americano
+11,1,0,Morning,card,Americano
+11,1,0,Morning,card,Americano with Milk
+12,1,0,Afternoon,card,Americano with Milk
+13,1,0,Afternoon,card,Cocoa
+13,1,0,Afternoon,card,Americano
+13,1,0,Afternoon,card,Americano with Milk
+17,1,0,Evening,card,Hot Chocolate
+17,1,0,Evening,card,Americano with Milk
+17,1,0,Evening,card,Espresso
+17,1,0,Evening,card,Cocoa
+17,1,0,Evening,card,Cocoa
+19,1,0,Evening,card,Cocoa
+20,1,0,Evening,card,Cocoa
+20,1,0,Evening,card,Hot Chocolate
+21,1,0,Evening,card,Americano with Milk
+8,2,0,Morning,card,Cappuccino
+8,2,0,Morning,card,Americano
+8,2,0,Morning,card,Americano
+9,2,0,Morning,card,Cappuccino
+10,2,0,Morning,card,Americano
+10,2,0,Morning,card,Hot Chocolate
+10,2,0,Morning,card,Americano with Milk
+12,2,0,Afternoon,card,Americano
+12,2,0,Afternoon,card,Cocoa
+13,2,0,Afternoon,card,Americano
+15,2,0,Afternoon,card,Cappuccino
+17,2,0,Evening,card,Americano
+17,2,0,Evening,card,Cappuccino
+17,2,0,Evening,card,Americano with Milk
+18,2,0,Evening,card,Cappuccino
+19,2,0,Evening,card,Latte
+19,2,0,Evening,card,Cocoa
+19,2,0,Evening,card,Hot Chocolate
+19,2,0,Evening,card,Latte
+20,2,0,Evening,card,Cocoa
+7,3,0,Morning,card,Cappuccino
+9,3,0,Morning,card,Americano
+10,3,0,Morning,card,Cappuccino
+10,3,0,Morning,card,Americano
+10,3,0,Morning,card,Americano
+10,3,0,Morning,card,Americano
+13,3,0,Afternoon,card,Americano with Milk
+14,3,0,Afternoon,card,Latte
+14,3,0,Afternoon,card,Americano
+14,3,0,Afternoon,card,Americano
+15,3,0,Afternoon,card,Espresso
+16,3,0,Afternoon,card,Cappuccino
+16,3,0,Afternoon,card,Cappuccino
+17,3,0,Evening,card,Hot Chocolate
+17,3,0,Evening,card,Americano
+18,3,0,Evening,card,Americano
+19,3,0,Evening,card,Hot Chocolate
+19,3,0,Evening,card,Cocoa
+20,3,0,Evening,card,Latte
+6,4,0,Morning,card,Americano
+9,4,0,Morning,card,Latte
+9,4,0,Morning,card,Cappuccino
+9,4,0,Morning,card,Espresso
+10,4,0,Morning,card,Americano
+11,4,0,Morning,card,Americano with Milk
+12,4,0,Afternoon,card,Americano
+12,4,0,Afternoon,card,Americano
+12,4,0,Afternoon,card,Americano
+12,4,0,Afternoon,card,Americano
+13,4,0,Afternoon,card,Americano
+14,4,0,Afternoon,card,Americano
+15,4,0,Afternoon,card,Cappuccino
+15,4,0,Afternoon,card,Americano
+15,4,0,Afternoon,card,Americano
+15,4,0,Afternoon,card,Americano
+16,4,0,Afternoon,card,Cocoa
+16,4,0,Afternoon,card,Latte
+16,4,0,Afternoon,card,Hot Chocolate
+16,4,0,Afternoon,card,Latte
+19,4,0,Evening,card,Cocoa
+19,4,0,Evening,card,Cocoa
+19,4,0,Evening,card,Cappuccino
+10,5,1,Morning,card,Hot Chocolate
+11,5,1,Morning,card,Americano
+11,5,1,Morning,card,Americano
+12,5,1,Afternoon,card,Espresso
+15,5,1,Afternoon,card,Americano with Milk
+10,6,1,Morning,card,Americano with Milk
+12,6,1,Afternoon,card,Americano with Milk
+12,6,1,Afternoon,card,Americano with Milk
+13,6,1,Afternoon,card,Cappuccino
+14,6,1,Afternoon,card,Cocoa
+17,6,1,Evening,card,Americano
+9,0,0,Morning,card,Americano with Milk
+9,0,0,Morning,card,Latte
+10,0,0,Morning,card,Americano
+10,0,0,Morning,card,Americano with Milk
+10,0,0,Morning,card,Americano with Milk
+10,0,0,Morning,card,Cocoa
+12,0,0,Afternoon,card,Latte
+13,0,0,Afternoon,card,Cocoa
+15,0,0,Afternoon,card,Americano with Milk
+16,0,0,Afternoon,card,Cocoa
+16,0,0,Afternoon,card,Cappuccino
+16,0,0,Afternoon,card,Latte
+16,0,0,Afternoon,card,Americano
+17,0,0,Evening,card,Americano
+17,0,0,Evening,card,Americano with Milk
+18,0,0,Evening,card,Americano with Milk
+18,0,0,Evening,card,Latte
+19,0,0,Evening,card,Americano with Milk
+19,0,0,Evening,card,Hot Chocolate
+19,0,0,Evening,card,Latte
+19,0,0,Evening,card,Cocoa
+20,0,0,Evening,card,Cocoa
+8,1,0,Morning,card,Americano with Milk
+8,1,0,Morning,card,Americano
+8,1,0,Morning,card,Americano with Milk
+10,1,0,Morning,card,Espresso
+11,1,0,Morning,card,Americano
+11,1,0,Morning,card,Americano
+12,1,0,Afternoon,card,Cappuccino
+14,1,0,Afternoon,card,Cappuccino
+16,1,0,Afternoon,card,Americano
+16,1,0,Afternoon,card,Americano
+18,1,0,Evening,card,Cocoa
+19,1,0,Evening,card,Cappuccino
+8,2,0,Morning,card,Americano
+10,2,0,Morning,card,Americano with Milk
+10,2,0,Morning,card,Americano with Milk
+10,2,0,Morning,card,Hot Chocolate
+13,2,0,Afternoon,card,Cocoa
+13,2,0,Afternoon,card,Latte
+15,2,0,Afternoon,card,Americano
+15,2,0,Afternoon,card,Americano
+15,2,0,Afternoon,card,Cortado
+15,2,0,Afternoon,card,Hot Chocolate
+15,2,0,Afternoon,card,Americano
+15,2,0,Afternoon,card,Americano
+16,2,0,Afternoon,card,Latte
+16,2,0,Afternoon,card,Hot Chocolate
+16,2,0,Afternoon,card,Latte
+17,2,0,Evening,card,Americano with Milk
+18,2,0,Evening,card,Latte
+18,2,0,Evening,card,Cappuccino
+7,3,0,Morning,card,Cappuccino
+7,3,0,Morning,card,Cappuccino
+10,3,0,Morning,card,Espresso
+11,3,0,Morning,card,Cocoa
+12,3,0,Afternoon,card,Cocoa
+13,3,0,Afternoon,card,Americano with Milk
+14,3,0,Afternoon,card,Americano
+14,3,0,Afternoon,card,Latte
+15,3,0,Afternoon,card,Americano
+16,3,0,Afternoon,card,Americano
+17,3,0,Evening,card,Americano
+17,3,0,Evening,card,Americano
+17,3,0,Evening,card,Latte
+18,3,0,Evening,card,Latte
+18,3,0,Evening,card,Cappuccino
+18,3,0,Evening,card,Cocoa
+18,3,0,Evening,card,Cocoa
+19,3,0,Evening,card,Latte
+20,3,0,Evening,card,Cappuccino
+6,4,0,Morning,card,Americano with Milk
+6,4,0,Morning,card,Americano with Milk
+7,4,0,Morning,card,Cappuccino
+8,4,0,Morning,card,Espresso
+9,4,0,Morning,card,Americano with Milk
+14,4,0,Afternoon,card,Americano
+14,4,0,Afternoon,card,Americano
+14,4,0,Afternoon,card,Americano
+14,4,0,Afternoon,card,Latte
+15,4,0,Afternoon,card,Americano
+16,4,0,Afternoon,card,Cocoa
+16,4,0,Afternoon,card,Americano
+17,4,0,Evening,card,Latte
+17,4,0,Evening,card,Americano with Milk
+17,4,0,Evening,card,Americano
+17,4,0,Evening,card,Americano
+18,4,0,Evening,card,Latte
+10,5,1,Morning,card,Cappuccino
+11,5,1,Morning,card,Americano
+11,5,1,Morning,card,Americano
+14,5,1,Afternoon,card,Latte
+15,5,1,Afternoon,card,Americano
+15,5,1,Afternoon,card,Americano with Milk
+16,5,1,Afternoon,card,Cappuccino
+17,5,1,Evening,card,Americano
+9,6,1,Morning,card,Cocoa
+12,6,1,Afternoon,card,Latte
+13,6,1,Afternoon,card,Americano with Milk
+15,6,1,Afternoon,card,Americano with Milk
+15,6,1,Afternoon,card,Americano
+15,6,1,Afternoon,card,Americano
+8,0,0,Morning,card,Cappuccino
+9,0,0,Morning,card,Cocoa
+9,0,0,Morning,card,Latte
+10,0,0,Morning,card,Hot Chocolate
+10,0,0,Morning,card,Hot Chocolate
+12,0,0,Afternoon,card,Cappuccino
+15,0,0,Afternoon,card,Latte
+15,0,0,Afternoon,card,Americano
+16,0,0,Afternoon,card,Cocoa
+16,0,0,Afternoon,card,Latte
+16,0,0,Afternoon,card,Latte
+16,0,0,Afternoon,card,Cappuccino
+16,0,0,Afternoon,card,Cappuccino
+16,0,0,Afternoon,card,Americano
+17,0,0,Evening,card,Americano with Milk
+17,0,0,Evening,card,Americano
+17,0,0,Evening,card,Hot Chocolate
+17,0,0,Evening,card,Americano
+17,0,0,Evening,card,Hot Chocolate
+17,0,0,Evening,card,Hot Chocolate
+18,0,0,Evening,card,Americano with Milk
+18,0,0,Evening,card,Latte
+7,1,0,Morning,card,Cappuccino
+7,1,0,Morning,card,Americano
+8,1,0,Morning,card,Americano with Milk
+9,1,0,Morning,card,Americano
+9,1,0,Morning,card,Americano
+9,1,0,Morning,card,Americano
+11,1,0,Morning,card,Americano with Milk
+11,1,0,Morning,card,Americano
+11,1,0,Morning,card,Americano
+11,1,0,Morning,card,Americano
+11,1,0,Morning,card,Americano
+12,1,0,Afternoon,card,Cocoa
+16,1,0,Afternoon,card,Americano
+18,1,0,Evening,card,Cocoa
+19,1,0,Evening,card,Latte
+20,1,0,Evening,card,Latte
+8,2,0,Morning,card,Americano with Milk
+9,2,0,Morning,card,Americano
+10,2,0,Morning,card,Americano
+10,2,0,Morning,card,Americano
+10,2,0,Morning,card,Cappuccino
+10,2,0,Morning,card,Americano with Milk
+11,2,0,Morning,card,Cappuccino
+11,2,0,Morning,card,Cocoa
+11,2,0,Morning,card,Americano
+11,2,0,Morning,card,Americano
+12,2,0,Afternoon,card,Americano
+15,2,0,Afternoon,card,Latte
+15,2,0,Afternoon,card,Latte
+15,2,0,Afternoon,card,Hot Chocolate
+17,2,0,Evening,card,Americano with Milk
+17,2,0,Evening,card,Espresso
+17,2,0,Evening,card,Latte
+18,2,0,Evening,card,Cappuccino
+19,2,0,Evening,card,Cocoa
+9,3,0,Morning,card,Hot Chocolate
+9,3,0,Morning,card,Espresso
+10,3,0,Morning,card,Americano with Milk
+10,3,0,Morning,card,Americano
+10,3,0,Morning,card,Americano
+11,3,0,Morning,card,Americano
+11,3,0,Morning,card,Cappuccino
+13,3,0,Afternoon,card,Latte
+16,3,0,Afternoon,card,Americano with Milk
+17,3,0,Evening,card,Cocoa
+18,3,0,Evening,card,Cappuccino
+19,3,0,Evening,card,Americano with Milk
+7,4,0,Morning,card,Cappuccino
+8,4,0,Morning,card,Americano
+8,4,0,Morning,card,Americano
+9,4,0,Morning,card,Americano
+10,4,0,Morning,card,Hot Chocolate
+10,4,0,Morning,card,Americano with Milk
+10,4,0,Morning,card,Americano with Milk
+10,4,0,Morning,card,Cocoa
+11,4,0,Morning,card,Cocoa
+12,4,0,Afternoon,card,Americano with Milk
+13,4,0,Afternoon,card,Hot Chocolate
+13,4,0,Afternoon,card,Americano
+14,4,0,Afternoon,card,Cappuccino
+15,4,0,Afternoon,card,Latte
+15,4,0,Afternoon,card,Latte
+17,4,0,Evening,card,Latte
+17,4,0,Evening,card,Hot Chocolate
+9,5,1,Morning,card,Americano with Milk
+9,5,1,Morning,card,Americano with Milk
+10,5,1,Morning,card,Americano
+11,5,1,Morning,card,Americano
+11,5,1,Morning,card,Americano
+12,5,1,Afternoon,card,Americano with Milk
+12,5,1,Afternoon,card,Americano
+13,5,1,Afternoon,card,Cappuccino
+9,6,1,Morning,card,Espresso
+11,6,1,Morning,card,Americano with Milk
+13,6,1,Afternoon,card,Cappuccino
+14,6,1,Afternoon,card,Americano
+15,6,1,Afternoon,card,Cappuccino
+15,6,1,Afternoon,card,Americano
+15,6,1,Afternoon,card,Americano with Milk
+15,6,1,Afternoon,card,Cocoa
+8,0,0,Morning,card,Americano
+8,0,0,Morning,card,Latte
+9,0,0,Morning,card,Americano with Milk
+9,0,0,Morning,card,Hot Chocolate
+9,0,0,Morning,card,Cocoa
+10,0,0,Morning,card,Hot Chocolate
+12,0,0,Afternoon,card,Americano
+15,0,0,Afternoon,card,Americano
+15,0,0,Afternoon,card,Hot Chocolate
+16,0,0,Afternoon,card,Latte
+16,0,0,Afternoon,card,Latte
+16,0,0,Afternoon,card,Cappuccino
+16,0,0,Afternoon,card,Americano with Milk
+18,0,0,Evening,card,Americano
+18,0,0,Evening,card,Latte
+18,0,0,Evening,card,Latte
+19,0,0,Evening,card,Americano with Milk
+8,1,0,Morning,card,Americano
+9,1,0,Morning,card,Cappuccino
+9,1,0,Morning,card,Latte
+10,1,0,Morning,card,Americano
+12,1,0,Afternoon,card,Americano
+13,1,0,Afternoon,card,Americano
+16,1,0,Afternoon,card,Hot Chocolate
+16,1,0,Afternoon,card,Cocoa
+16,1,0,Afternoon,card,Hot Chocolate
+17,1,0,Evening,card,Cappuccino
+18,1,0,Evening,card,Americano with Milk
+19,1,0,Evening,card,Latte
+20,1,0,Evening,card,Cocoa
+11,2,0,Morning,card,Cocoa
+11,2,0,Morning,card,Americano with Milk
+11,2,0,Morning,card,Cappuccino
+11,2,0,Morning,card,Americano
+11,2,0,Morning,card,Americano
+12,2,0,Afternoon,card,Americano
+12,2,0,Afternoon,card,Hot Chocolate
+13,2,0,Afternoon,card,Latte
+13,2,0,Afternoon,card,Latte
+16,2,0,Afternoon,card,Cappuccino
+16,2,0,Afternoon,card,Latte
+16,2,0,Afternoon,card,Latte
+18,2,0,Evening,card,Americano
+18,2,0,Evening,card,Cocoa
+18,2,0,Evening,card,Americano
+18,2,0,Evening,card,Cappuccino
+18,2,0,Evening,card,Americano
+7,3,0,Morning,card,Cappuccino
+8,3,0,Morning,card,Americano with Milk
+9,3,0,Morning,card,Americano with Milk
+9,3,0,Morning,card,Latte
+9,3,0,Morning,card,Espresso
+9,3,0,Morning,card,Americano
+9,3,0,Morning,card,Americano with Milk
+11,3,0,Morning,card,Americano
+12,3,0,Afternoon,card,Latte
+14,3,0,Afternoon,card,Americano with Milk
+14,3,0,Afternoon,card,Americano
+18,3,0,Evening,card,Cappuccino
+7,4,0,Morning,card,Americano
+8,4,0,Morning,card,Americano with Milk
+8,4,0,Morning,card,Americano
+9,4,0,Morning,card,Latte
+9,4,0,Morning,card,Espresso
+9,4,0,Morning,card,Americano
+10,4,0,Morning,card,Americano
+10,4,0,Morning,card,Latte
+10,4,0,Morning,card,Cappuccino
+14,4,0,Afternoon,card,Americano
+14,4,0,Afternoon,card,Latte
+15,4,0,Afternoon,card,Latte
+15,4,0,Afternoon,card,Latte
+16,4,0,Afternoon,card,Americano
+16,4,0,Afternoon,card,Cocoa
+16,4,0,Afternoon,card,Cocoa
+16,4,0,Afternoon,card,Cocoa
+17,4,0,Evening,card,Americano
+17,4,0,Evening,card,Americano
+17,4,0,Evening,card,Latte
+17,4,0,Evening,card,Latte
+20,4,0,Evening,card,Americano
+21,4,0,Evening,card,Americano
+9,5,1,Morning,card,Americano with Milk
+10,5,1,Morning,card,Cappuccino
+13,5,1,Afternoon,card,Americano
+17,5,1,Evening,card,Cappuccino
+17,5,1,Evening,card,Americano with Milk
+19,5,1,Evening,card,Americano with Milk
+19,5,1,Evening,card,Cappuccino
+9,6,1,Morning,card,Cappuccino
+9,6,1,Morning,card,Americano with Milk
+10,6,1,Morning,card,Latte
+12,6,1,Afternoon,card,Hot Chocolate
+14,6,1,Afternoon,card,Americano
+6,0,0,Morning,card,Americano
+8,0,0,Morning,card,Americano
+8,0,0,Morning,card,Americano
+9,0,0,Morning,card,Americano with Milk
+10,0,0,Morning,card,Americano
+13,0,0,Afternoon,card,Americano
+14,0,0,Afternoon,card,Cocoa
+14,0,0,Afternoon,card,Cocoa
+14,0,0,Afternoon,card,Latte
+15,0,0,Afternoon,card,Cappuccino
+15,0,0,Afternoon,card,Latte
+15,0,0,Afternoon,card,Latte
+16,0,0,Afternoon,card,Americano
+8,1,0,Morning,card,Americano with Milk
+8,1,0,Morning,card,Latte
+10,1,0,Morning,card,Latte
+10,1,0,Morning,card,Americano
+11,1,0,Morning,card,Hot Chocolate
+11,1,0,Morning,card,Hot Chocolate
+14,1,0,Afternoon,card,Americano with Milk
+15,1,0,Afternoon,card,Americano
+15,1,0,Afternoon,card,Americano with Milk
+16,1,0,Afternoon,card,Americano
+16,1,0,Afternoon,card,Latte
+16,1,0,Afternoon,card,Espresso
+18,1,0,Evening,card,Cocoa
+18,1,0,Evening,card,Cocoa
+20,1,0,Evening,card,Cocoa
+20,1,0,Evening,card,Cocoa
+21,1,0,Evening,card,Latte
+7,2,0,Morning,card,Americano
+7,2,0,Morning,card,Americano
+7,2,0,Morning,card,Cappuccino
+8,2,0,Morning,card,Americano
+10,2,0,Morning,card,Hot Chocolate
+11,2,0,Morning,card,Americano
+12,2,0,Afternoon,card,Americano
+15,2,0,Afternoon,card,Latte
+15,2,0,Afternoon,card,Latte
+16,2,0,Afternoon,card,Latte
+16,2,0,Afternoon,card,Americano
+16,2,0,Afternoon,card,Cappuccino
+16,2,0,Afternoon,card,Cappuccino
+16,2,0,Afternoon,card,Americano
+16,2,0,Afternoon,card,Americano
+16,2,0,Afternoon,card,Cocoa
+17,2,0,Evening,card,Americano with Milk
+17,2,0,Evening,card,Americano with Milk
+18,2,0,Evening,card,Cortado
+18,2,0,Evening,card,Espresso
+18,2,0,Evening,card,Espresso
+8,3,0,Morning,card,Americano with Milk
+9,3,0,Morning,card,Americano with Milk
+10,3,0,Morning,card,Americano with Milk
+10,3,0,Morning,card,Americano
+10,3,0,Morning,card,Americano
+12,3,0,Afternoon,card,Americano
+14,3,0,Afternoon,card,Americano
+14,3,0,Afternoon,card,Americano
+14,3,0,Afternoon,card,Espresso
+14,3,0,Afternoon,card,Cortado
+14,3,0,Afternoon,card,Cappuccino
+14,3,0,Afternoon,card,Cappuccino
+15,3,0,Afternoon,card,Americano
+15,3,0,Afternoon,card,Americano
+16,3,0,Afternoon,card,Cappuccino
+17,3,0,Evening,card,Americano
+18,3,0,Evening,card,Hot Chocolate
+19,3,0,Evening,card,Cocoa
+19,3,0,Evening,card,Cappuccino
+21,3,0,Evening,card,Latte
+7,4,0,Morning,card,Americano with Milk
+7,4,0,Morning,card,Americano with Milk
+8,4,0,Morning,card,Americano
+8,4,0,Morning,card,Americano
+8,4,0,Morning,card,Americano
+8,4,0,Morning,card,Cappuccino
+11,4,0,Morning,card,Americano
+11,4,0,Morning,card,Latte
+13,4,0,Afternoon,card,Americano
+13,4,0,Afternoon,card,Latte
+14,4,0,Afternoon,card,Cappuccino
+15,4,0,Afternoon,card,Cappuccino
+15,4,0,Afternoon,card,Americano
+15,4,0,Afternoon,card,Latte
+15,4,0,Afternoon,card,Cappuccino
+17,4,0,Evening,card,Hot Chocolate
+17,4,0,Evening,card,Latte
+17,4,0,Evening,card,Latte
+18,4,0,Evening,card,Latte
+18,4,0,Evening,card,Americano
+9,5,1,Morning,card,Americano with Milk
+10,5,1,Morning,card,Americano with Milk
+11,5,1,Morning,card,Hot Chocolate
+11,5,1,Morning,card,Cocoa
+12,5,1,Afternoon,card,Americano with Milk
+12,5,1,Afternoon,card,Americano
+13,5,1,Afternoon,card,Americano
+13,5,1,Afternoon,card,Americano with Milk
+15,5,1,Afternoon,card,Espresso
+16,5,1,Afternoon,card,Latte
+17,5,1,Evening,card,Americano with Milk
+19,5,1,Evening,card,Americano with Milk
+10,6,1,Morning,card,Latte
+10,6,1,Morning,card,Cappuccino
+14,6,1,Afternoon,card,Cocoa
+14,6,1,Afternoon,card,Cocoa
+15,6,1,Afternoon,card,Americano
+18,6,1,Evening,card,Latte

@@ -1,0 +1,54 @@
+{
+  "task": "clustering",
+  "algorithm": "kmeans",
+  "features": [
+    "total_visits",
+    "avg_spend",
+    "preferred_hour",
+    "unique_drinks"
+  ],
+  "silhouette_by_k": {
+    "3": 0.2805,
+    "4": 0.2691,
+    "5": 0.2951
+  },
+  "best_k": 5,
+  "best_silhouette": 0.2951,
+  "centroids": {
+    "0": {
+      "members": 79,
+      "total_visits": 9.59,
+      "avg_spend": 32.0,
+      "preferred_hour": 13.95,
+      "unique_drinks": 3.35
+    },
+    "1": {
+      "members": 114,
+      "total_visits": 3.15,
+      "avg_spend": 26.12,
+      "preferred_hour": 12.32,
+      "unique_drinks": 1.52
+    },
+    "2": {
+      "members": 178,
+      "total_visits": 3.02,
+      "avg_spend": 34.14,
+      "preferred_hour": 18.57,
+      "unique_drinks": 1.59
+    },
+    "3": {
+      "members": 8,
+      "total_visits": 74.75,
+      "avg_spend": 30.9,
+      "preferred_hour": 13.25,
+      "unique_drinks": 4.75
+    },
+    "4": {
+      "members": 166,
+      "total_visits": 3.15,
+      "avg_spend": 34.15,
+      "preferred_hour": 10.74,
+      "unique_drinks": 1.58
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "classification": {
+    "task": "multiclass_classification",
+    "target": "coffee_name",
+    "features": [
+      "hour",
+      "day_of_week",
+      "is_weekend",
+      "shift_period",
+      "cash_type"
+    ],
+    "n_classes": 8,
+    "baseline_logistic_regression": {
+      "accuracy": 0.2582,
+      "precision_weighted": 0.1603,
+      "recall_weighted": 0.2582,
+      "f1_weighted": 0.1865
+    },
+    "improved_random_forest": {
+      "accuracy": 0.2404,
+      "precision_weighted": 0.2175,
+      "recall_weighted": 0.2404,
+      "f1_weighted": 0.214
+    }
+  },
+  "regression": {
+    "task": "tabular_regression",
+    "target": "total_revenue",
+    "features": [
+      "transaction_count",
+      "card_ratio",
+      "day_of_week",
+      "is_rush_hour"
+    ],
+    "baseline_linear_regression": {
+      "rmse": 12.5768,
+      "mae": 8.9961,
+      "r2": 0.9657
+    },
+    "improved_gradient_boosting": {
+      "rmse": 13.7543,
+      "mae": 9.6991,
+      "r2": 0.959
+    }
+  },
+  "clustering": {
+    "task": "clustering",
+    "algorithm": "kmeans",
+    "features": [
+      "total_visits",
+      "avg_spend",
+      "preferred_hour",
+      "unique_drinks"
+    ],
+    "silhouette_by_k": {
+      "3": 0.2805,
+      "4": 0.2691,
+      "5": 0.2951
+    },
+    "best_k": 5,
+    "best_silhouette": 0.2951,
+    "centroids": {
+      "0": {
+        "members": 79,
+        "total_visits": 9.59,
+        "avg_spend": 32.0,
+        "preferred_hour": 13.95,
+        "unique_drinks": 3.35
+      },
+      "1": {
+        "members": 114,
+        "total_visits": 3.15,
+        "avg_spend": 26.12,
+        "preferred_hour": 12.32,
+        "unique_drinks": 1.52
+      },
+      "2": {
+        "members": 178,
+        "total_visits": 3.02,
+        "avg_spend": 34.14,
+        "preferred_hour": 18.57,
+        "unique_drinks": 1.59
+      },
+      "3": {
+        "members": 8,
+        "total_visits": 74.75,
+        "avg_spend": 30.9,
+        "preferred_hour": 13.25,
+        "unique_drinks": 4.75
+      },
+      "4": {
+        "members": 166,
+        "total_visits": 3.15,
+        "avg_spend": 34.15,
+        "preferred_hour": 10.74,
+        "unique_drinks": 1.58
+      }
+    }
+  }
+}

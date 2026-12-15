@@ -1,0 +1,24 @@
+{
+  "task": "multiclass_classification",
+  "target": "coffee_name",
+  "features": [
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "shift_period",
+    "cash_type"
+  ],
+  "n_classes": 8,
+  "baseline_logistic_regression": {
+    "accuracy": 0.2582,
+    "precision_weighted": 0.1603,
+    "recall_weighted": 0.2582,
+    "f1_weighted": 0.1865
+  },
+  "improved_random_forest": {
+    "accuracy": 0.2404,
+    "precision_weighted": 0.2175,
+    "recall_weighted": 0.2404,
+    "f1_weighted": 0.214
+  }
+}

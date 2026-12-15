@@ -1,0 +1,20 @@
+{
+  "task": "tabular_regression",
+  "target": "total_revenue",
+  "features": [
+    "transaction_count",
+    "card_ratio",
+    "day_of_week",
+    "is_rush_hour"
+  ],
+  "baseline_linear_regression": {
+    "rmse": 12.5768,
+    "mae": 8.9961,
+    "r2": 0.9657
+  },
+  "improved_gradient_boosting": {
+    "rmse": 13.7543,
+    "mae": 9.6991,
+    "r2": 0.959
+  }
+}
