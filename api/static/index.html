@@ -6,133 +6,414 @@
 <title>Coffify Dashboard</title>
 <style>
   :root {
-    --bg: #1b1410;
-    --panel: #261c16;
-    --panel2: #2f231b;
-    --line: #3d2d22;
-    --text: #f3e9df;
-    --muted: #b9a692;
-    --accent: #c98a3c;
-    --accent2: #e0b06a;
-    --green: #6fbf73;
-    --blue: #6aa6d6;
-    --purple: #b28ad6;
+    --bg: #f2e5d7;
+    --bg-warm: #ebd9c6;
+    --panel: #fdf8ee;
+    --panel2: #f6ecde;
+    --line: #e2d0bc;
+    --line-strong: #cfb89f;
+    --text: #23140d;
+    --muted: #7a5e4d;
+    --accent: #a94b24;
+    --accent2: #8a3817;
+    --caramel: #c8763e;
+    --sage: #d5dfc0;
+    --green: #4c7443;
+    --red: #a93c32;
+    --shadow: 0 3px 12px rgba(42, 24, 14, 0.06), 0 1px 2px rgba(42, 24, 14, 0.04);
+    --shadow-hover: 0 8px 22px rgba(42, 24, 14, 0.09), 0 2px 4px rgba(42, 24, 14, 0.05);
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   }
   * { box-sizing: border-box; }
   body {
     margin: 0;
-    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    font-family: var(--sans);
     background: var(--bg);
     color: var(--text);
     line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Editorial cream top bar matching inspiration */
+  .topbar-wrap {
+    max-width: 1180px;
+    margin: 22px auto 0;
+    padding: 0 32px;
   }
   header {
-    padding: 28px 32px;
-    border-bottom: 1px solid var(--line);
+    padding: 16px 24px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    box-shadow: var(--shadow);
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: linear-gradient(180deg, #2a1f18, #1b1410);
+    gap: 16px;
+    flex-wrap: wrap;
   }
-  header h1 { margin: 0; font-size: 22px; letter-spacing: 0.3px; }
-  header h1 span { color: var(--accent2); }
-  header p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+  .brand-block {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+  .wordmark {
+    position: relative;
+    display: inline-block;
+    font-weight: 900;
+    font-size: 19px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    padding: 2px 6px;
+    z-index: 1;
+  }
+  .wordmark::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    right: -2px;
+    top: 4px;
+    bottom: 2px;
+    background: var(--sage);
+    border-radius: 999px;
+    transform: rotate(-4deg);
+    z-index: -1;
+  }
+  header h1 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 20px;
+    letter-spacing: 0.2px;
+    color: var(--text);
+  }
+  header h1 em {
+    font-style: italic;
+    color: var(--muted);
+  }
+  header p {
+    margin: 2px 0 0;
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 0.03em;
+  }
   .status {
-    font-size: 13px;
-    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text);
+    padding: 7px 14px;
     border-radius: 999px;
     border: 1px solid var(--line);
-    background: var(--panel);
+    background: var(--panel2);
+    white-space: nowrap;
   }
-  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
-  .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 32px 60px; }
-  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin: 32px 0 14px; }
+  .dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 7px;
+    vertical-align: middle;
+  }
+
+  .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 10px 32px 56px;
+  }
+  h2 {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.13em;
+    color: var(--muted);
+    margin: 28px 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  h2::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+  }
+
   .grid { display: grid; gap: 18px; }
   .m3 { grid-template-columns: repeat(3, 1fr); }
-  @media (max-width: 900px) { .m3 { grid-template-columns: 1fr; } }
+  @media (max-width: 900px) {
+    .m3 { grid-template-columns: 1fr; }
+    .topbar-wrap, .wrap { padding-left: 16px; padding-right: 16px; }
+  }
+
   .card {
     background: var(--panel);
     border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 20px;
+    border-radius: 6px;
+    padding: 20px 22px;
+    box-shadow: var(--shadow);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+    position: relative;
   }
-  .card h3 { margin: 0 0 4px; font-size: 16px; }
-  .card .sub { color: var(--muted); font-size: 12px; margin-bottom: 16px; }
-  .metric-row { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px dashed var(--line); font-size: 14px; }
+  .card:hover {
+    box-shadow: var(--shadow-hover);
+  }
+  .card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 4px;
+  }
+  .dots-icon {
+    color: var(--text);
+    opacity: 0.45;
+    font-size: 16px;
+    line-height: 1;
+    letter-spacing: 2px;
+    user-select: none;
+  }
+  .card h3 {
+    margin: 0 0 3px;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 19px;
+    color: var(--text);
+  }
+  .card .sub {
+    color: var(--muted);
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 12.5px;
+    margin-bottom: 16px;
+  }
+
+  .tag {
+    display: inline-block;
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    padding: 3px 9px;
+    border-radius: 4px;
+    background: var(--panel2);
+    color: var(--accent);
+    border: 1px solid var(--line);
+    margin-bottom: 10px;
+  }
+
+  .metric-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px dashed var(--line);
+    font-size: 13.5px;
+  }
   .metric-row:last-child { border-bottom: none; }
   .metric-row .k { color: var(--muted); }
-  .metric-row .v { font-variant-numeric: tabular-nums; font-weight: 600; }
-  .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 6px; background: var(--panel2); color: var(--accent2); border: 1px solid var(--line); margin-bottom: 10px; }
-  .best { color: var(--green); }
-  label { display: block; font-size: 12px; color: var(--muted); margin: 10px 0 4px; }
+  .metric-row .v {
+    font-family: var(--serif);
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--text);
+  }
+  .best { color: var(--green) !important; }
+
+  /* Subtle coffee-themed inline data visuals inspired by the reference cards */
+  .viz-box {
+    margin-top: 14px;
+    padding: 12px 14px;
+    background: radial-gradient(rgba(169, 75, 36, 0.08) 1px, transparent 1px), var(--panel2);
+    background-size: 10px 10px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+  }
+  .viz-title {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .bar-group { margin-bottom: 7px; }
+  .bar-group:last-child { margin-bottom: 0; }
+  .bar-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11.5px;
+    color: var(--text);
+    margin-bottom: 3px;
+  }
+  .bar-meta span:last-child { font-family: var(--serif); font-weight: 700; }
+  .bar-rail {
+    height: 6px;
+    background: var(--sage);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--text);
+    transition: width 0.5s ease;
+  }
+  .bar-fill.accent { background: var(--accent); }
+  .bar-fill.sage-dark { background: var(--green); }
+
+  .donut-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 12px;
+    padding-top: 2px;
+  }
+  .donut-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+  .donut-cap {
+    font-size: 11px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--muted);
+    margin: 11px 0 5px;
+  }
   input, select {
     width: 100%;
     padding: 9px 11px;
     background: var(--panel2);
     border: 1px solid var(--line);
-    border-radius: 9px;
+    border-radius: 5px;
     color: var(--text);
+    font-family: var(--sans);
     font-size: 14px;
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+  input:focus, select:focus {
+    outline: none;
+    border-color: var(--accent);
+    background: #fffcf6;
   }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
   button {
     margin-top: 16px;
     width: 100%;
-    padding: 11px;
+    padding: 11px 14px;
     border: none;
-    border-radius: 10px;
+    border-radius: 5px;
     background: var(--accent);
-    color: #1b1410;
+    color: #fdf8ee;
+    font-family: var(--sans);
     font-weight: 700;
-    font-size: 14px;
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
     cursor: pointer;
-    transition: background 0.15s;
+    box-shadow: 0 2px 6px rgba(169, 75, 36, 0.25);
+    transition: background 0.15s ease, transform 0.1s ease;
   }
   button:hover { background: var(--accent2); }
+  button:active { transform: translateY(1px); }
+
   .result {
     margin-top: 16px;
-    padding: 16px;
-    border-radius: 10px;
+    padding: 14px 16px;
+    border-radius: 5px;
     background: var(--panel2);
-    border: 1px solid var(--line);
+    border: 1px solid var(--line-strong);
+    border-left: 4px solid var(--accent);
     display: none;
   }
   .result.show { display: block; }
-  .result .big { font-size: 26px; font-weight: 700; color: var(--accent2); }
-  .result .lbl { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
-  .result.err .big { color: #e07a7a; font-size: 16px; }
-  .seg-detail { margin-top: 12px; font-size: 13px; color: var(--muted); }
-  .seg-detail span { color: var(--text); font-weight: 600; }
-  footer { text-align: center; color: var(--muted); font-size: 12px; padding: 24px; border-top: 1px solid var(--line); }
+  .result .big {
+    font-family: var(--serif);
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.2;
+    margin-top: 2px;
+  }
+  .result .lbl {
+    font-size: 10.5px;
+    font-weight: 700;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+  .result.err { border-left-color: var(--red); }
+  .result.err .big { color: var(--red); font-size: 15px; font-family: var(--sans); }
+  .seg-detail { margin-top: 10px; font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+  .seg-detail span { color: var(--text); font-weight: 700; }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    padding: 22px;
+    border-top: 1px solid var(--line);
+    background: rgba(253, 248, 238, 0.55);
+  }
 </style>
 </head>
 <body>
-<header>
-  <div>
-    <h1>☕ <span>Coffify</span> — Micro-Retail Intelligence</h1>
-    <p>Demand · Pricing · Customer Retention</p>
-  </div>
-  <div class="status" id="status"><span class="dot" style="background:#777"></span>checking…</div>
-</header>
+<div class="topbar-wrap">
+  <header>
+    <div class="brand-block">
+      <div class="wordmark">COFFIFY</div>
+      <div>
+        <h1>Micro-Retail Intelligence <em>for</em> Demand, Pricing &amp; Retention</h1>
+        <p>Demand · Pricing · Customer Retention</p>
+      </div>
+    </div>
+    <div class="status" id="status"><span class="dot" style="background:#9d8877"></span>checking…</div>
+  </header>
+</div>
 
 <div class="wrap">
 
   <h2>Model Performance</h2>
   <div class="grid m3">
     <div class="card">
-      <span class="tag">Classification · drink demand</span>
+      <div class="card-head">
+        <span class="tag">Classification · drink demand</span>
+        <span class="dots-icon">•••</span>
+      </div>
       <h3>Which drink?</h3>
       <div class="sub">Logistic Regression vs Random Forest</div>
       <div id="m-class"></div>
     </div>
     <div class="card">
-      <span class="tag">Regression · shift revenue</span>
+      <div class="card-head">
+        <span class="tag">Regression · shift revenue</span>
+        <span class="dots-icon">•••</span>
+      </div>
       <h3>How much revenue?</h3>
       <div class="sub">Linear Regression vs Gradient Boosting</div>
       <div id="m-reg"></div>
     </div>
     <div class="card">
-      <span class="tag">Clustering · segments</span>
+      <div class="card-head">
+        <span class="tag">Clustering · segments</span>
+        <span class="dots-icon">•••</span>
+      </div>
       <h3>Who are the regulars?</h3>
       <div class="sub">K-Means, best k by silhouette</div>
       <div id="m-clu"></div>
@@ -143,7 +424,10 @@
   <div class="grid m3">
 
     <div class="card">
-      <h3>Drink Predictor</h3>
+      <div class="card-head">
+        <h3>Drink Predictor</h3>
+        <span class="dots-icon">•••</span>
+      </div>
       <div class="sub">Predict the likely beverage for a visit</div>
       <div class="two">
         <div><label>Hour (0–23)</label><input id="c_hour" type="number" value="9" min="0" max="23"></div>
@@ -160,7 +444,10 @@
     </div>
 
     <div class="card">
-      <h3>Revenue Predictor</h3>
+      <div class="card-head">
+        <h3>Revenue Predictor</h3>
+        <span class="dots-icon">•••</span>
+      </div>
       <div class="sub">Forecast total revenue for a shift</div>
       <div class="two">
         <div><label>Transaction count</label><input id="r_count" type="number" value="18" min="0"></div>
@@ -175,7 +462,10 @@
     </div>
 
     <div class="card">
-      <h3>Customer Segment</h3>
+      <div class="card-head">
+        <h3>Customer Segment</h3>
+        <span class="dots-icon">•••</span>
+      </div>
       <div class="sub">Assign a repeat cardholder to a segment</div>
       <div class="two">
         <div><label>Total visits</label><input id="s_visits" type="number" value="12" min="1"></div>
@@ -201,18 +491,39 @@ async function loadStatus() {
   try {
     const h = await (await fetch("/health")).json();
     const all = Object.values(h.models_loaded).every(Boolean);
-    const color = all ? "var(--green)" : "#d8a84a";
+    const color = all ? "var(--green)" : "var(--caramel)";
     const txt = all ? "all models loaded" : "some models missing — train first";
     document.getElementById("status").innerHTML =
       '<span class="dot" style="background:' + color + '"></span>' + txt;
   } catch (e) {
     document.getElementById("status").innerHTML =
-      '<span class="dot" style="background:#e07a7a"></span>API offline';
+      '<span class="dot" style="background:var(--red)"></span>API offline';
   }
 }
 
 function row(k, v, cls) {
   return '<div class="metric-row"><span class="k">' + k + '</span><span class="v ' + (cls||"") + '">' + v + '</span></div>';
+}
+
+function barItem(label, valText, pct, cls) {
+  const w = Math.max(4, Math.min(100, pct));
+  return '<div class="bar-group">' +
+    '<div class="bar-meta"><span>' + label + '</span><span>' + valText + '</span></div>' +
+    '<div class="bar-rail"><div class="bar-fill ' + (cls||"") + '" style="width:' + w + '%"></div></div>' +
+  '</div>';
+}
+
+function donutSvg(pct, labelText, strokeColor) {
+  const r = 24;
+  const c = 2 * Math.PI * r;
+  const clamped = Math.max(0, Math.min(1, pct));
+  const dash = (clamped * c).toFixed(1);
+  return '<svg width="68" height="68" viewBox="0 0 68 68">' +
+    '<circle cx="34" cy="34" r="' + r + '" fill="none" stroke="#e5d7c6" stroke-width="8"></circle>' +
+    '<circle cx="34" cy="34" r="' + r + '" fill="none" stroke="' + strokeColor + '" stroke-width="8" ' +
+      'stroke-dasharray="' + dash + ' ' + c.toFixed(1) + '" transform="rotate(-90 34 34)"></circle>' +
+    '<text x="34" y="38" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="700" fill="#23140d">' + labelText + '</text>' +
+  '</svg>';
 }
 
 async function loadMetrics() {
@@ -228,7 +539,12 @@ async function loadMetrics() {
       row("RF accuracy", (i.accuracy*100).toFixed(1) + "%", "best") +
       row("LR F1", b.f1_weighted.toFixed(3)) +
       row("RF F1", i.f1_weighted.toFixed(3), "best") +
-      row("Classes", m.classification.n_classes);
+      row("Classes", m.classification.n_classes) +
+      '<div class="viz-box">' +
+        '<div class="viz-title"><span>Weighted F1 &amp; Accuracy</span><span>8 drinks</span></div>' +
+        barItem("LR F1", b.f1_weighted.toFixed(3), b.f1_weighted * 100, "") +
+        barItem("RF F1", i.f1_weighted.toFixed(3), i.f1_weighted * 100, "accent") +
+      '</div>';
   } else {
     document.getElementById("m-class").innerHTML = '<div class="sub">Not trained yet.</div>';
   }
@@ -242,7 +558,14 @@ async function loadMetrics() {
       row("GBR R²", i.r2.toFixed(3), bestR2 ? "best" : "") +
       row("LinReg RMSE", b.rmse.toFixed(2)) +
       row("GBR RMSE", i.rmse.toFixed(2)) +
-      row("GBR MAE", i.mae.toFixed(2));
+      row("GBR MAE", i.mae.toFixed(2)) +
+      '<div class="viz-box">' +
+        '<div class="viz-title"><span>Explained Variance (R²)</span><span>fit</span></div>' +
+        '<div class="donut-wrap">' +
+          '<div class="donut-item">' + donutSvg(b.r2, (b.r2*100).toFixed(1) + "%", bestR2 ? "#a94b24" : "#4c7443") + '<span class="donut-cap">LinReg</span></div>' +
+          '<div class="donut-item">' + donutSvg(i.r2, (i.r2*100).toFixed(1) + "%", bestR2 ? "#4c7443" : "#a94b24") + '<span class="donut-cap">GBR</span></div>' +
+        '</div>' +
+      '</div>';
   } else {
     document.getElementById("m-reg").innerHTML = '<div class="sub">Not trained yet.</div>';
   }
@@ -250,7 +573,13 @@ async function loadMetrics() {
   if (m.clustering) {
     const c = m.clustering;
     let html = row("Best k", c.best_k, "best") + row("Silhouette", c.best_silhouette.toFixed(3));
-    for (const k in c.silhouette_by_k) { html += row("k = " + k, c.silhouette_by_k[k].toFixed(3)); }
+    let bars = "";
+    for (const k in c.silhouette_by_k) {
+      const score = c.silhouette_by_k[k];
+      html += row("k = " + k, score.toFixed(3));
+      bars += barItem("k = " + k, score.toFixed(3), score * 200, String(k) === String(c.best_k) ? "accent" : "");
+    }
+    html += '<div class="viz-box"><div class="viz-title"><span>Silhouette Comparison</span><span>k = ' + c.best_k + ' best</span></div>' + bars + '</div>';
     document.getElementById("m-clu").innerHTML = html;
   } else {
     document.getElementById("m-clu").innerHTML = '<div class="sub">Not trained yet.</div>';
