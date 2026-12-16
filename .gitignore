@@ -1,1 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
 
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Testing & linting
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# Prefect local state
+.prefect/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
